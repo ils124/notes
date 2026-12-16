@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>피부 논문 노트 · 정지원 원장 (미리보기)</title>
+<meta name="description" content="선릉 마이미의원 정지원 원장이 피부·시술 질문에 논문 속 숫자와 직접 찍은 영상으로 답하는 노트">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --paper:#f7f4ef; --card:#fdfbf8; --ink:#141312; --soft:#5e5952; --mute:#9b948a; --line:#e3dcd1;
+  --forest:#151413; --sage:#a08a62; --mist:#efe9e0; --blush:#e8dcc8; --rose:#a8895a;
+  --serif:"Noto Serif KR","Nanum Myeongjo",serif; --lat:"Cormorant Garamond","Noto Serif KR",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.pv{background:var(--forest);color:#dfe7e0;font-size:12.5px;text-align:center;padding:7px 12px}
+.prog{position:fixed;top:0;left:0;height:3px;background:var(--rose);width:0;z-index:30}
+.mast{max-width:1120px;margin:0 auto;padding:22px 28px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--forest);color:var(--paper);display:grid;place-items:center;font-style:normal;font-size:15px;font-family:var(--serif)}
+.mast nav a{font-size:14px;color:var(--soft);text-decoration:none;margin-left:22px}
+.mast nav a:hover{color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:54px 0 46px;border-bottom:1px solid var(--line)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:46px;line-height:1.32;letter-spacing:-.035em;margin:0 0 20px}
+.hero h1 span{box-shadow:inset 0 -.38em 0 var(--blush)}
+.hero p{color:var(--soft);margin:0 0 26px;max-width:30em}
+.doc{display:flex;gap:14px;align-items:center}
+.doc .ph{width:52px;height:52px;border-radius:50%;background:linear-gradient(145deg,var(--mist),#c9d6cd);display:grid;place-items:center;font-family:var(--serif);font-weight:900;color:var(--forest);font-size:20px;flex:none}
+.doc b{display:block;font-size:15px}
+.doc small{color:var(--mute);font-size:13px}
+.feat{background:var(--forest);color:#eef2ee;border-radius:2px;padding:34px 34px 30px;text-decoration:none;display:block;position:relative;overflow:hidden;transition:transform .2s}
+.feat:hover{transform:translateY(-3px)}
+.feat::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(236,211,203,.13)}
+.feat .lab{font-size:12.5px;letter-spacing:.12em;color:#b9cbbf}
+.feat .big{font-family:var(--serif);font-weight:900;font-size:132px;line-height:1;letter-spacing:-.05em;margin:14px 0 6px;color:#fff}
+.feat .big small{font-size:46px;margin-left:4px;color:var(--blush)}
+.feat h2{font-size:21px;line-height:1.5;margin:0 0 16px;font-weight:700}
+.feat .meta{font-size:13px;color:#b9cbbf}
+.bar{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:40px 0 18px}
+.seg{display:inline-flex;background:var(--mist);border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;font:inherit;font-size:15px;font-weight:700;color:var(--soft);padding:9px 18px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--forest);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.seg em{font-style:normal;font-weight:500;color:var(--mute);margin-left:4px;font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:transparent;font:inherit;font-size:14px;color:var(--soft);padding:6px 13px;border-radius:999px;cursor:pointer}
+.chips button[aria-pressed=true]{border-color:var(--forest);color:var(--forest);background:var(--card);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:70px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:24px 24px 20px;text-decoration:none;display:flex;flex-direction:column;min-height:262px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--sage);transform:translateY(-2px)}
+.card .top{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mute)}
+.card .tp{color:var(--sage);font-weight:700}
+.card .num{font-family:var(--serif);font-weight:900;font-size:58px;line-height:1.05;letter-spacing:-.04em;color:var(--forest);margin:18px 0 4px}
+.card .num small{font-size:22px;color:var(--rose);margin-left:2px}
+.card h3{font-size:17px;line-height:1.5;margin:6px 0 0;font-weight:700}
+.card .ans{font-size:14px;color:var(--soft);margin:8px 0 0;line-height:1.6}
+.card .ft{margin-top:auto;padding-top:16px;font-size:13px;color:var(--mute)}
+.card.v .play{width:58px;height:58px;border-radius:2px;background:var(--blush);display:grid;place-items:center;margin:18px 0 8px}
+.card.v .play::after{content:"";border-left:16px solid var(--rose);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:40}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.art{display:none}
+body.read .home{display:none}
+body.read .art.on{display:block}
+.ahead{max-width:1120px;margin:0 auto;padding:34px 28px 0}
+.crumb{font-size:13px;color:var(--mute)}
+.crumb a{text-decoration:none}
+.ahead h1{font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.35;letter-spacing:-.035em;margin:14px 0 18px;max-width:20em}
+.alay{max-width:1120px;margin:0 auto;padding:10px 28px 80px;display:grid;grid-template-columns:minmax(0,680px) 1fr;gap:56px}
+.side{font-size:13.5px;color:var(--soft);line-height:1.65}
+.side .stick{position:sticky;top:28px}
+.side h4{font-size:12px;letter-spacing:.12em;color:var(--mute);margin:0 0 10px;font-weight:700}
+.side ol{padding-left:18px;margin:0 0 22px}
+.side li{margin-bottom:10px}
+.side a{color:var(--forest)}
+.toc a{display:block;text-decoration:none;padding:4px 0 4px 12px;border-left:2px solid var(--line);color:var(--soft)}
+.toc a:hover{border-color:var(--sage);color:var(--ink)}
+.one{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:22px 24px;margin:8px 0 30px}
+.one .lab{font-size:12px;letter-spacing:.12em;color:var(--sage);font-weight:700}
+.one p{margin:6px 0 0;font-size:19px;font-weight:600;line-height:1.65}
+.stat{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--mist);border-radius:2px;padding:26px 28px;margin:30px 0}
+.stat .n{font-family:var(--serif);font-weight:900;font-size:96px;line-height:.9;letter-spacing:-.05em;color:var(--forest)}
+.stat .n small{font-size:36px;color:var(--rose)}
+.stat p{margin:0;font-size:16px}
+.stat cite{display:block;font-style:normal;color:var(--mute);font-size:13px;margin-top:6px}
+.quote{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:17px;color:#3a4540;border-left:3px solid var(--blush);padding:4px 0 4px 18px;margin:20px 0}
+.quote mark{background:var(--blush);font-style:normal;padding:0 3px}
+.body h2{font-family:var(--serif);font-weight:700;font-size:25px;letter-spacing:-.025em;margin:46px 0 12px;scroll-margin-top:20px}
+.body p{margin:0 0 16px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.three div{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:16px}
+.three b{display:block;font-family:var(--serif);font-size:28px;color:var(--forest);letter-spacing:-.03em;line-height:1.2}
+.three span{font-size:13.5px;color:var(--soft);line-height:1.55;display:block;margin-top:4px}
+.limit{border:1px dashed #b9c2bb;border-radius:2px;padding:16px 18px;font-size:15px;color:var(--soft)}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden;margin:14px 0}
+.tbl th,.tbl td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{background:var(--mist);font-size:13px;color:var(--forest)}
+.tbl tr.me td{background:#f7ece8;font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.pair div{background:#fbf3f1;border:1px solid #ecd3cb;border-radius:2px;padding:16px 18px;font-size:15px}
+.pair b{display:block;color:var(--rose);margin-bottom:4px}
+.steps{list-style:none;padding:0;margin:14px 0;counter-reset:s}
+.steps li{position:relative;padding:0 0 14px 46px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);margin:16px 0;border:1px solid var(--line);border-radius:2px;overflow:hidden;background:var(--card)}
+.tl div{padding:14px;border-right:1px solid var(--line)}
+.tl div:last-child{border-right:0}
+.tl b{display:block;font-family:var(--serif);font-size:20px;color:var(--forest)}
+.tl span{font-size:13px;color:var(--soft);line-height:1.5;display:block}
+.yt{display:flex;gap:16px;align-items:center;background:var(--ink);color:#fff;border-radius:2px;padding:16px 20px;margin:4px 0 26px;text-decoration:none}
+.yt .p{width:48px;height:48px;border-radius:2px;background:#e53a2f;display:grid;place-items:center;flex:none}
+.yt .p::after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.yt b{display:block;font-size:15px}
+.yt small{color:#aab3ae;font-size:13px}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--sage);font-weight:400;font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:8px 0 0;color:var(--soft)}
+.disc{font-size:13px;color:var(--mute);margin-top:10px}
+.author{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:center;background:var(--forest);color:#eef2ee;border-radius:2px;padding:24px;margin-top:46px}
+.author .ph{width:64px;height:64px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font-family:var(--serif);font-weight:900;color:var(--forest);font-size:24px}
+.author b{font-size:16px}
+.author p{margin:2px 0 12px;font-size:13.5px;color:#b9cbbf}
+.cta{display:flex;gap:8px;flex-wrap:wrap}
+.cta a{font-size:14px;font-weight:700;text-decoration:none;padding:9px 15px;border-radius:999px;border:1px solid #b9cbbf;color:#eef2ee}
+.cta a.p{background:var(--blush);border-color:var(--blush);color:var(--forest)}
+.next{margin-top:28px;font-size:14px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:28px;font-size:13px;color:var(--mute);text-align:center}
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;gap:30px;padding:34px 0}
+  .hero h1{font-size:34px}
+  .feat .big{font-size:100px}
+  .grid{grid-template-columns:1fr 1fr}
+  .alay{grid-template-columns:1fr;gap:10px}
+  .side .stick{position:static}
+  .side .toc{display:none}
+  .ahead h1{font-size:30px}
+}
+@media (max-width:620px){
+  .wrap,.mast,.ahead,.alay{padding-left:18px;padding-right:18px}
+  .grid{grid-template-columns:1fr}
+  .three,.pair{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr 1fr}
+  .tl div:nth-child(2){border-right:0}
+  .tl div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .stat{grid-template-columns:1fr}
+  .stat .n{font-size:80px}
+  .mast nav{display:none}
+}
+
+/* ── 청담 스타일 ── */
+body{font-weight:400;letter-spacing:-.005em}
+.pv{background:#141312;color:#c9b998;letter-spacing:.02em}
+.prog{background:var(--rose);height:2px}
+.mast{padding-top:30px;padding-bottom:18px;border-bottom:1px solid var(--line);max-width:none}
+.mast>*{}
+.logo{font-family:var(--lat);font-weight:400;font-size:26px;letter-spacing:.32em;gap:14px}
+.logo i{display:none}
+.logo span{font-family:var(--serif);font-size:13px;letter-spacing:.18em;color:var(--mute);font-weight:400;border-left:1px solid var(--line);padding-left:14px}
+.mast nav a{font-size:13px;letter-spacing:.04em}
+.hero{padding:84px 0 72px;gap:72px;border-bottom:1px solid var(--line)}
+.hero h1{font-weight:400;font-size:50px;line-height:1.42;letter-spacing:-.04em}
+.hero h1 span{box-shadow:none;font-style:normal;color:var(--rose)}
+.hero p{font-size:16px;line-height:1.95}
+.doc .ph{background:#141312;color:#d9c7a3;font-family:var(--lat);font-weight:400;border-radius:50%}
+.feat{background:#141312;padding:46px 44px 40px;border:1px solid #141312}
+.feat::after{display:none}
+.feat::before{content:"";position:absolute;inset:14px;border:1px solid rgba(201,185,152,.35);pointer-events:none}
+.feat:hover{transform:none;box-shadow:0 20px 40px -20px rgba(0,0,0,.45)}
+.feat .lab{color:#bfae8c;letter-spacing:.24em;font-size:11.5px}
+.feat .big{font-family:var(--lat);font-weight:300;font-size:168px;letter-spacing:-.02em;color:#efe4cf;margin:18px 0 10px}
+.feat .big small{font-family:var(--lat);font-weight:300;font-size:60px;color:#bfae8c}
+.feat h2{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.65;color:#f4efe6}
+.feat .meta{color:#9d917b;letter-spacing:.04em}
+.bar{padding:56px 0 26px}
+.seg{background:transparent;border-radius:0;padding:0;gap:26px}
+.seg button{padding:0 0 8px;border-radius:0;font-family:var(--serif);font-weight:500;font-size:19px;color:var(--mute);border-bottom:1px solid transparent}
+.seg button[aria-pressed=true]{background:transparent;box-shadow:none;color:var(--ink);border-bottom-color:var(--ink)}
+.seg em{font-family:var(--lat);font-size:16px}
+.chips button{border:0;border-radius:0;padding:4px 2px;margin-left:12px;font-size:14px;color:var(--mute)}
+.chips button[aria-pressed=true]{background:transparent;color:var(--ink);font-weight:600;box-shadow:inset 0 -1px 0 var(--rose)}
+.grid{gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent;padding:34px 32px 28px;min-height:330px}
+.card:hover{transform:none;background:var(--card);border-color:var(--line)}
+.card .tp{color:var(--rose);font-weight:500;letter-spacing:.08em}
+.card .num{font-family:var(--lat);font-weight:300;font-size:84px;letter-spacing:-.01em;color:var(--ink);margin:22px 0 8px}
+.card .num small{font-family:var(--lat);font-size:30px;color:var(--rose)}
+.card h3{font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.55}
+.card .ans{font-size:14px;line-height:1.75}
+.card .ft{letter-spacing:.03em}
+.card.v .play{background:transparent;border:1px solid var(--rose);border-radius:50%;width:62px;height:62px}
+.card.v .play::after{border-left-color:var(--rose)}
+.ahead{padding-top:56px}
+.ahead h1{font-weight:400;font-size:42px;line-height:1.45}
+.crumb{letter-spacing:.06em}
+.one{background:transparent;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:26px 0}
+.one .lab{color:var(--rose);letter-spacing:.2em}
+.one p{font-family:var(--serif);font-weight:500;font-size:20px;line-height:1.8}
+.stat{background:#141312;color:#efe4cf;padding:34px 36px}
+.stat .n{font-family:var(--lat);font-weight:300;font-size:120px;color:#efe4cf}
+.stat .n small{color:#bfae8c;font-size:44px}
+.stat p{color:#e8dfcf}
+.stat cite{color:#9d917b}
+.quote{font-family:var(--lat);font-size:21px;border-left:1px solid var(--rose);color:#3d3a36}
+.quote mark{background:transparent;color:var(--rose);font-style:italic}
+.body h2{font-weight:500;font-size:26px;padding-top:6px;border-top:1px solid var(--line);padding-top:30px}
+.three div,.pair div,.tl,.tbl{background:transparent}
+.three b,.tl b{font-family:var(--lat);font-weight:400;font-size:34px;color:var(--ink)}
+.tbl th{background:transparent;border-bottom:1px solid var(--ink);color:var(--ink);letter-spacing:.04em}
+.tbl tr.me td{background:#f1e9db}
+.pair div{background:transparent;border-color:var(--line)}
+.pair b{color:var(--rose)}
+.steps li::before{background:transparent;border:1px solid var(--ink);color:var(--ink);font-family:var(--lat);font-size:17px}
+.yt{background:#141312;border-radius:2px}
+.yt .p{background:transparent;border:1px solid #bfae8c;border-radius:50%}
+.yt .p::after{border-left-color:#efe4cf}
+.limit{border-style:solid;border-color:var(--line)}
+summary::after{color:var(--rose)}
+.author{background:#141312;border-radius:2px;padding:30px}
+.author .ph{background:transparent;border:1px solid #bfae8c;color:#efe4cf;font-family:var(--lat);font-weight:400}
+.author p{color:#9d917b}
+.cta a{border-radius:0;border-color:#5a5248;color:#efe4cf;letter-spacing:.02em}
+.cta a.p{background:#c9b998;border-color:#c9b998;color:#141312}
+.side h4{color:var(--rose);letter-spacing:.2em;font-weight:500}
+.toc a{border-left:1px solid var(--line)}
+.toc a:hover{border-color:var(--rose)}
+footer{letter-spacing:.04em}
+
+.hero{grid-template-columns:1.15fr .85fr}.hero h1{font-size:44px}
+.one{border-bottom:0}
+.grid{padding-bottom:0;margin-bottom:80px}
+@media (max-width:960px){.hero{grid-template-columns:1fr}.hero h1{font-size:36px}.feat .big{font-size:120px}.card .num{font-size:68px}}
+@media (max-width:620px){.logo{font-size:20px;letter-spacing:.24em}.logo span{display:none}.stat .n{font-size:96px}.grid{border-left:0}.card{border-right:0}}
+
+/* ── 다듬기 2 ── */
+.ph img{width:58%;height:auto;display:block}
+.author .ph img{width:56%}
+.logo .lm{width:30px;height:30px;margin-right:-4px}
+@media (max-width:620px){.logo .lm{width:24px;height:24px}}
+body{word-break:keep-all;overflow-wrap:break-word}
+@media (max-width:620px){.hero h1{font-size:31px}}
+.author{background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:1px solid var(--rose);padding:34px 34px 30px;grid-template-columns:72px 1fr;gap:22px;position:relative}
+.author::before{content:"";position:absolute;inset:8px;border:1px solid #efe7da;pointer-events:none}
+.author .ph{width:72px;height:72px;background:var(--paper);border:1px solid var(--rose);color:var(--rose);font-size:26px}
+.author b{font-family:var(--serif);font-weight:500;font-size:18px;color:var(--ink)}
+.author .role{display:block;font-family:var(--lat);font-style:italic;font-size:16px;color:var(--rose);margin-top:2px}
+.author p{color:var(--soft);margin:8px 0 16px}
+.author .cta a{border:1px solid var(--line);color:var(--ink);background:transparent;position:relative;z-index:1}
+.author .cta a:hover{border-color:var(--rose)}
+.author .cta a.p{background:var(--ink);border-color:var(--ink);color:#f3ece0}
+.hero .stats{display:flex;gap:34px;margin:30px 0 0;padding-top:24px;border-top:1px solid var(--line)}
+.hero .stats div{font-size:12.5px;color:var(--mute);letter-spacing:.04em}
+.hero .stats b{display:block;font-family:var(--lat);font-weight:400;font-size:34px;color:var(--ink);letter-spacing:0;line-height:1.1}
+.orn{display:flex;align-items:center;gap:14px;color:var(--rose);font-family:var(--lat);font-style:italic;font-size:17px;margin-bottom:18px}
+.orn::before{content:"";width:34px;height:1px;background:var(--rose)}
+.card .num{transition:color .3s}
+.card:hover .num{color:var(--rose)}
+.card .more{margin-top:14px;font-size:13px;color:var(--rose);opacity:0;transform:translateX(-4px);transition:.25s}
+.card:hover .more{opacity:1;transform:none}
+.foot2{max-width:1120px;margin:0 auto;padding:46px 28px 54px;display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap;border-top:1px solid var(--line)}
+.foot2 .wm{font-family:var(--lat);font-size:30px;letter-spacing:.34em}
+.foot2 p{margin:6px 0 0;font-size:13px;color:var(--mute);line-height:1.8}
+.foot2 .r{text-align:right}
+footer{display:none}
+@media (max-width:620px){.hero .stats{gap:22px}.foot2 .r{text-align:left}.author{grid-template-columns:1fr;padding:26px}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<div class="pv">미리보기 · 실제 주소는 notes.mymeclinic.com 예정 · 이번 미리보기에서 열리는 글은 광노화(논문)와 스킨보톡스(영상) 두 편이에요</div>
+<header class="mast">
+  <a class="logo" href="#/"><img class="lm" src="mark_gold.png" alt="">MYME<span>피부 논문 노트</span></a>
+  <nav><a href="#/">전체 노트</a><a href="https://mymeclinic.com/">마이미의원</a><a href="https://link.mymeclinic.com/yt">닥터마이미 TV</a></nav>
+</header>
+<main class="home">
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <div class="orn">Evidence-based skin notes</div>
+        <h1>진료실에서 자주 듣는 질문,<br><span>숫자와 근거로</span> 답합니다</h1>
+        <p>광고 문구 대신 논문 초록 속 숫자, 그리고 원장이 직접 설명하는 영상으로 피부와 시술을 정리해 둔 노트예요. 모든 글에 출처가 달려 있어요.</p>
+        <div class="doc"><div class="ph" aria-hidden="true"><img src="mark_light.png" alt=""></div><div><b>정지원 대표원장</b><small>마이미의원 · 선릉역 5·6번 출구 1분</small></div></div>
+        <div class="stats"><div><b>7</b>논문 노트</div><div><b>29</b>참고 논문</div><div><b>114</b>영상 노트</div></div>
+      </div>
+      <a class="feat" href="#/n/photoaging">
+        <div class="lab">이번 주 노트 · 광노화</div>
+        <div class="big">80<small>%</small></div>
+        <h2>얼굴에 보이는 노화 신호의 약 80%는 나이가 아니라 자외선 때문이었어요</h2>
+        <div class="meta">2026.12.15 · 논문 4편 · 5분 읽기</div>
+      </a>
+    </section>
+    <div class="bar">
+      <div class="seg" role="group" aria-label="노트 종류">
+        <button type="button" data-k="n" aria-pressed="true">논문 노트<em>7</em></button>
+        <button type="button" data-k="v" aria-pressed="false">영상 노트<em>114</em></button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="주제"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</main>
+
+<article class="art" id="a-photoaging">
+  <div class="ahead">
+    <div class="crumb"><a href="#/">피부 논문 노트</a> · 논문 노트 · 노화</div>
+    <h1>광노화·기미·잔주름, 나이 탓일까? 얼굴 노화 신호의 약 80%는 자외선</h1>
+    <div class="doc"><div class="ph" aria-hidden="true"><img src="mark_light.png" alt=""></div><div><b>정지원 대표원장 · 마이미의원</b><small>2026년 12월 15일 · 참고 논문 4편</small></div></div>
+  </div>
+  <div class="alay">
+    <div class="body">
+      <div class="one"><div class="lab">한 줄 답</div><p>겨울에도 선크림은 매일 바르는 게 좋아요. 얼굴에 보이는 노화 신호의 약 80%가 자외선 때문이라는 연구가 있고, 매일 바른 그룹은 4.5년 동안 피부 노화가 24% 덜 진행됐어요.</p></div>
+      <h2 id="p1">논문이 말한 숫자</h2>
+      <div class="stat"><div class="n">80<small>%</small></div><p>얼굴에 보이는 노화 신호 가운데 자외선 때문으로 보이는 비율<cite>Flament 외 · Clin Cosmet Investig Dermatol 2013 · 30~78세 여성 298명</cite></p></div>
+      <div class="quote">“Indeed UV exposure seems to be responsible for <mark>80% of visible facial aging signs</mark>.”</div>
+      <p>연구진은 햇빛을 즐기는 그룹과 피하는 그룹의 얼굴을 주름·피부결, 처짐, 붉은기, 색소 네 가지로 나눠 점수를 매겼어요. 색소 차이가 가장 뚜렷했고 주름과 결도 햇빛의 영향을 받았어요. 반면 처짐은 햇빛보다 나이를 따라가는 경향이었어요.</p>
+      <h2 id="p2">자외선은 피부 속에서 무슨 일을 할까</h2>
+      <p>자외선을 받으면 콜라겐을 끊는 효소(MMP)가 늘어나요. 이 효소들이 진피의 콜라겐을 분해하면서 피부를 받치는 결합 조직이 조금씩 망가져요. 한 번 탄다고 바로 늙는 게 아니라, 매일 쌓인 햇빛이 잔주름과 결, 색소로 드러나는 거예요.</p>
+      <h2 id="p3">다른 연구에서는</h2>
+      <div class="three">
+        <div><b>903명</b><span>호주에서 4.5년 동안 지켜본 무작위 연구</span></div>
+        <div><b>24%</b><span>선크림을 매일 바른 그룹이 노화가 덜 진행된 정도</span></div>
+        <div><b>55세 미만</b><span>중년까지 포함한 결과라 지금 시작해도 의미 있어요</span></div>
+      </div>
+      <h2 id="p4">원장 코멘트</h2>
+      <p>차이를 만든 건 「가끔」이 아니라 매일 바르는 습관이었어요. 기미·잡티·잔주름처럼 겉의 노화는 햇빛 관리로 꽤 달라질 수 있어요. 이미 생긴 색소나 탄력 저하는 시술로 되돌리고, 선크림으로 지킬 때 결과가 오래가요.</p>
+      <div class="limit"><b>이 연구의 한계</b> · 80% 연구는 프랑스 백인 여성, 24% 연구는 손등 피부를 잰 결과라 한국인 얼굴에 그대로 옮기긴 어려워요. 결과는 사람마다 달라요.</div>
+      <h2 id="p5">자주 묻는 질문</h2>
+      <details><summary>겨울에도 선크림을 발라야 하나요?</summary><p>네. 연구에서 차이를 만든 건 계절이 아니라 매일 바르는 습관이었어요.</p></details>
+      <details><summary>처짐도 햇빛 때문인가요?</summary><p>이 연구에서 처짐은 햇빛보다 나이를 따라가는 경향이었어요. 처짐은 얼굴뼈·지방 변화의 영향도 커요.</p></details>
+      <details><summary>이미 생긴 기미·잡티는 어떻게 하나요?</summary><p>피부 상태에 따라 토닝이나 색소 레이저로 정리하고, 이후 매일 선크림으로 다시 생기는 걸 줄여요. 진료 때 피부 상태를 보고 정해요.</p></details>
+      <div class="author"><div class="ph" aria-hidden="true"><img src="mark_gold.png" alt=""></div><div><b>정지원</b><span class="role">Representative Director, MYME Clinic</span><p>서울 강남구 테헤란로 333 11층 · 선릉역 5·6번 출구 1분 · 02-563-2332</p><div class="cta"><a class="p" href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a><a href="http://pf.kakao.com/_GSMxlxj/chat">카톡 상담</a></div></div></div>
+      <p class="next">다음 노트 → PN 스킨부스터, 논문은 뭐라고 할까</p>
+    </div>
+    <aside class="side"><div class="stick">
+      <h4>이 글의 순서</h4>
+      <nav class="toc"><a href="#p1">논문이 말한 숫자</a><a href="#p2">피부 속에서 일어나는 일</a><a href="#p3">다른 연구에서는</a><a href="#p4">원장 코멘트</a><a href="#p5">자주 묻는 질문</a></nav>
+      <h4 style="margin-top:26px">참고 논문</h4>
+      <ol>
+        <li>Flament F, et al. Effect of the sun on visible clinical signs of aging in Caucasian skin. <i>Clin Cosmet Investig Dermatol</i>. 2013;6:221-232. <a href="https://pubmed.ncbi.nlm.nih.gov/24101874/">PubMed</a></li>
+        <li>Hughes MCB, et al. Sunscreen and prevention of skin aging: a randomized trial. <i>Ann Intern Med</i>. 2013;158(11):781-790. <a href="https://pubmed.ncbi.nlm.nih.gov/23732711/">PubMed</a></li>
+        <li>Yaar M, Gilchrest BA. Photoageing: mechanism, prevention and therapy. <i>Br J Dermatol</i>. 2007;157(5):874-887. <a href="https://pubmed.ncbi.nlm.nih.gov/17711532/">PubMed</a></li>
+        <li>Quan T, et al. Matrix-degrading metalloproteinases in photoaging. <i>J Investig Dermatol Symp Proc</i>. 2009;14(1):20-24. <a href="https://pubmed.ncbi.nlm.nih.gov/19675548/">PubMed</a></li>
+      </ol>
+      <p class="disc">※ 1번 논문은 저자 일부가 화장품 회사(L'Oréal, Biotherm) 소속이라고 밝혀져 있어요.</p>
+    </div></aside>
+  </div>
+</article>
+
+<article class="art" id="a-skinbotox">
+  <div class="ahead">
+    <div class="crumb"><a href="#/">피부 논문 노트</a> · 영상 노트 · 보톡스</div>
+    <h1>스킨보톡스, 일반 보톡스와 뭐가 다를까? 잘 맞는 사람·피해야 할 부위·효과 보는 법</h1>
+    <div class="doc"><div class="ph" aria-hidden="true"><img src="mark_light.png" alt=""></div><div><b>정지원 대표원장 · 마이미의원</b><small>영상 13분 34초를 글로 정리 · 4분 읽기</small></div></div>
+  </div>
+  <div class="alay">
+    <div class="body">
+      <a class="yt" href="https://youtu.be/hYDmIDvJqoU" target="_blank" rel="noopener"><span class="p" aria-hidden="true"></span><span><b>원장이 직접 설명하는 영상으로 보기 · 13:34</b><small>보톡스로 리프팅까지! 모공·잔주름·홍조 2주 만에 싹 지우는 스킨보톡스 완전 정복</small></span></a>
+      <div class="one"><div class="lab">한 줄 답</div><p>스킨보톡스는 묽게 희석한 보톡스를 피부 얕은 층(진피)에 촘촘히 넣어 모공·피지·홍조·잔주름을 함께 개선하는 시술이에요. 1주쯤 효과가 시작해 2주에 자연스럽게 완성되고, 보통 3~4개월 유지돼요.</p></div>
+      <h2 id="v1">보톡스의 세 가지 종류</h2>
+      <table class="tbl">
+        <tr><th>종류</th><th>어디에</th><th>하는 일</th><th>유지</th></tr>
+        <tr><td>근육 보톡스</td><td>사각턱 · 종아리</td><td>과하게 발달한 근육의 부피 감소</td><td>약 6개월</td></tr>
+        <tr><td>주름 보톡스</td><td>이마 · 미간 · 눈가</td><td>표정 근육 움직임을 줄여 주름 생성 억제</td><td>약 3개월</td></tr>
+        <tr class="me"><td>스킨보톡스</td><td>진피 (피부 얕은 층)</td><td>피부 자체의 결과 톤을 개선</td><td>3~4개월</td></tr>
+      </table>
+      <p>일반 보톡스가 한 곳에 집중해서 물을 주는 거라면, 스킨보톡스는 분무기로 얼굴 전체에 안개처럼 고르게 뿌리는 거예요.</p>
+      <h2 id="v2">이런 분께 잘 맞습니다</h2>
+      <ol class="steps">
+        <li><b>화장이 모공에 자꾸 끼는 분</b><br>피지선을 살짝 억제해 화장이 오래가요. 효과가 가장 드라마틱하게 나와요.</li>
+        <li><b>앞볼 모공이 스트레스인 분</b><br>레이저를 여러 번 받기 부담스러울 때 좋아요.</li>
+        <li><b>2~3주 안에 중요한 일정이 있는 분</b><br>바로 일상 복귀가 되고 1주쯤이면 효과가 나타나요.</li>
+      </ol>
+      <p>다만 피부 장벽이 많이 약해진 예민한 피부는 주사 자극으로 더 붉어질 수 있어서, 장벽 관리를 먼저 권해요.</p>
+      <h2 id="v3">피해야 할 두 부위</h2>
+      <div class="pair">
+        <div><b>입가 · 팔자 주변</b>근육이 복잡해 비대칭 미소나 발음 불편이 생길 수 있어요. 팔자는 탄력 문제라 탄력 시술이 더 안전해요.</div>
+        <div><b>눈 바로 아래</b>애교살이 사라지거나 눈밑 지방이 더 도드라질 수 있어요. 눈가는 눈가 전용 시술이 자연스러워요.</div>
+      </div>
+      <h2 id="v4">효과가 없거나 어색했다면</h2>
+      <p>대부분 셋 중 하나예요. <b>너무 깊게</b> 맞아 표정 근육까지 닿았거나, <b>너무 진하게 듬성듬성</b> 맞았거나, <b>누구에게나 똑같이</b> 얼굴 전체를 맞은 경우예요. 사람마다 집중할 부위와 깊이, 양이 달라서 스킨보톡스는 「디자인 시술」이에요.</p>
+      <h2 id="v5">시술 후 경과</h2>
+      <div class="tl">
+        <div><b>직후</b><span>올록볼록한 엠보싱은 대개 귀가 길에 가라앉아요</span></div>
+        <div><b>~1주</b><span>멍·주사 자국은 보통 1주 안에 사라져요</span></div>
+        <div><b>1~2주</b><span>1주쯤 시작해 2주에 자연스럽게 완성돼요</span></div>
+        <div><b>3~4개월</b><span>유지 기간이에요. 최소 3개월 간격을 지켜요</span></div>
+      </div>
+      <p>시술 후 1주 정도는 심한 운동, 사우나, 음주, 흡연을 피해 주세요. 열이 오르면 염증이 생길 수 있고, 보톡스는 열에 약해요.</p>
+      <h2 id="v6">자주 묻는 질문</h2>
+      <details><summary>묽게 넣으니까 더 자주 맞아도 되나요?</summary><p>아니에요. 희석과 상관없이 보톡스 성분이 몸에 들어가서, 자주 맞으면 내성 가능성이 올라가요. 최소 3개월 간격을 지키고, 장기적으로는 불순물을 줄인 순수 톡신 제품이 유리해요.</p></details>
+      <details><summary>기계(인젝터)로 맞으면 덜 아프지 않나요?</summary><p>원장이 여러 번 시도해 봤지만 효과는 손주사를 따라가지 못했어요. 대신 마취크림을 충분히 바르고 진동기 같은 통증 완화 도구를 써요.</p></details>
+      <details><summary>효과는 언제 보이나요?</summary><p>1주 후부터 느껴지기 시작해 2주 뒤에 가장 자연스럽게 완성돼요.</p></details>
+      <div class="author"><div class="ph" aria-hidden="true"><img src="mark_gold.png" alt=""></div><div><b>정지원</b><span class="role">Representative Director, MYME Clinic</span><p>서울 강남구 테헤란로 333 11층 · 선릉역 5·6번 출구 1분 · 02-563-2332</p><div class="cta"><a class="p" href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a><a href="http://pf.kakao.com/_GSMxlxj/chat">카톡 상담</a><a href="https://youtu.be/hYDmIDvJqoU">영상 보기</a></div></div></div>
+    </div>
+    <aside class="side"><div class="stick">
+      <h4>이 글의 순서</h4>
+      <nav class="toc"><a href="#v1">보톡스 세 가지</a><a href="#v2">잘 맞는 사람</a><a href="#v3">피해야 할 부위</a><a href="#v4">효과가 없었다면</a><a href="#v5">시술 후 경과</a><a href="#v6">자주 묻는 질문</a></nav>
+      <h4 style="margin-top:26px">이 글의 출처</h4>
+      <p>닥터마이미 유튜브 「보톡스로 리프팅까지! 스킨보톡스 완전 정복」 영상에서 원장이 말한 내용을 정리했어요. <a href="https://youtu.be/hYDmIDvJqoU">영상 보기</a></p>
+    </div></aside>
+  </div>
+</article>
+
+<div class="foot2"><div><div class="wm">MYME</div><p>피부 논문 노트 · 마이미의원 정지원<br>이 노트는 일반 정보이며, 시술은 진료 후 피부 상태에 맞춰 진행해요</p></div><div class="r"><p>서울 강남구 테헤란로 333 11층<br>선릉역 5·6번 출구 1분 · 02-563-2332</p></div></div>
+<footer>피부 논문 노트 · 마이미의원 정지원 · 이 노트는 일반 정보이며, 시술은 진료 후 피부 상태에 맞춰 진행해요</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+var N=[
+ {id:'photoaging',tp:'노화',num:'80',u:'%',t:'광노화·기미·잔주름, 나이 탓일까?',a:'얼굴 노화 신호의 약 80%는 자외선 때문이었어요',m:'12.15 · 논문 4편'},
+ {id:'',tp:'처짐',num:'30~50',u:'세',t:'볼처짐·팔자주름, 피부 탓만일까?',a:'얼굴뼈 변화는 30~50세에 가장 크게 나타났어요',m:'12.14 · 논문 5편'},
+ {id:'',tp:'리프팅',num:'5',u:'mm',t:'울쎄라 vs 볼뉴머, 뭐가 다를까?',a:'초음파는 최대 5mm 깊이에 1mm³보다 작은 점을 만들어요',m:'12.13 · 논문 5편'},
+ {id:'',tp:'리프팅',num:'12',u:'주',t:'울쎄라 효과는 언제부터?',a:'한 번 시술 뒤 12주와 24주에 탄력이 의미 있게 높아졌어요',m:'12.12 · 논문 4편'},
+ {id:'',tp:'리프팅',num:'2',u:'%',t:'울쎄라·슈링크 부작용, 얼마나 드물까?',a:'흔한 일시 반응 말고 다른 부작용은 2% 정도였어요',m:'12.11 · 논문 4편'},
+ {id:'',tp:'리프팅',num:'86',u:'%',t:'티타늄 리프팅 5회, 몇 %가 좋아졌을까?',a:'의사 평가로 86%가 25% 넘게 좋아졌어요',m:'12.10 · 논문 3편'},
+ {id:'',tp:'눈가',num:'2',u:'mm',t:'아이울쎄라 1회, 눈썹이 몇 mm 올라갈까?',a:'이마 초음파 1회 뒤 눈썹이 평균 약 1.7mm 올라갔어요',m:'12.08 · 논문 4편'}
+];
+var V=[
+ {id:'skinbotox',tp:'보톡스',t:'스킨보톡스, 일반 보톡스와 뭐가 다를까?',a:'잘 맞는 사람, 피해야 할 두 부위, 효과 보는 법',m:'영상 13:34'},
+ {id:'',tp:'스킨부스터',t:'리투오 맞기 전 꼭 보세요! 리쥬란·쥬베룩과 차이',a:'',m:'영상 10:22'},
+ {id:'',tp:'리프팅',t:'울쎄라 600샷 효과 제대로 보려면? 실제 시술 전 과정',a:'',m:'영상 12:52'},
+ {id:'',tp:'시술 고르기',t:'의사가 말하는 비추천 시술 5가지',a:'',m:'영상 13:03'},
+ {id:'',tp:'리프팅',t:'슈링크, 이거 모르면 돈 낭비입니다',a:'',m:'영상 9:44'},
+ {id:'',tp:'스킨부스터',t:'무통 리쥬란, 리쥬란 더 이상 아프게 맞지 말자',a:'',m:'영상 7:10'}
+];
+var kind='n',topic='전체';
+var grid=document.getElementById('grid'),chips=document.getElementById('chips'),toast=document.getElementById('toast'),tt;
+function say(s){toast.textContent=s;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},2200)}
+function render(){
+  var L=kind==='n'?N:V;
+  var tps=['전체'];L.forEach(function(x){if(tps.indexOf(x.tp)<0)tps.push(x.tp)});
+  if(tps.indexOf(topic)<0)topic='전체';
+  chips.innerHTML=tps.map(function(t){return '<button type="button" aria-pressed="'+(t===topic)+'">'+t+'</button>'}).join('');
+  grid.innerHTML=L.filter(function(x){return (topic==='전체'&&!(kind==='n'&&x.id==='photoaging'))||(topic!=='전체'&&x.tp===topic)}).map(function(x){
+    var href=x.id?'#/'+kind+'/'+x.id:'#/';
+    if(kind==='n')return '<a class="card" href="'+href+'" data-ok="'+(x.id?1:0)+'"><div class="top"><span class="tp">'+x.tp+'</span><span>논문 노트</span></div><div class="num">'+x.num+'<small>'+x.u+'</small></div><h3>'+x.t+'</h3><p class="ans">'+x.a+'</p><div class="ft">'+x.m+'</div></a>';
+    return '<a class="card v" href="'+href+'" data-ok="'+(x.id?1:0)+'"><div class="top"><span class="tp">'+x.tp+'</span><span>영상 노트</span></div><div class="play" aria-hidden="true"></div><h3>'+x.t+'</h3>'+(x.a?'<p class="ans">'+x.a+'</p>':'')+'<div class="ft">'+x.m+'</div></a>';
+  }).join('');
+}
+document.querySelector('.seg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;kind=b.dataset.k;topic='전체';[].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===b)});render()});
+chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;topic=b.textContent;render()});
+grid.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&a.dataset.ok==='0'){e.preventDefault();say('미리보기에서는 두 편만 열립니다')}});
+function route(){
+  var h=location.hash||'#/';var m=h.match(/^#\/(n|v)\/(\w+)/);
+  document.querySelectorAll('.art').forEach(function(a){a.classList.remove('on')});
+  if(m){var map={photoaging:'a-photoaging',skinbotox:'a-skinbotox'};var el=document.getElementById(map[m[2]]);if(el){el.classList.add('on');document.body.classList.add('read');window.scrollTo(0,0);return}}
+  document.body.classList.remove('read');
+}
+window.addEventListener('hashchange',function(){if(!location.hash||location.hash.indexOf('#/')===0)route()});
+document.addEventListener('click',function(e){var a=e.target.closest('.toc a');if(!a)return;e.preventDefault();var t=document.querySelector(a.getAttribute('href'));if(t)t.scrollIntoView()});
+window.addEventListener('scroll',function(){var r=document.body.classList.contains('read');var h=document.documentElement;var p=r?h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight):0;document.getElementById('prog').style.width=(p*100)+'%'},{passive:true});
+render();route();
+})();
+</script>
+</body>
+</html>

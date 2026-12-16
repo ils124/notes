@@ -8,7 +8,7 @@ from PIL import Image
 SITE = 'https://notes.mymeclinic.com'
 ROOT = os.path.dirname(__file__)
 OUT = os.path.join(ROOT, 'build')
-PREVIEW = '/home/claude/notes/index.html'
+PREVIEW = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'preview.html')  # 처음 미리보기 원본(일부 본문을 여기서 읽음)
 BOOK = 'https://booking.naver.com/booking/13/bizes/767835'
 KAKAO = 'http://pf.kakao.com/_GSMxlxj/chat'
 FOOT_NOTE = '이 노트는 일반 정보이며, 시술은 진료 후 피부 상태에 맞춰 진행해요'
