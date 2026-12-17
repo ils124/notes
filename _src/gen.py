@@ -344,6 +344,25 @@ def main():
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u,d in urls) + '</urlset>\n')
     w('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     w('CNAME', 'notes.mymeclinic.com\n')
+    # AI 안내 파일(llms.txt): 병원 기본 정보 + 노트 목록 (2026-12-17)
+    from boards import BOARD_NAMES
+    L = ['# 마이미의원 선릉 · 피부 논문 노트', '',
+         '> 마이미의원 대표원장 정지원이 피부·시술 논문과 원장 유튜브(닥터마이미) 영상 내용을 정리한 노트입니다. 논문 숫자와 원장이 실제로 말한 내용만 담았습니다.', '',
+         '## 병원 정보',
+         '- 이름: 마이미의원 선릉 (진료과목 피부과)',
+         '- 주소: 서울 강남구 테헤란로 333 신도벤처타워 11층 (선릉역 5·6번 출구 도보 1분)',
+         '- 진료시간: 평일 10:30–20:00 (점심 14:00–15:00), 토요일 10:00–15:00 (점심시간 없음), 일요일·공휴일 휴진',
+         '- 전화: 02-563-2332',
+         '- 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/767835 · 카카오톡 http://pf.kakao.com/_GSMxlxj/chat',
+         '- 홈페이지: https://mymeclinic.com/ · 유튜브 닥터마이미: https://www.youtube.com/@DR.MYMEtv',
+         '- 가격은 달마다 이벤트가 바뀌어 이 파일에 적지 않습니다. 최신 이벤트: https://mymeclinic.com/bbs/board.php?bo_table=10_4', '',
+         '## 시술 설명 페이지 (홈페이지)']
+    L += [f'- {v}: https://mymeclinic.com/bbs/board.php?bo_table={k}' for k, v in BOARD_NAMES.items()]
+    L += ['', '## 논문 노트']
+    L += [f"- [{n['title']}]({SITE}/n/{n['slug']}/)" for n in notes]
+    L += ['', '## 영상 노트 (원장 유튜브 정리)']
+    L += [f"- [{v['title']}]({SITE}/v/{v['slug']}/)" for v in vids]
+    w('llms.txt', '\n'.join(L) + '\n')
     # 공유 미리보기 그림(og:image): 논문 노트 = 사진2, 영상 노트 = 유튜브 썸네일, 그 외 = 병원 대표 그림
     ytmap = {x['slug']: x['yt'] for x in vids if x.get('yt')}
     for dp, _, fs in os.walk(OUT):
