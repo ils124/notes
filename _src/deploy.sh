@@ -4,7 +4,7 @@ set -e
 SRC="$(cd "$(dirname "$0")" && pwd)"; REPO="$1"
 python3 "$SRC/gen.py"
 cd "$REPO"
-find . -mindepth 1 -maxdepth 1 ! -name .git ! -name _src -exec rm -rf {} +
+find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .gitignore ! -name _src -exec rm -rf {} +
 cp -r "$SRC/build/." .
 mkdir -p _src
 if [ "$(cd _src && pwd)" != "$SRC" ]; then
