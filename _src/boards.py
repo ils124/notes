@@ -16,6 +16,7 @@ BOARDS = {
  '7_1': ['smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
  '7_5': ['sylfirm-x','smooth-skin-order'],                         # 실펌X
  '8_3': ['pdlla-juvelook'],
+ '8_7': ['ha-skinbooster-revive'],                              # 벨로테로 리바이브
  '8_5': ['retouo-10-questions'],                                  # 리투오
  '3_4': ['overdone-treatments-5'],                                 # 실리프팅                                         # 쥬베룩
 }
