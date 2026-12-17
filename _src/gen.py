@@ -1,5 +1,9 @@
 import os, re, json, html, shutil, sys
 NOMAX = {"eRL5omztRH4"}  # maxres 썸네일 없는 영상
+def updt(d):
+    # 구글 동영상 구조화 데이터: 날짜+시간+시간대(KST) 형식 필요 (12/17 Search Console 경고)
+    return d if "T" in d else f"{d}T09:00:00+09:00"
+
 def ythumb(i): return f"https://i.ytimg.com/vi/{i}/" + ("sddefault.jpg" if i in NOMAX else "maxresdefault.jpg")
 sys.path.insert(0, os.path.dirname(__file__))
 from notes_data import NOTES, EXTRA
@@ -169,7 +173,7 @@ def video_page(v, allnotes):
     faq = re.findall(r'<summary>(.*?)</summary><p>(.*?)</p>', raw)
     faq = [(plain(q), plain(a)) for q,a in faq]
     v2 = dict(v); v2['refs'] = []
-    extra = ldjson(v2, url, faq) + f'<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":v["card_t"],"description":v["desc"],"thumbnailUrl":ythumb(v["yt"]),"uploadDate":v["date"],"embedUrl":f"https://www.youtube.com/embed/{v["yt"]}","contentUrl":f"https://youtu.be/{v["yt"]}"}, ensure_ascii=False)}</script>\n'
+    extra = ldjson(v2, url, faq) + f'<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":v["card_t"],"description":v["desc"],"thumbnailUrl":ythumb(v["yt"]),"uploadDate":updt(v["date"]),"embedUrl":f"https://www.youtube.com/embed/{v["yt"]}","contentUrl":f"https://youtu.be/{v["yt"]}"}, ensure_ascii=False)}</script>\n'
     raw = re.sub(r'<a class="yt"[^>]*>.*?</a>', yt_embed(v['yt'], v['card_t'], 2), raw, count=1, flags=re.S)
     raw = raw.replace('<a class="p" href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a>', '<a class="p" href="https://link.mymeclinic.com/nt">예약 · 상담 · 이달의 이벤트</a><a href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a>')
     raw = raw.replace('<h2 id="v6">', '<figure class="fig cap"><img src="../../img/skinbotox-1.jpg" alt="스킨보톡스 핵심 요약" loading="lazy"><figcaption>영상 핵심 요약: 피부 자체를 개선하는 시술, 눈 밑·입가는 피하고, 시술자의 숙련도가 중요해요</figcaption></figure><h2 id="v6">', 1)
@@ -228,7 +232,7 @@ def vnote_page(v, allnotes):
   </div>
 </article>'''
     v2 = dict(v); v2['refs'] = []
-    vo = {"@context":"https://schema.org","@type":"VideoObject","name":v['title'],"description":v['desc'],"thumbnailUrl":ythumb(v['yt']),"uploadDate":v['date'],"embedUrl":f"https://www.youtube.com/embed/{v['yt']}","contentUrl":ytu}
+    vo = {"@context":"https://schema.org","@type":"VideoObject","name":v['title'],"description":v['desc'],"thumbnailUrl":ythumb(v['yt']),"uploadDate":updt(v['date']),"embedUrl":f"https://www.youtube.com/embed/{v['yt']}","contentUrl":ytu}
     extra = ldjson(v2, url, v['faq']) + f'<script type="application/ld+json">{json.dumps(vo, ensure_ascii=False)}</script>\n'
     return page(v['title'] + ' · 피부 논문 노트', v['desc'], url, depth, extra, body + others(v, allnotes, depth)).replace('</body>', YT_JS + '\n</body>')
 
