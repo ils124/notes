@@ -7,6 +7,9 @@ cd "$REPO"
 find . -mindepth 1 -maxdepth 1 ! -name .git ! -name _src -exec rm -rf {} +
 cp -r "$SRC/build/." .
 mkdir -p _src
+if [ "$(cd _src && pwd)" != "$SRC" ]; then
 for f in gen.py notes_data.py videos_data.py boards.py style.css mark_gold.png mark_light.png README.md deploy.sh preview.html; do cp "$SRC/$f" _src/; done
 mkdir -p _src/caps _src/figs; cp "$SRC"/caps/*.jpg _src/caps/; cp "$SRC"/figs/*.jpg _src/figs/
+fi
 git add -A
+git commit -qm "${2:-update notes}" && git push -q origin main
