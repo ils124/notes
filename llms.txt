@@ -2,14 +2,14 @@
 
 > 마이미의원 대표원장 정지원이 피부·시술 논문과 원장 유튜브(닥터마이미) 영상 내용을 정리한 노트입니다. 논문 숫자와 원장이 실제로 말한 내용만 담았습니다.
 
-## 병원 정보
+병원 공식 정보(진료 방식, 원장 약력, 시술 설명, 자주 묻는 질문)는 홈페이지 안내 파일을 기준으로 봐 주세요: https://mymeclinic.com/llms.txt
+
+## 병원 기본 정보
 - 이름: 마이미의원 선릉 (진료과목 피부과)
 - 주소: 서울 강남구 테헤란로 333 신도벤처타워 11층 (선릉역 5·6번 출구 도보 1분)
 - 진료시간: 평일 10:30–20:00 (점심 14:00–15:00), 토요일 10:00–15:00 (점심시간 없음), 일요일·공휴일 휴진
 - 전화: 02-563-2332
-- 예약: 네이버 예약 https://booking.naver.com/booking/13/bizes/767835 · 카카오톡 http://pf.kakao.com/_GSMxlxj/chat
-- 홈페이지: https://mymeclinic.com/ · 유튜브 닥터마이미: https://www.youtube.com/@DR.MYMEtv
-- 가격은 달마다 이벤트가 바뀌어 이 파일에 적지 않습니다. 최신 이벤트: https://mymeclinic.com/bbs/board.php?bo_table=10_4
+- 홈페이지: https://mymeclinic.com/
 
 ## 시술 설명 페이지 (홈페이지)
 - 입술필러: https://mymeclinic.com/bbs/board.php?bo_table=2_1
