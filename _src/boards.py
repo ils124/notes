@@ -1,6 +1,8 @@
 # 홈페이지 시술 페이지(bo_table) → 아래쪽에 붙일 노트(slug) 순서
 # 새 노트를 만들면 여기 해당 시술 페이지 줄에 slug만 추가 → boards.json → 홈페이지가 몇 시간 안에 자동 반영
 BOARDS = {
+ '5_2': ['men-treatment-tier'],
+ '12_2': ['men-treatment-tier'],
  '3_1': ['ulthera-600-shots','ultrasound-lifting-timeline','hifu-side-effects','eye-ultrasound-lifting','ultrasound-vs-rf'],  # 울쎄라
  '3_3': ['volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
  '3_6': ['titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
@@ -8,15 +10,15 @@ BOARDS = {
  '2_5': ['skin-botox'],                                            # 스킨보톡스
  '6_2': ['botox-mechanism', 'titanium-salivary-botox','overdone-treatments-5','botox-forehead-glabella-crowsfeet','skin-botox'],        # 보톡스
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
- '8_1': ['pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
+ '8_1': ['skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
  '8_2': ['hydration-treatments'],                                  # 엑소좀
- '7_4': ['hydration-treatments'],                                  # 피부관리
+ '7_4': ['skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
  '4_1': ['laser-toning','photoaging'],                             # 기미/잡티/주근깨
  '4_2': ['seborrheic-keratosis'],                                  # 점·비립종·사마귀·쥐젖
  '7_1': ['smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
  '7_5': ['sylfirm-x','smooth-skin-order'],                         # 실펌X
- '8_3': ['nasolabial-fold-3-types','pdlla-juvelook'],              # 쥬베룩
- '6_1': ['nasolabial-fold-3-types'],                              # 필러
+ '8_3': ['juvelook-volume-procedure', 'nasolabial-fold-3-types','pdlla-juvelook'],              # 쥬베룩
+ '6_1': ['juvelook-volume-procedure', 'nasolabial-fold-3-types'],                              # 필러
  '8_7': ['ha-skinbooster-revive'],                              # 벨로테로 리바이브
  '8_5': ['retouo-where-to-inject','retouo-10-questions'],                                  # 리투오
  '3_4': ['overdone-treatments-5'],                                 # 실리프팅
