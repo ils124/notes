@@ -417,3 +417,44 @@ NOTES.insert(0, {
  ],
  'disc':'',
 })
+
+EXTRA['botox-duration'] = dict(src='/home/claude/blog1220', fig2=2, fig3=3, fig5=True,
+  talk=[('4개월은 딱 정해진 날짜가 아니에요','120일은 중간값이라 더 오래 가는 분도, 조금 빨리 풀리는 분도 있어요. 3개월쯤부터 거울을 보시면서 편하게 말씀해 주세요.'),
+        ('가만히 있을 때가 더 오래 가요','찡그릴 때 기준 120일, 가만히 있을 때 기준 131일이었어요. 그래서 표정 지을 때 주름이 먼저 살짝 돌아오는 느낌이 들 수 있어요.'),
+        ('양을 무작정 늘리진 않아요','연구에서는 양이 늘수록 오래 갔지만, 근육 크기, 표정 습관, 이마 힘으로 눈을 뜨는지까지 보고 양과 자리를 정해야 해요. 너무 많으면 눈이 무거워 보일 수 있어요.'),
+        ('내 얼굴에 맞춘 설계가 중요해요','같은 양이어도 근육 힘과 부위에 따라 결과는 사람마다 달라요. 주사 자리에 작은 멍이나 붓기가 생길 수 있는데, 보통 며칠이면 가라앉아요.')],
+  recs=[('고민','이런 경우','추천 조합'),('표정 주름','이마 · 미간 · 눈가','주름 보톡스'),('잔주름 · 결','가만히 있어도 보여요','얼굴전체 스킨보톡스'),('눈가 잔주름','얇고 자글자글한 피부','리쥬란HB플러스 + 주름 보톡스'),('깊은 이마 주름','자국으로 남은 주름','주름 필러(이마) + 주름 보톡스')],
+  recs_note='한 가지만 받는 것보다 주름이 생긴 이유에 맞게 같이 받으시면 더 자연스러워요.',
+  summary='주름보톡스 유지 기간, 임상시험 4개를 모은 메타분석의 중간값은 찡그릴 때 기준 약 120일이었어요. 양과 부위, 근육 힘에 따라 달라질 수 있어요.')
+
+NOTES.insert(0, {
+ 'slug':'botox-duration','kind':'n','tp':'보톡스 유지기간','date':'2026-12-20','read':5,
+ 'title':'주름보톡스 유지기간, 얼마나 갈까? 논문 속 숫자는 120일',
+ 'card_t':'맞으면 얼마나 갈까?','num':'120','u':'일',
+ 'card_a':'임상시험 4개를 모아 보니 유지 기간 중간값은 약 4개월이었어요',
+ 'desc':'미간 주름 보톡스 3상 임상시험 4개를 모은 메타분석에서 유지 기간 중간값은 찡그릴 때 120일, 가만히 있을 때 131일이었어요. 816명 연구 109일, 용량별 120·180·270일, 고용량 리뷰 6~9개월까지 정리한 노트.',
+ 'one':'주름보톡스는 이마, 미간, 눈가처럼 표정을 지을 때 생기는 주름에 놓는 보톡스예요. 미간 주름 임상시험 4개를 모은 메타분석에서 30일째 효과가 있었던 분들의 유지 기간 중간값은 찡그릴 때 기준 120일(약 4개월)이었어요.',
+ 'stat':('120','일','30일째 효과가 있었던 분들의 유지 기간 중간값 (찡그릴 때 기준)','Glogau 외 · Dermatol Surg 2012 · 3상 임상시험 4개 메타분석'),
+ 'quote':'“Pooled median duration of effect for day-30 responders was <mark>120 days</mark> for FWS at maximum contraction and 131 days for FWS at repose.”',
+ 'secs':[
+  ('120일은 어떻게 잰 숫자일까','유지 기간을 재는 방법','<p>미간 주름 보톡스 3상 임상시험 4개를 한데 모아 효과가 얼마나 가는지 계산했어요. 모두 같은 양(20단위)을 맞은 연구였어요. 미간 주름을 없음 · 가벼움 · 중간 · 심함 네 단계로 나눠서, 시술 30일째 없거나 가벼운 정도가 된 분들을 효과가 있었던 분으로 보고 그 상태가 언제까지 가는지 따라갔어요.</p><p>여기서 120일은 평균이 아니라 중간값이에요. 반 정도는 120일보다 길게, 반 정도는 그보다 짧게 갔다는 뜻이에요. 논문 결론도 효과가 있었던 분들 중 절반 넘게 4개월 동안 좋은 상태가 이어졌다고 정리했어요.</p>'),
+  ('효과가 오고 가는 흐름',None,'<p>보톡스를 맞으면 근육에 가는 「움직여」라는 신호가 잠시 막혀요. 2023년에 나온 리뷰를 보면 효과는 빨리 나타나고 30~60일 사이에 가장 좋다고 해요. 그 뒤로 신경이 다시 신호를 보내기 시작하면서 근육 힘이 조금씩 돌아와요. 어느 날 갑자기 풀리는 게 아니라 서서히 원래대로 돌아오는 거예요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('109일','816명 무작위·이중맹검 연구, 평가자가 모르고 본 유지 기간 중간값 (본인 평가 107일)'),('120 · 180 · 270일','38명을 20·60·100단위로 나눈 무작위 연구의 유지 기간 중간값'),('6~9개월','허가 용량보다 높인 연구 5편을 모은 리뷰에서 늘어난 유지 기간 중간값')]),
+  ('원장 코멘트',None,'<p>저희도 주름 보톡스 받으신 분께는 4개월쯤 다시 안내 문자를 드리고 있어요. 연구에서는 양이 늘수록 오래 갔지만, 근육 크기와 표정 습관, 이마 힘으로 눈을 뜨는지까지 보고 양과 자리를 정해야 자연스러워요.</p>'),
+ ],
+ 'limit':'연구마다 쓴 제품과 양, 유지 기간을 잰 방법이 달라서 숫자를 그대로 비교하긴 어려워요. 38명 연구와 고용량 리뷰는 허가 용량보다 높은 양을 다뤘어요. 결과는 사람마다 달라요.',
+ 'faq':[
+  ('주름보톡스는 얼마나 가요?','미간 주름 임상시험 4개를 모은 메타분석에서 유지 기간 중간값은 찡그릴 때 기준 약 120일(4개월)이었어요. 사람마다 달라요.'),
+  ('언제 다시 맞으면 돼요?','중간값이 약 4개월이라 3~4개월쯤 거울을 보시면서 상담받으시면 좋아요.'),
+  ('양을 많이 넣으면 더 오래 가나요?','연구에서는 양이 늘수록 오래 갔어요(20단위 120일, 100단위 270일). 다만 근육 크기와 표정 습관을 보고 양을 정해야 하고, 너무 많으면 눈이 무거워 보일 수 있어요.'),
+  ('효과가 제일 좋은 때는 언제예요?','2023년 리뷰에서는 효과가 빨리 나타나고 30~60일 사이에 가장 좋다고 정리했어요.'),
+ ],
+ 'refs':[
+  ("Glogau R, et al. OnabotulinumtoxinA: a meta-analysis of duration of effect in the treatment of glabellar lines. <i>Dermatol Surg</i>. 2012;38(11):1794-1803.",'23106853'),
+  ("Kane MA, et al. Evaluation of variable-dose treatment with a new U.S. botulinum toxin type A for correction of moderate to severe glabellar lines: results from a phase III, randomized, double-blind, placebo-controlled study. <i>Plast Reconstr Surg</i>. 2009;124(5):1619-1629.",'19584772'),
+  ("Polacco MA, et al. A Double-Blind, Randomized Clinical Trial to Determine Effects of Increasing Doses and Dose-Response Relationship of IncobotulinumtoxinA in the Treatment of Glabellar Rhytids. <i>Aesthet Surg J</i>. 2021;41(6):NP500-NP511.",'32722793'),
+  ("Kaufman-Janette J, Cox SE, Dayan S, Joseph J. Botulinum Toxin Type A for Glabellar Frown Lines: What Impact of Higher Doses on Outcomes? <i>Toxins (Basel)</i>. 2021;13(7):494.",'34357966'),
+  ("Carruthers J, Carruthers A, Blitzer A, Eadie N, Brin MF. Treatment of glabellar lines with Botox (onabotulinumtoxinA): Development, insights, and impact. <i>Medicine (Baltimore)</i>. 2023;102(Suppl):e32375.",'37499082'),
+ ],
+ 'disc':'',
+})
