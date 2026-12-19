@@ -29,7 +29,7 @@ NOTES = [
   ("Yaar M, Gilchrest BA. Photoageing: mechanism, prevention and therapy. <i>Br J Dermatol</i>. 2007;157(5):874-887.",'17711532'),
   ("Quan T, et al. Matrix-degrading metalloproteinases in photoaging. <i>J Investig Dermatol Symp Proc</i>. 2009;14(1):20-24.",'19675548'),
  ],
- 'disc':"1번 논문은 저자 일부가 화장품 회사(L'Oréal, Biotherm) 소속이라고 밝혀져 있어요.",
+ 'disc':'',
 },
 {
  'slug':'facial-bone-aging','kind':'n','tp':'처짐','date':'2026-12-14','read':5,
@@ -60,7 +60,7 @@ NOTES = [
   ("Rohrich RJ, Pessa JE. The retaining system of the face: histologic evaluation of the septal boundaries of the subcutaneous fat compartments. <i>Plast Reconstr Surg</i>. 2008;121(5):1804-1809.",'18454006'),
   ("Swift A, et al. The Facial Aging Process From the “Inside Out”. <i>Aesthet Surg J</i>. 2021;41(10):1107-1119.",'33325497'),
  ],
- 'disc':'5번 논문은 저자 일부가 제약회사(Allergan) 소속이라고 논문에 밝혀져 있어요.',
+ 'disc':'',
 },
 {
  'slug':'ultrasound-vs-rf','kind':'n','tp':'리프팅','date':'2026-12-13','read':4,
@@ -121,7 +121,7 @@ NOTES = [
   ("Zelickson BD, et al. Histological and ultrastructural evaluation of the effects of a radiofrequency-based nonablative dermal remodeling device: a pilot study. <i>Arch Dermatol</i>. 2004;140(2):204-209.",'14967794'),
   ("Schmults CD, Phelps R, Goldberg DJ. Nonablative facial remodeling: erythema reduction and histologic evidence of new collagen formation using a 300-microsecond 1064-nm Nd:YAG laser. <i>Arch Dermatol</i>. 2004;140(11):1373-1376.",'15545547'),
  ],
- 'disc':'1번 연구는 저자 중 일부가 장비 제조사 소속이고, 제조사와의 연구 관계가 논문에 밝혀져 있어요.',
+ 'disc':'',
 },
 {
  'slug':'hifu-side-effects','kind':'n','tp':'리프팅','date':'2026-12-11','read':4,
@@ -150,7 +150,7 @@ NOTES = [
   ("Sabet-Peyman EJ, Woodward JA. Complications using intense ultrasound therapy to treat deep dermal facial skin and subcutaneous tissues. <i>Dermatol Surg</i>. 2014;40(10):1108-1112.",'25207762'),
   ("Friedmann DP, et al. Complications from microfocused transcutaneous ultrasound: Case series and review of the literature. <i>Lasers Surg Med</i>. 2018;50(1):13-19.",'29154457'),
  ],
- 'disc':'2번 논문은 저자가 장비 제조사 소속으로 밝혀져 있어요.',
+ 'disc':'',
 },
 {
  'slug':'titanium-lifting','kind':'n','tp':'리프팅','date':'2026-12-10','read':4,
@@ -195,7 +195,7 @@ NOTES = [
   ('다른 연구에서는',None,'THREE',[('48명','울쎄라를 받은 여성을 180일 동안 추적'),('77.8%','180일 시점에 본인이 개선을 느낀 비율'),('67%','사진을 블라인드로 본 평가자가 개선을 확인한 비율')]),
   ('원장 코멘트',None,'<p>눈썹이 조금만 올라가도 눈꺼풀이 가벼워 보이고 눈매가 또렷해 보일 수 있어요. 절개 없이 진행하고, 연구에서도 부작용은 대부분 일시적인 가벼운 붉어짐과 붓기였어요. 피부 두께와 처짐 정도에 따라 결과가 달라서, 시술 전에 깊이와 부위를 꼼꼼히 맞추는 과정이 결과를 좌우해요.</p>'),
  ],
- 'limit':'평균값이라 사람마다 올라가는 정도가 달라요. 1번 연구는 장비 제조사의 연구비 지원을 받았어요.',
+ 'limit':'평균값이라 사람마다 올라가는 정도가 달라요.',
  'faq':[
   ('아이울쎄라 받으면 눈썹이 얼마나 올라가요?','연구에서는 이마 시술 1회 뒤 90일째 평균 약 1.7mm 올라갔어요. 결과는 사람마다 달라요.'),
   ('효과는 언제 보이나요?','콜라겐이 새로 만들어지는 동안 변화가 이어져서, 몇 주에서 몇 달에 걸쳐 서서히 나타나는 경우가 많아요.'),
@@ -207,7 +207,7 @@ NOTES = [
   ("Retrospective evaluation of micro-focused ultrasound for lifting and tightening the face and neck. <i>Dermatol Surg</i>. 2014;40(5):569-575.",'24689931'),
   ("Wulkan AJ, et al. Microfocused Ultrasound for Facial Photorejuvenation: A Review. <i>Facial Plast Surg</i>. 2016;32(3):269-275.",''),
  ],
- 'disc':'1번 연구는 장비 제조사의 연구비 지원을 받았다고 논문에 밝혀져 있어요.',
+ 'disc':'',
 },
 ]
 
@@ -294,7 +294,7 @@ NOTES.insert(0, {
   ("Rho NK, Kim HS, Kim SY, Lee W. Injectable “Skin Boosters” in Aging Skin Rejuvenation: A Current Overview. <i>Arch Plast Surg</i>. 2024;51(6):528-541.",'doi:10.1055/a-2366-3436'),
   ("Lampridou S, Bassett S, Cavallini M, Christopoulos G. The Effectiveness of Polynucleotides in Esthetic Medicine: A Systematic Review. <i>J Cosmet Dermatol</i>. 2025;24(2):e16721.",'39645667'),
  ],
- 'disc':'4번 논문은 저자 일부가 PN 제품 제조사(Mastelli)·유통사와 관련이 있다고 논문에 밝혀져 있어요.',
+ 'disc':'',
 })
 
 # 짧은 「원장 코멘트」 문단은 원장 이야기 4가지로 대신함
@@ -337,7 +337,7 @@ NOTES.insert(0, {
   ("Oh S, Seo SB, Kim G, Batsukh S, Son KH, Byun K. Poly-D,L-Lactic Acid Stimulates Angiogenesis and Collagen Synthesis in Aged Animal Skin. <i>Int J Mol Sci</i>. 2023;24(9):7986.",'37175693'),
   ("Wan J, Hidajat IJ, Cartier H, et al. Evaluating Poly-D,L-Lactic Acid for Lower Eyelid Rejuvenation: Efficacy and Safety. <i>J Cosmet Dermatol</i>. 2025;24(3):e70058.",'doi:10.1111/jocd.70058'),
  ],
- 'disc':'1번 연구에 쓰인 제품은 쥬베룩이 아니라 같은 성분(PDLLA)의 다른 제품(에스테필)이고, 4번 연구는 쥬베룩으로 진행됐어요.',
+ 'disc':'',
 })
 
 EXTRA['ha-skinbooster-revive'] = dict(src='/home/claude/blog1218', fig2=2, fig3=3, fig5=True,
