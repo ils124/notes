@@ -8,7 +8,7 @@ BOARDS = {
  '3_6': ['titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
  '3_2': ['value-treatments-5', 'shurink-guide','hifu-side-effects','ultrasound-lifting-timeline'],       # 슈링크유니버스
  '2_5': ['value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
- '6_2': ['botox-duration', 'botox-mechanism', 'titanium-salivary-botox','overdone-treatments-5','botox-forehead-glabella-crowsfeet','skin-botox'],        # 보톡스
+ '6_2': ['masseter-botox', 'botox-duration', 'botox-mechanism', 'titanium-salivary-botox','overdone-treatments-5','botox-forehead-glabella-crowsfeet','skin-botox'],        # 보톡스
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
  '8_1': ['skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
  '8_2': ['hydration-treatments'],                                  # 엑소좀
