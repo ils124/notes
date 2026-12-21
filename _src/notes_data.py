@@ -498,3 +498,44 @@ NOTES.insert(0, {
  ],
  'disc':'',
 })
+
+EXTRA['botox-resistance'] = dict(src='/home/claude/blog1222', fig2=2, fig3=3, fig5=True,
+  talk=[('효과가 짧아졌다고 다 내성은 아니에요','근육 힘, 맞은 양, 부위에 따라 효과 기간이 달라져요. 연구에서도 효과가 줄어든 분의 절반 정도는 항체가 없었어요.'),
+        ('양은 필요한 만큼만 놓아요','국제 전문가 합의에서도 필요한 가장 적은 양을 놓으라고 권하죠. 많이 놓는다고 오래가는 게 아니라서 근육 크기에 맞춰 정해요.'),
+        ('간격은 넉넉하게 두는 게 좋아요','효과가 다 풀리기 전에 짧은 간격으로 자주 맞기보다 적당한 간격을 두시는 게 좋아요. 추가 주사가 필요하면 2주쯤 지나 효과를 보고 정해요.'),
+        ('반응은 사람마다 달라요','같은 양을 맞아도 효과와 기간은 사람마다 달라요. 주사 자리에 작은 멍이나 붓기가 생길 수 있는데, 보통 며칠이면 가라앉아요.')],
+  recs=[('고민','이런 경우','추천 시술'),('처음 시작','순수한 제품으로','제오민'),('이마·미간','필요한 부위만','주름 보톡스'),('각진 턱','양이 많은 부위라','턱 보톡스 (6개월 간격)'),('처짐까지','보톡스 양을 늘리기보다','티타늄 리프팅 · 울쎄라')],
+  recs_note='양은 적게, 간격은 넉넉하게 받으시는 게 보톡스를 오래 잘 쓰는 방법이에요.',
+  summary='33개 임상시험 5,876명을 모은 메타분석에서 보톡스를 막는 항체가 생긴 분은 27명(약 0.5%)이었고, 실제로 효과가 떨어진 분은 5명이었어요.')
+
+NOTES.insert(0, {
+ 'slug':'botox-resistance','kind':'n','tp':'보톡스 내성','date':'2026-12-22','read':5,
+ 'title':'보톡스 내성, 정말 잘 생길까? 5,876명 중 0.5%였어요',
+ 'card_t':'정말 잘 생길까?','num':'0.5','u':'%',
+ 'card_a':'5,876명 중 27명에게서 항체가 생겼어요',
+ 'desc':'33개 임상시험 5,876명을 모은 메타분석에서 보톡스를 막는 중화항체가 생긴 분은 약 0.5%였어요. 내성이 생기는 원리, 효과가 줄어든 분의 항체 비율, 미용 보톡스 내성 사례, 전문가 권고까지 정리한 노트.',
+ 'one':'보톡스 내성은 보톡스를 맞아도 몸이 반응하지 않아 효과가 약해지거나 없어지는 걸 말해요. 5,876명을 모은 메타분석에서 보톡스를 막는 항체가 생긴 분은 27명, 약 0.5%였어요.',
+ 'stat':('0.5','%','보톡스를 막는 중화항체가 생긴 비율 (5,876명 중 27명)','Jankovic 외 · Toxins 2023 · 33개 임상시험 메타분석'),
+ 'quote':'“Overall, <mark>27 of the 5876 evaluable subjects (0.5%)</mark> developed NAbs after onabotulinumtoxinA treatment.”',
+ 'secs':[
+  ('0.5%는 어떻게 나온 숫자일까','항체를 확인하는 방법','<p>보톡스를 맞기 전과 후에 피를 뽑아서 중화항체가 생겼는지 확인했어요. 중화항체는 우리 몸이 보톡스를 낯선 물질로 알아보고 그 작용을 막으려고 만드는 항체예요.</p><p>연구가 끝날 때까지 항체가 남아 있던 분은 16명(0.3%)이었고, 항체가 생긴 뒤 실제로 효과가 떨어진 분은 5명뿐이었어요.</p>'),
+  ('내성이 생기는 흐름',None,'<p>보톡스는 근육으로 가는 「움직여」라는 신호를 잠시 막아 주는 단백질이에요. 몸이 이 단백질을 낯선 손님으로 알아보면 항체를 만들 수 있고, 그 항체가 보톡스에 먼저 달라붙으면 신호를 막는 일을 못 하게 되죠. 2022년 아시아 의사들의 권고에서는 제품 속 불필요한 세균 성분이 항체가 생길 위험을 높인다고 봤어요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('53.5%','61개 연구 8,525명 메타분석에서 효과가 줄어든 분 중 항체가 있던 비율 (나머지 절반은 항체 없음)'),('15명','12곳 병원에서 모은 미용 보톡스 내성 사례 보고 (2024)'),('7명 중 6명','같은 사례 보고에서 B형 보톡스로 바꾼 뒤 다시 반응한 분 (다른 A형으로 바꾼 경우는 15명 중 2명)')]),
+  ('원장 코멘트',None,'<p>2022년 국제 전문가 합의에서는 미용 쪽 내성이 실제보다 적게 보고됐을 수 있다고 봤고, 순도 높은 제품을 필요한 가장 적은 양으로 적당한 간격을 두고 놓으라고 권했어요. 드물지만 0은 아니라서 양과 간격을 같이 챙기는 게 좋아요.</p>'),
+ ],
+ 'limit':'0.5% 메타분석은 한 제품의 임상시험만 모았고, 치료 목적(근긴장이상·편두통 등)과 미용 목적이 섞여 있어요. 미용 보톡스 내성 사례 보고는 15명뿐이라 얼마나 자주 생기는지 알려 주진 않아요. 결과는 사람마다 달라요.',
+ 'faq':[
+  ('보톡스 자주 맞으면 내성 생겨요?','드물어요. 5,876명을 모은 메타분석에서 보톡스를 막는 항체가 생긴 분은 약 0.5%였어요. 다만 0은 아니라서 양과 간격을 같이 챙기는 게 좋아요.'),
+  ('효과가 짧아졌으면 내성인가요?','꼭 그렇진 않아요. 효과가 줄어든 분 중 절반 정도는 항체가 없었어요. 근육 힘, 맞은 양, 부위에 따라서도 달라져요.'),
+  ('내성이 생기면 어떻게 해요?','15명 사례 보고에서 다른 A형 보톡스로 바꿔 다시 효과를 본 분은 15명 중 2명, B형 보톡스로 바꾼 분은 7명 중 6명이 다시 반응했어요.'),
+  ('내성을 줄이려면요?','필요한 가장 적은 양을 적당한 간격을 두고 맞는 게 좋아요. 처음부터 순수한 제품으로 시작하라는 권고도 있어요.'),
+ ],
+ 'refs':[
+  ("Jankovic J, Carruthers J, Naumann M, et al. Neutralizing Antibody Formation with OnabotulinumtoxinA (BOTOX®) Treatment from Global Registration Studies across Multiple Indications: A Meta-Analysis. <i>Toxins</i>. 2023;15(5):342.",'37235376'),
+  ("Fabbri M, Leodori G, Fernandes RM, et al. Neutralizing Antibody and Botulinum Toxin Therapy: A Systematic Review and Meta-analysis. <i>Neurotox Res</i>. 2016;29(1):105-117.",'26467676'),
+  ("Ho WWS, Albrecht P, et al. Emerging Trends in Botulinum Neurotoxin A Resistance: An International Multidisciplinary Review and Consensus. <i>Plast Reconstr Surg Glob Open</i>. 2022;10(6):e4407.",'35747253'),
+  ("Park JY, Corduff N, Frevert J, Wanitphakdeedecha R, Chao YYY. Immunogenicity Associated with Aesthetic Botulinumtoxin A: A Survey of Asia-Pacific Physicians’ Experiences and Recommendations. <i>Plast Reconstr Surg Glob Open</i>. 2022;10(4):e4217.",'doi:10.1097/GOX.0000000000004217'),
+  ("Wambier CG, Mirza FN, Wambier SPF, et al. Resistance to cosmetic botulinum toxin A: A 15-patient case series across 12 sites. <i>JAAD Int</i>. 2024;18:5-7.",'39553483'),
+ ],
+ 'disc':'',
+})
