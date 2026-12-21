@@ -3,8 +3,8 @@
 BOARDS = {
  '5_2': ['men-treatment-tier'],
  '12_2': ['men-treatment-tier'],
- '3_1': ['ulthera-600-shots','ultrasound-lifting-timeline','hifu-side-effects','eye-ultrasound-lifting','ultrasound-vs-rf'],  # 울쎄라
- '3_3': ['thermage-vs-volnewmer', 'volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
+ '3_1': ['anti-aging-4050', 'ulthera-600-shots','ultrasound-lifting-timeline','hifu-side-effects','eye-ultrasound-lifting','ultrasound-vs-rf'],  # 울쎄라
+ '3_3': ['anti-aging-4050', 'thermage-vs-volnewmer', 'volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
  '3_6': ['titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
  '3_2': ['value-treatments-5', 'shurink-guide','hifu-side-effects','ultrasound-lifting-timeline'],       # 슈링크유니버스
  '2_5': ['value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
@@ -12,8 +12,8 @@ BOARDS = {
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
  '8_1': ['skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
  '8_2': ['hydration-treatments'],                                  # 엑소좀
- '7_4': ['repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
- '4_1': ['laser-toning','photoaging'],                             # 기미/잡티/주근깨
+ '7_4': ['face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
+ '4_1': ['skin-brightening-guide', 'laser-toning','photoaging'],                             # 기미/잡티/주근깨
  '4_2': ['seborrheic-keratosis'],                                  # 점·비립종·사마귀·쥐젖
  '7_1': ['smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
  '7_5': ['sylfirm-x','smooth-skin-order'],                         # 실펌X
