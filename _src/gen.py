@@ -32,6 +32,20 @@ VIDEOS = [{
 def esc(s): return html.escape(s, quote=True)
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 
+# 방문·버튼 세기 (12/23): 들어온 곳·노트 제목·버튼 종류·횟수만 홈페이지 /myme_cnt.php 로 보냄. 이름·전화·IP 저장 안 함. 결과는 오너 페이지 「AI 검색」 탭
+CNT_JS = r"""<script>/* 노트 방문·버튼 세기 1223 — 이름·전화·IP 저장 안 함 */
+(function(){try{if(location.hostname!=='notes.mymeclinic.com')return;
+var K='mymeNt',S=function(e,v){try{navigator.sendBeacon('https://mymeclinic.com/myme_cnt.php',new Blob(['e='+e+'&v='+encodeURIComponent(v)],{type:'application/x-www-form-urlencoded'}))}catch(_){}};
+var s=sessionStorage.getItem(K);
+if(!s){var h='',u=new URLSearchParams(location.search).get('utm_source');try{h=document.referrer?new URL(document.referrer).hostname:''}catch(_){}
+if(h===location.hostname)h='';
+var L=[[/chatgpt|openai/i,'AI · ChatGPT'],[/perplexity/i,'AI · Perplexity'],[/gemini|bard\.google/i,'AI · Gemini'],[/copilot/i,'AI · Copilot'],[/claude/i,'AI · Claude'],[/grok/i,'AI · Grok'],[/deepseek/i,'AI · DeepSeek'],[/wrtn/i,'AI · 뤼튼'],[/genspark/i,'AI · Genspark'],[/^link\.mymeclinic/,'링크 페이지'],[/mymeclinic\.com$/,'병원 홈페이지'],[/blog\.naver/,'네이버 블로그'],[/naver/,'네이버 검색'],[/google/,'구글'],[/bing/,'빙'],[/youtube|youtu\.be/,'유튜브'],[/instagram/,'인스타그램'],[/kakao|daum/,'카카오·다음']],w=u||h;
+s=!w?'직접 방문':(L.filter(function(x){return x[0].test(w)})[0]||[0,w])[1];s=s.replace(/\|/g,' ').slice(0,40);
+sessionStorage.setItem(K,s);S('ntv',s+'|'+(location.pathname==='/'?'노트 첫 화면':document.title.split(' · 피부 논문 노트')[0].slice(0,60)))}
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var u=a.href,k=/booking\.naver/.test(u)?'네이버 예약':/pf\.kakao/.test(u)?'카톡상담':/link\.mymeclinic\.com\/nt/.test(u)?'예약·상담·이벤트':/^https:\/\/(www\.)?mymeclinic\.com/.test(u)?'병원 홈페이지':'';
+if(!k||sessionStorage.getItem(K+k))return;sessionStorage.setItem(K+k,'1');S('ntc',s+'|'+k);if(k!=='병원 홈페이지'&&!sessionStorage.getItem(K+'u')){sessionStorage.setItem(K+'u','1');S('ntu',s)}},true)}catch(_){}})();</script>
+"""
+
 def head(title, desc, url, depth, extra=''):
     a = '../' * depth
     return f'''<!DOCTYPE html>
@@ -54,7 +68,7 @@ def head(title, desc, url, depth, extra=''):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="{a}style.css">
-{extra}</head>'''
+{extra}{CNT_JS}</head>'''
 
 def mast(depth):
     a = '../' * depth

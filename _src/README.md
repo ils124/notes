@@ -6,7 +6,7 @@ notes.mymeclinic.com 을 만드는 원본이에요. 밑줄(_)로 시작하는 �
 - `notes_data.py` — 논문 노트(블로그 논문 글) 내용. `EXTRA[slug]['src']`는 블로그 그림 폴더(없으면 `figs/` 저장본 사용)
 - `videos_data.py` — 영상 노트(닥터마이미 유튜브) 내용, `caps` = 영상 캡처
 - `boards.py` — 홈페이지 시술 페이지(bo_table)별로 아래쪽 상자에 붙일 노트 목록 → `boards.json`
-- `gen.py` — 위 내용으로 사이트(build/)를 만드는 프로그램
+- `gen.py` — 위 내용으로 사이트(build/)를 만드는 프로그램. `CNT_JS` = 방문·버튼 세기(12/23, 결과는 오너 페이지 「AI 검색」 탭)
 - `preview.html` — 처음 만든 미리보기(일부 본문을 여기서 읽음)
 - `style.css`, `mark_*.png` — 디자인
 - `caps/` — 영상 캡처(원장 얼굴이 어색한 장면은 쓰지 않기)
