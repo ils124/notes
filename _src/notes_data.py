@@ -579,3 +579,6 @@ NOTES.insert(0, {
  ],
  'disc':'',
 })
+
+from q_names import apply as _ap
+_ap(NOTES)

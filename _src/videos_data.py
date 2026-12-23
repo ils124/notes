@@ -378,3 +378,11 @@ from qa_extra2 import Q2 as _Q2
 for _v in V:
     if _v['slug'] in _Q2 and not _v.get('qa'):
         _v.update(qa=_Q2[_v['slug']]['qa'], rel=_Q2[_v['slug']]['rel'], mod='2026-12-24')
+
+from q_names import apply as _ap
+_ap(V)
+
+from qa_extra3 import Q3 as _Q3
+for _v in V:
+    if _v['slug'] in _Q3 and not _v.get('qa'):
+        _v.update(qa=_Q3[_v['slug']]['qa'], rel=_Q3[_v['slug']]['rel'], mod='2026-12-24')

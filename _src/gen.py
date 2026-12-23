@@ -29,6 +29,15 @@ VIDEOS = [{
   'yt':'hYDmIDvJqoU','raw':SKIN,
 }]
 
+from qa_extra3 import SKIN_NAMES as _SN, SKIN_ADD as _SA
+_r = VIDEOS[0]['raw']
+for _a, _b in _SN.items():
+    assert _a in _r; _r = _r.replace(_a, _b)
+_i = _r.rindex('</details>') + 10
+_r = _r[:_i] + ''.join(f'<details><summary>{q}</summary><p>{x}</p></details>' for q, x in _SA) + _r[_i:]
+VIDEOS[0]['raw'] = _r.replace('<h2 id="v6">자주 묻는 질문</h2>', '<h2 id="v6">자주 묻는 질문</h2><span id="faq"></span>')
+VIDEOS[0]['faq'] = re.findall(r'<summary>(.*?)</summary><p>(.*?)</p>', _r); VIDEOS[0]['mod'] = '2026-12-24'
+
 def esc(s): return html.escape(s, quote=True)
 def qid(q): return 'q-' + re.sub(r'[^0-9a-zA-Z가-힣]+', '-', q).strip('-')
 def plain(s): return re.sub(r'<[^>]+>', '', s)
@@ -249,7 +258,7 @@ def vnote_page(v, allnotes):
       {yt_embed(v['yt'], v['card_t'], depth)}
       <div class="one"><div class="lab">한 줄 답</div><p>{v['one']}</p></div>
       {chr(10).join(secs)}
-      <h2 id="p{fi}">{'영상에서 더 답한 질문' if v.get('qa') else '자주 묻는 질문'}</h2>
+      <h2 id="p{fi}">{'더 궁금한 질문' if v.get('qa') else '자주 묻는 질문'}</h2>
       <div id="faq"></div>{''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in v['faq'])}
       <p class="vnote">이 노트는 일반 정보이며, 시술 방법과 간격은 진료 후 피부 상태에 맞춰 정해요.</p>
       {locline(v['slug'])}
