@@ -30,6 +30,7 @@ VIDEOS = [{
 }]
 
 def esc(s): return html.escape(s, quote=True)
+def qid(q): return 'q-' + re.sub(r'[^0-9a-zA-Z가-힣]+', '-', q).strip('-')
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 
 # 방문·버튼 세기 (12/23): 들어온 곳·노트 제목·버튼 종류·횟수만 홈페이지 /myme_cnt.php 로 보냄. 이름·전화·IP 저장 안 함. 결과는 오너 페이지 「AI 검색」 탭
@@ -41,7 +42,7 @@ if(!s){var h='',u=new URLSearchParams(location.search).get('utm_source');try{h=d
 if(h===location.hostname)h='';
 var L=[[/chatgpt|openai/i,'AI · ChatGPT'],[/perplexity/i,'AI · Perplexity'],[/gemini|bard\.google/i,'AI · Gemini'],[/copilot/i,'AI · Copilot'],[/claude/i,'AI · Claude'],[/grok/i,'AI · Grok'],[/deepseek/i,'AI · DeepSeek'],[/wrtn/i,'AI · 뤼튼'],[/genspark/i,'AI · Genspark'],[/^link\.mymeclinic/,'링크 페이지'],[/mymeclinic\.com$/,'병원 홈페이지'],[/blog\.naver/,'네이버 블로그'],[/naver/,'네이버 검색'],[/google/,'구글'],[/bing/,'빙'],[/youtube|youtu\.be/,'유튜브'],[/instagram/,'인스타그램'],[/kakao|daum/,'카카오·다음']],w=u||h;
 s=!w?'직접 방문':(L.filter(function(x){return x[0].test(w)})[0]||[0,w])[1];s=s.replace(/\|/g,' ').slice(0,40);
-sessionStorage.setItem(K,s);S('ntv',s+'|'+(location.pathname==='/'?'노트 첫 화면':document.title.split(' · 피부 논문 노트')[0].slice(0,60)))}
+sessionStorage.setItem(K,s);S('ntv',s+'|'+(location.pathname==='/'?'노트 첫 화면':document.title.split(' | 선릉 마이미의원 피부 노트')[0].slice(0,60)))}
 document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var u=a.href,k=/booking\.naver/.test(u)?'네이버 예약':/pf\.kakao/.test(u)?'카톡상담':/link\.mymeclinic\.com\/nt/.test(u)?'예약·상담·이벤트':/^https:\/\/(www\.)?mymeclinic\.com/.test(u)?'병원 홈페이지':'';
 if(!k||sessionStorage.getItem(K+k))return;sessionStorage.setItem(K+k,'1');S('ntc',s+'|'+k);if(k!=='병원 홈페이지'&&!sessionStorage.getItem(K+'u')){sessionStorage.setItem(K+'u','1');S('ntu',s)}},true)}catch(_){}})();</script>
 """
@@ -74,11 +75,18 @@ def mast(depth):
     a = '../' * depth
     return f'''<header class="mast">
   <a class="logo" href="{a or './'}"><img class="lm" src="{a}mark_gold.png" alt="">MYME<span>피부 논문 노트</span></a>
-  <nav><a href="{a or './'}">전체 노트</a><a href="https://mymeclinic.com/">마이미의원</a><a href="https://link.mymeclinic.com/yt">닥터마이미 TV</a></nav>
+  <nav><a href="{a or './'}">전체 노트</a><a href="{a}q/">질문으로 찾기</a><a href="https://mymeclinic.com/">마이미의원</a><a href="https://link.mymeclinic.com/yt">닥터마이미 TV</a></nav>
 </header>'''
 
 def foot():
     return f'''<div class="foot2"><div><div class="wm">MYME</div><p>피부 논문 노트 · 마이미의원 정지원<br>{FOOT_NOTE}</p></div><div class="r"><p>서울 강남구 테헤란로 333 11층<br>선릉역 5·6번 출구 1분 · 02-563-2332</p></div></div>'''
+
+def locline(slug):
+    from boards import BOARDS, BOARD_NAMES
+    k = next((b for b, L in BOARDS.items() if L and L[0] == slug), None) or next((b for b, L in BOARDS.items() if slug in L), None)
+    k = {'painless-rejuran':'2_4','rejuran-hb-plus':'8_1','sylfirm-x':'7_5','laser-toning':'4_1'}.get(slug, k)
+    t = f'<a href="https://mymeclinic.com/bbs/board.php?bo_table={k}">선릉역 {BOARD_NAMES[k]} 안내 보기</a>' if k else '<a href="https://mymeclinic.com/">마이미의원 홈페이지 보기</a>'
+    return f'<p class="loc">마이미의원은 강남 선릉역 5·6번 출구에서 걸어서 1분 거리에 있어요. {t}</p>'
 
 def author(depth, extra_cta=''):
     a = '../' * depth
@@ -86,7 +94,7 @@ def author(depth, extra_cta=''):
 
 def ldjson(n, url, faq):
     person = {"@type":"Person","name":"정지원","jobTitle":"대표원장","worksFor":{"@type":"MedicalClinic","name":"마이미의원","url":"https://mymeclinic.com/","telephone":"02-563-2332","address":{"@type":"PostalAddress","streetAddress":"테헤란로 333 11층","addressLocality":"강남구","addressRegion":"서울","addressCountry":"KR"}}}
-    art = {"@context":"https://schema.org","@type":"Article","headline":n['title'],"description":n['desc'],"inLanguage":"ko","datePublished":n['date'],"dateModified":n['date'],"author":person,"publisher":{"@type":"Organization","name":"마이미의원","logo":{"@type":"ImageObject","url":SITE+"/mark_gold.png"}},"mainEntityOfPage":url}
+    art = {"@context":"https://schema.org","@type":"Article","headline":n['title'],"description":n['desc'],"inLanguage":"ko","datePublished":n['date'],"dateModified":n.get('mod', n['date']),"author":person,"publisher":{"@type":"Organization","name":"마이미의원","logo":{"@type":"ImageObject","url":SITE+"/mark_gold.png"}},"mainEntityOfPage":url}
     if n.get('refs'):
         art["citation"] = [plain(r) + (f" PMID {p}" if p and not p.startswith('doi') else (f" {p}" if p else '')) for r,p in n['refs']]
     out = [art]
@@ -166,7 +174,8 @@ def note_page(n, allnotes):
       {chr(10).join(secs)}
       <div class="limit"><b>이 연구의 한계</b> · {n['limit']}</div>
       <h2 id="p{fi}">자주 묻는 질문</h2>
-      {''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in n['faq'])}
+      <div id="faq"></div>{''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in n['faq'])}
+      {locline(n['slug'])}
       {author(2)}
     </div>
     <aside class="side"><div class="stick">
@@ -178,7 +187,7 @@ def note_page(n, allnotes):
     </div></aside>
   </div>
 </article>'''
-    return page(n['title'] + ' · 피부 논문 노트', n['desc'], url, depth, ldjson(n, url, n['faq']), body + others(n, allnotes, depth))
+    return page(n['title'] + ' | 선릉 마이미의원 피부 노트', n['desc'], url, depth, ldjson(n, url, n['faq']), body + others(n, allnotes, depth))
 
 def video_page(v, allnotes):
     depth = 2
@@ -191,8 +200,9 @@ def video_page(v, allnotes):
     raw = re.sub(r'<a class="yt"[^>]*>.*?</a>', yt_embed(v['yt'], v['card_t'], 2), raw, count=1, flags=re.S)
     raw = raw.replace('<a class="p" href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a>', '<a class="p" href="https://link.mymeclinic.com/nt">예약 · 상담 · 이달의 이벤트</a><a href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a>')
     raw = raw.replace('<h2 id="v6">', '<figure class="fig cap"><img src="../../img/skinbotox-1.jpg" alt="스킨보톡스 핵심 요약" loading="lazy"><figcaption>영상 핵심 요약: 피부 자체를 개선하는 시술, 눈 밑·입가는 피하고, 시술자의 숙련도가 중요해요</figcaption></figure><h2 id="v6">', 1)
+    raw = re.sub(r'(<div class="author">)', lambda m: locline(v['slug']) + m.group(1), raw, count=1)
     body = f'<article class="art">{raw}</article>'
-    return page(v['title'] + ' · 피부 논문 노트', v['desc'], url, depth, extra, body + others(v, allnotes, depth))
+    return page(v['title'] + ' | 선릉 마이미의원 피부 노트', v['desc'], url, depth, extra, body + others(v, allnotes, depth))
 
 
 from videos_data import V as VNOTES
@@ -219,6 +229,13 @@ def vnote_page(v, allnotes):
     if v.get('tl'):
         n += 1; toc.append((n, '시술 후 경과'))
         secs.append(f'<h2 id="p{n}">효과가 나타나는 시기</h2><div class="tl">' + ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in v['tl']) + '</div>')
+    for gt, qs in v.get('qa', []):
+        n += 1; toc.append((n, gt))
+        secs.append(f'<h2 id="p{n}">{gt}</h2>' + ''.join(f'<h3 class="qh" id="{qid(q)}">{q}</h3><p>{a}</p>' for q,a in qs))
+    if v.get('rel'):
+        secs.append('<div class="rel"><b>같이 보면 좋은 노트</b>' + ''.join(f'<a href="../../{u}/">{x}</a>' for x,u in v['rel']) + '</div>')
+    if v.get('qrefs'):
+        secs.append('<div class="qref"><b>참고 논문</b><ol>' + ''.join(f'<li>{x}{ref_link(p)}</li>' for x,p in v['qrefs']) + '</ol></div>')
     fi = n + 1
     ytu = f"https://youtu.be/{v['yt']}"
     body = f'''<article class="art">
@@ -232,9 +249,10 @@ def vnote_page(v, allnotes):
       {yt_embed(v['yt'], v['card_t'], depth)}
       <div class="one"><div class="lab">한 줄 답</div><p>{v['one']}</p></div>
       {chr(10).join(secs)}
-      <h2 id="p{fi}">자주 묻는 질문</h2>
-      {''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in v['faq'])}
+      <h2 id="p{fi}">{'영상에서 더 답한 질문' if v.get('qa') else '자주 묻는 질문'}</h2>
+      <div id="faq"></div>{''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in v['faq'])}
       <p class="vnote">이 노트는 일반 정보이며, 시술 방법과 간격은 진료 후 피부 상태에 맞춰 정해요.</p>
+      {locline(v['slug'])}
       {author(2, f'<a href="{ytu}">영상 보기</a>')}
     </div>
     <aside class="side"><div class="stick">
@@ -245,10 +263,10 @@ def vnote_page(v, allnotes):
     </div></aside>
   </div>
 </article>'''
-    v2 = dict(v); v2['refs'] = []
+    v2 = dict(v); v2['refs'] = v.get('qrefs', []); allq = v['faq'] + [(q,a) for _,qs in v.get('qa',[]) for q,a in qs if '먼저 상담' not in q]
     vo = {"@context":"https://schema.org","@type":"VideoObject","name":v['title'],"description":v['desc'],"thumbnailUrl":ythumb(v['yt']),"uploadDate":updt(v['date']),"embedUrl":f"https://www.youtube.com/embed/{v['yt']}","contentUrl":ytu}
-    extra = ldjson(v2, url, v['faq']) + f'<script type="application/ld+json">{json.dumps(vo, ensure_ascii=False)}</script>\n'
-    return page(v['title'] + ' · 피부 논문 노트', v['desc'], url, depth, extra, body + others(v, allnotes, depth)).replace('</body>', YT_JS + '\n</body>')
+    extra = ldjson(v2, url, allq) + f'<script type="application/ld+json">{json.dumps(vo, ensure_ascii=False)}</script>\n'
+    return page(v['title'] + ' | 선릉 마이미의원 피부 노트', v['desc'], url, depth, extra, body + others(v, allnotes, depth)).replace('</body>', YT_JS + '\n</body>')
 
 def page(title, desc, url, depth, extra, inner):
     return head(title, desc, url, depth, extra) + f'''
@@ -293,6 +311,7 @@ def home(notes, videos):
       <div class="seg" role="group" aria-label="노트 종류">
         <button type="button" data-k="n" aria-pressed="true">논문 노트<em>{len(notes)}</em></button>
         <button type="button" data-k="v" aria-pressed="false">영상 노트<em>{len(videos)}</em></button>
+        <a class="qtab" href="q/">질문으로 찾기</a>
       </div>
       <div class="chips" id="chips" role="group" aria-label="주제"></div>
     </div>
@@ -314,9 +333,52 @@ chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!
 render();
 })();
 </script>'''
-    return head('피부 논문 노트 · 마이미의원 정지원 원장', desc, SITE+'/', 0, extra).replace('content="article"','content="website"') + f'''
+    return head('피부 논문 노트 | 선릉역 마이미의원 정지원 원장', desc, SITE+'/', 0, extra).replace('content="article"','content="website"') + f'''
 <body>
 {mast(0)}
+{inner}
+{foot()}
+{js}
+</body>
+</html>
+'''
+
+GROUPS = [('보톡스', ('보톡스',)), ('리프팅', ('리프팅','울쎄라','볼뉴머','슈링크','티타늄','써마지','초음파','턱라인')), ('리쥬란·물광·스킨부스터', ('리쥬란','스킨부스터','물광','속건조','보습','쥬베룩','리투오','엑소좀')), ('기미·잡티·모공', ('토닝','기미','색소','실펌','모공','광노화','검버섯','사마귀','피부결','밝아')), ('필러·볼륨·주름', ('필러','볼륨','레디어스','주름','얼굴뼈'))]
+def qpage(notes, vids):
+    B = {g: [] for g, _ in GROUPS}; B['그 밖의 질문'] = []
+    seen, nq = set(), 0
+    for x in notes + vids:
+        src = x['tp'] + ' ' + x['title']
+        g = next((g for g, ks in GROUPS if any(k in x['tp'] for k in ks)), None) or next((g for g, ks in GROUPS if any(k in src for k in ks)), '그 밖의 질문')
+        u = f"../{x['kind']}/{x['slug']}/"
+        L = [(q, u + '#' + qid(q)) for _, qs in x.get('qa', []) for q, _a in qs if '먼저 상담' not in q] + [(q, u + '#faq') for q, _a in x.get('faq', [])]
+        L = [(q, h) for q, h in L if not (q in seen or seen.add(q))]
+        nq += len(L)
+        if L: B[g].append((x, L))
+    title = '피부 시술 질문 모음: 보톡스·리프팅·리쥬란·토닝'
+    desc = f'보톡스, 울쎄라, 리쥬란, 물광주사, 레이저 토닝, 실펌X까지 진료실과 검색에서 많이 나오는 질문 {nq}개. 질문을 누르면 원장이 정리한 답으로 바로 가요.'
+    from loc_qa import LOC
+    B['선릉역에서 받기'] = []
+    for x in notes + vids:
+        if x['slug'] in LOC:
+            q = LOC[x['slug']][0]
+            for g in B:
+                B[g] = [(y, [p for p in L if p[0] != q]) for y, L in B[g]]
+            B['선릉역에서 받기'].append((x, [(q, f"../{x['kind']}/{x['slug']}/#faq")]))
+    sec = ''
+    for gi, (g, xs) in enumerate(B.items()):
+        if not xs: continue
+        sec += f'<section class="qg" id="g{gi}"><h2>{g}</h2>' + ''.join(f'<div class="qn"><h3><a href="../{x["kind"]}/{x["slug"]}/">{x["title"]}</a></h3><ul>' + ''.join(f'<li><a href="{h}">{q}</a></li>' for q, h in L) + '</ul></div>' for x, L in xs) + '</section>'
+    jump = ''.join(f'<a href="#g{gi}">{g}</a>' for gi, (g, xs) in enumerate(B.items()) if xs)
+    inner = f'''<main class="home"><div class="wrap qwrap"><h1 class="qt">질문으로 찾기</h1><p class="qd">많이 검색하시는 질문 {nq}개를 시술별로 모았어요. 누르면 답이 있는 곳으로 바로 가요.</p>
+<label class="qs"><span>질문 검색</span><input id="qi" type="search" placeholder="예: 엠보싱, 화장, 몇 번" autocomplete="off"></label><nav class="qj" aria-label="시술별로 가기">{jump}</nav><p id="q0" hidden>맞는 질문이 없어요. 카톡으로 물어보시면 답해 드려요.</p>{sec}</div></main>'''
+    js = '''<script>
+document.getElementById('qi').addEventListener('input',function(){var k=this.value.replace(/\\s/g,'').toLowerCase(),any=0;
+document.querySelectorAll('.qg').forEach(function(g){var s=0;g.querySelectorAll('.qn').forEach(function(n){var t=n.querySelector('h3').textContent.replace(/\\s/g,'').toLowerCase(),c=0;n.querySelectorAll('li').forEach(function(l){var ok=!k||(t+l.textContent.replace(/\\s/g,'').toLowerCase()).indexOf(k)>=0;l.hidden=!ok;if(ok)c++});n.hidden=!c;s+=c});g.hidden=!s;any+=s});document.getElementById('q0').hidden=!!any});
+</script>'''
+    return head(title + ' | 선릉 마이미의원 피부 노트', desc, SITE + '/q/', 1).replace('content="article"', 'content="website"') + f'''
+<body>
+{mast(1)}
 {inner}
 {foot()}
 {js}
@@ -339,6 +401,7 @@ def main():
     for n in notes: w(f'n/{n["slug"]}/index.html', note_page(n, allnotes))
     for v in VIDEOS: w(f'v/{v["slug"]}/index.html', video_page(v, allnotes))
     for v in VNOTES: w(f'v/{v["slug"]}/index.html', vnote_page(v, allnotes))
+    w('q/index.html', qpage(notes, vids))
     os.makedirs(os.path.join(OUT,'img'), exist_ok=True)
     for cf in os.listdir(os.path.join(ROOT,'caps')):
         if cf.endswith('.jpg'): shutil.copy(os.path.join(ROOT,'caps',cf), os.path.join(OUT,'img',cf))
@@ -354,7 +417,7 @@ def main():
         if not os.path.exists(os.path.join(OUT,'img',fp)): shutil.copy(os.path.join(ROOT,'figs',fp), os.path.join(OUT,'img',fp))
     for f in ('style.css', 'mark_gold.png', 'mark_light.png'):
         shutil.copy(os.path.join(ROOT, f), OUT)
-    urls = [(SITE+'/', notes[0]['date'])] + [(f"{SITE}/n/{n['slug']}/", n['date']) for n in notes] + [(f"{SITE}/v/{v['slug']}/", v['date']) for v in vids]
+    urls = [(SITE+'/', notes[0]['date']), (SITE+'/q/', max(x.get('mod', x['date']) for x in allnotes))] + [(f"{SITE}/n/{n['slug']}/", n['date']) for n in notes] + [(f"{SITE}/v/{v['slug']}/", v.get('mod', v['date'])) for v in vids]
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u,d in urls) + '</urlset>\n')
     w('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     w('CNAME', 'notes.mymeclinic.com\n')
