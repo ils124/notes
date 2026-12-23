@@ -46,6 +46,7 @@
 - 바디 관리·다한증 보톡스: https://mymeclinic.com/bbs/board.php?bo_table=13_1
 
 ## 논문 노트
+- [필러 부작용 혈관 막힘, 몇 번에 한 번일까? 주사기 170만 개에서 나온 숫자](https://notes.mymeclinic.com/n/filler-vascular-occlusion/)
 - [필러 유지기간, 정말 6개월일까? MRI로 본 33명 모두 2년 넘게 남아 있었어요](https://notes.mymeclinic.com/n/ha-filler-longevity/)
 - [보톡스 내성, 정말 잘 생길까? 5,876명 중 0.5%였어요](https://notes.mymeclinic.com/n/botox-resistance/)
 - [턱보톡스, 3개월 뒤 근육이 얼마나 줄까? 논문 속 숫자는 31%](https://notes.mymeclinic.com/n/masseter-botox/)
