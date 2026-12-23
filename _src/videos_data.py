@@ -373,3 +373,8 @@ from loc_qa import LOC as _L
 for _v in V:
     if _v['slug'] in _L:
         _v['faq'] = list(_v['faq']) + [_L[_v['slug']]]; _v['mod'] = '2026-12-24'
+
+from qa_extra2 import Q2 as _Q2
+for _v in V:
+    if _v['slug'] in _Q2 and not _v.get('qa'):
+        _v.update(qa=_Q2[_v['slug']]['qa'], rel=_Q2[_v['slug']]['rel'], mod='2026-12-24')
