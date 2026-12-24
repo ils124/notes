@@ -89,7 +89,7 @@ def mast(depth):
 </header>'''
 
 def foot():
-    return f'''<div class="foot2"><div><div class="wm">MYME</div><p>피부 논문 노트 · 마이미의원 정지원<br>{FOOT_NOTE}</p></div><div class="r"><p>서울 강남구 테헤란로 333 11층<br>선릉역 5·6번 출구 1분 · 02-563-2332</p></div></div>'''
+    return f'''<div class="foot2"><div><div class="wm">MYME</div><p>피부 논문 노트 · 마이미의원 정지원<br>{FOOT_NOTE}</p></div><div class="r"><p>서울 강남구 테헤란로 333(역삼동) 11층<br>선릉역 5·6번 출구 1분 · 02-563-2332</p></div></div>'''
 
 def locline(slug):
     from boards import BOARDS, BOARD_NAMES
