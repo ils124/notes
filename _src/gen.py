@@ -478,6 +478,12 @@ def main():
     for x in NOTES: idx[x['slug']] = ('n', x['title'])
     for x in vids: idx[x['slug']] = ('v', x['title'])
     bj = {b: [{'u': f"{idx[s][0]}/{s}/", 't': idx[s][1], 'k': idx[s][0]} for s in sl if s in idx] for b, sl in BOARDS.items()}
+    # 홈페이지 상자는 앞 4개만 보이므로, 제목이 그 페이지 시술로 시작하는 노트 → 시술 이름이 든 노트 → 나머지 순서로 (2026-12-24)
+    KW = {'3_1':['울쎄라'],'3_3':['볼뉴머'],'3_6':['티타늄'],'3_2':['슈링크'],'3_4':['실리프팅'],'3_7':['레디어스'],'2_5':['스킨보톡스'],'6_2':['보톡스'],'2_4':['무통','리쥬란'],'8_1':['리쥬란'],'8_2':['엑소좀'],'8_3':['쥬베룩'],'8_5':['리투오'],'8_7':['물광','리바이브'],'6_1':['필러'],'2_1':['필러'],'2_2':['목주름'],'4_1':['토닝','기미'],'4_2':['편평사마귀','검버섯'],'7_1':['모공'],'7_5':['실펌'],'7_4':['피부'],'12_2':['남자'],'5_2':['여드름']}
+    def rank(b, t):
+        ps = [t.find(k) for k in KW.get(b, []) if k in t]
+        return 2 if not ps else (0 if min(ps) <= 5 else 1)
+    bj = {b: sorted(L, key=lambda x: rank(b, x['t'])) for b, L in bj.items()}
     missing = [s for sl in BOARDS.values() for s in sl if s not in idx]
     if missing: print('boards.py: 없는 slug', missing)
     w('boards.json', json.dumps({'v': 1, 'boards': bj}, ensure_ascii=False, separators=(',', ':')))
