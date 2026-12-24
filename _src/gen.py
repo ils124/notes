@@ -140,12 +140,55 @@ def sec_html(i, s):
     return out, (toc or h2)
 
 REL_KW = ['울쎄라','슈링크','볼뉴머','티타늄','실리프팅','써마지','리쥬란','쥬베룩','리투오','레디어스','엑소좀','물광','속건조','스킨보톡스','사각턱','턱보톡스','침샘','보톡스','필러','목주름','팔자','처짐','토닝','기미','검버섯','편평사마귀','실펌','모공','미백','피부톤','재생크림','제모','남자','결혼식','40','마사지','눈']
+REL_FIX = {
+'ha-skinbooster-revive':['hydration-treatments','pn-skinbooster','painless-rejuran'],
+'pdlla-juvelook':['juvelook-volume-procedure','radiesse-collagen','nasolabial-fold-3-types'],
+'photoaging':['laser-toning','skin-brightening-guide','seborrheic-keratosis'],
+'anti-aging-4050':['volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],
+'botox-forehead-glabella-crowsfeet':['botox-duration','botox-mechanism','skin-botox'],
+'botox-duration':['botox-mechanism','botox-forehead-glabella-crowsfeet','botox-resistance'],
+'botox-mechanism':['botox-duration','botox-forehead-glabella-crowsfeet','skin-botox'],
+'botox-resistance':['botox-duration','masseter-botox','skin-botox-cautions'],
+'masseter-botox':['titanium-salivary-botox','botox-resistance','overdone-treatments-5'],
+'skin-botox-cautions':['skin-botox','botox-forehead-glabella-crowsfeet','botox-resistance'],
+'skin-botox':['skin-botox-cautions','botox-forehead-glabella-crowsfeet','botox-mechanism'],
+'face-massage-myths':['facial-bone-aging','skin-brightening-guide','shurink-guide'],
+'flat-warts-removal':['seborrheic-keratosis','repair-cream-4','laser-toning'],
+'laser-toning':['skin-brightening-guide','sylfirm-x','seborrheic-keratosis'],
+'men-treatment-tier':['smooth-skin-order','shurink-guide','value-treatments-5'],
+'neck-wrinkles':['neck-wrinkle-filler','skin-botox-cautions','radiesse-collagen'],
+'overdone-treatments-5':['masseter-botox','ha-filler-longevity','filler-vascular-occlusion'],
+'peanut-face-lifting-volume':['juvelook-volume-procedure','ulthera-600-shots','facial-bone-aging'],
+'pre-wedding-quick-treatments':['titanium-lifting','radiesse-collagen','skin-botox-cautions'],
+'radiesse-collagen':['pdlla-juvelook','juvelook-volume-procedure','neck-wrinkles'],
+'repair-cream-4':['skin-brightening-guide','hydration-treatments','flat-warts-removal'],
+'retouo-10-questions':['retouo-where-to-inject','pn-skinbooster','pdlla-juvelook'],
+'retouo-where-to-inject':['retouo-10-questions','pn-skinbooster','radiesse-collagen'],
+'rejuran-hb-plus':['pn-skinbooster','painless-rejuran','hydration-treatments'],
+'shurink-guide':['hifu-side-effects','ulthera-600-shots','value-treatments-5'],
+'skin-brightening-guide':['laser-toning','photoaging','repair-cream-4'],
+'skin-treatments-21':['value-treatments-5','anti-aging-4050','men-treatment-tier'],
+'smooth-skin-order':['sylfirm-x','laser-toning','skin-botox-cautions'],
+'sylfirm-x':['smooth-skin-order','laser-toning','painless-rejuran'],
+'thermage-vs-volnewmer':['ultrasound-vs-rf','volnewmer-red-4050','anti-aging-4050'],
+'titanium-salivary-botox':['titanium-lifting','masseter-botox','shurink-guide'],
+'titanium-lifting':['titanium-salivary-botox','pre-wedding-quick-treatments','ultrasound-lifting-timeline'],
+'ulthera-600-shots':['ultrasound-lifting-timeline','hifu-side-effects','ultrasound-vs-rf'],
+'value-treatments-5':['skin-treatments-21','shurink-guide','rejuran-hb-plus'],
+'volnewmer-red-4050':['ultrasound-vs-rf','thermage-vs-volnewmer','anti-aging-4050'],
+'facial-bone-aging':['nasolabial-fold-3-types','ultrasound-vs-rf','peanut-face-lifting-volume'],
+'nasolabial-fold-3-types':['facial-bone-aging','juvelook-volume-procedure','ha-filler-longevity'],
+'juvelook-volume-procedure':['pdlla-juvelook','nasolabial-fold-3-types','radiesse-collagen'],
+}
 def others(n, allnotes, depth):
-    # 같은 시술 이름이 제목에 많이 겹치는 노트부터 (2026-12-24)
+    # 사람이 고른 목록(REL_FIX) 먼저, 새 노트는 같은 시술 이름이 겹치는 순서 → 최신 순 (2026-12-24)
     def kws(x): return {k for k in REL_KW if k in x['title'] + ' ' + x['tp']}
-    me = kws(n)
-    pool = [x for x in allnotes if x['slug'] != n['slug']]
-    pick = sorted(pool, key=lambda x: (-(2 * len(me & kws(x)) + (1 if x['tp'] == n['tp'] else 0)), len(x['title'])))[:3]
+    me = kws(n); by = {x['slug']: x for x in allnotes}
+    pick = [by[s] for s in REL_FIX.get(n['slug'], []) if s in by]
+    def score(x):
+        o = kws(x); return len(me & o) / max(1, len(me | o)) + (0.5 if x['tp'] == n['tp'] else 0)
+    pool = [x for x in allnotes if x['slug'] != n['slug'] and x not in pick]
+    pick = (pick + sorted(pool, key=lambda x: -score(x)))[:3]
     return '<section class="others"><h4>함께 읽으면 좋은 노트</h4><div class="grid">' + ''.join(card(x, depth) for x in pick) + '</div></section>'
 
 def note_page(n, allnotes):
