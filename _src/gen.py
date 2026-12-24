@@ -120,8 +120,8 @@ def ref_link(p):
 def card(n, depth):
     a = '../' * depth
     if n['kind'] == 'n':
-        return f'<a class="card" href="{a}n/{n["slug"]}/" data-tp="{n["tp"]}" data-k="n"><div class="top"><span class="tp">{n["tp"]}</span><span>논문 노트</span></div><div class="num">{n["num"]}<small>{n["u"]}</small></div><h3>{n["card_t"]}</h3><p class="ans">{n["card_a"]}</p><div class="ft">{n["date"][5:].replace("-",".")} · 논문 {len(n["refs"])}편</div></a>'
-    return f'<a class="card v" href="{a}v/{n["slug"]}/" data-tp="{n["tp"]}" data-k="v"><div class="top"><span class="tp">{n["tp"]}</span><span>영상 노트</span></div><div class="play" aria-hidden="true"></div><h3>{n["card_t"]}</h3><p class="ans">{n["card_a"]}</p><div class="ft">{n["meta"]}</div></a>'
+        return f'<a class="card" href="{a}n/{n["slug"]}/" data-tp="{n["tp"]}" data-k="n"><div class="top"><span class="tp">{n["tp"]}</span><span>논문 노트</span></div><div class="num">{n["num"]}<small>{n["u"]}</small></div><h3>{n["title"]}</h3><p class="ans">{n["card_a"]}</p><div class="ft">{n["date"][5:].replace("-",".")} · 논문 {len(n["refs"])}편</div></a>'
+    return f'<a class="card v" href="{a}v/{n["slug"]}/" data-tp="{n["tp"]}" data-k="v"><div class="top"><span class="tp">{n["tp"]}</span><span>영상 노트</span></div><div class="play" aria-hidden="true"></div><h3>{n["title"]}</h3><p class="ans">{n["card_a"]}</p><div class="ft">{n["meta"]}</div></a>'
 
 def sec_html(i, s):
     h2, toc, body = s[0], s[1], s[2]
@@ -139,10 +139,13 @@ def sec_html(i, s):
         out += body
     return out, (toc or h2)
 
+REL_KW = ['울쎄라','슈링크','볼뉴머','티타늄','실리프팅','써마지','리쥬란','쥬베룩','리투오','레디어스','엑소좀','물광','속건조','스킨보톡스','사각턱','턱보톡스','침샘','보톡스','필러','목주름','팔자','처짐','토닝','기미','검버섯','편평사마귀','실펌','모공','미백','피부톤','재생크림','제모','남자','결혼식','40','마사지','눈']
 def others(n, allnotes, depth):
+    # 같은 시술 이름이 제목에 많이 겹치는 노트부터 (2026-12-24)
+    def kws(x): return {k for k in REL_KW if k in x['title'] + ' ' + x['tp']}
+    me = kws(n)
     pool = [x for x in allnotes if x['slug'] != n['slug']]
-    same = [x for x in pool if x['tp'] == n['tp']]
-    pick = (same + [x for x in pool if x not in same])[:3]
+    pick = sorted(pool, key=lambda x: (-(2 * len(me & kws(x)) + (1 if x['tp'] == n['tp'] else 0)), len(x['title'])))[:3]
     return '<section class="others"><h4>함께 읽으면 좋은 노트</h4><div class="grid">' + ''.join(card(x, depth) for x in pick) + '</div></section>'
 
 def note_page(n, allnotes):
@@ -482,7 +485,9 @@ def main():
     KW = {'3_1':['울쎄라'],'3_3':['볼뉴머'],'3_6':['티타늄'],'3_2':['슈링크'],'3_4':['실리프팅'],'3_7':['레디어스'],'2_5':['스킨보톡스'],'6_2':['보톡스'],'2_4':['무통','리쥬란'],'8_1':['리쥬란'],'8_2':['엑소좀'],'8_3':['쥬베룩'],'8_5':['리투오'],'8_7':['물광','리바이브'],'6_1':['필러'],'2_1':['필러'],'2_2':['목주름'],'4_1':['토닝','기미'],'4_2':['편평사마귀','검버섯'],'7_1':['모공'],'7_5':['실펌'],'7_4':['피부'],'12_2':['남자'],'5_2':['여드름']}
     def rank(b, t):
         ps = [t.find(k) for k in KW.get(b, []) if k in t]
-        return 2 if not ps else (0 if min(ps) <= 5 else 1)
+        r = 2 if not ps else (0 if min(ps) <= 10 else 1)
+        q = 0 if ('효과 언제부터' in t or '효과와 유지기간' in t or '효과와 지속기간' in t) else 1 if '차이' in t else 4 if '부작용:' in t else 2 if ('효과' in t or '유지기간' in t) else 3
+        return (r, (q + (0.5 if '써마지' in t else 0)) if r < 2 else 0, len(t) if r < 2 else 0)
     bj = {b: sorted(L, key=lambda x: rank(b, x['t'])) for b, L in bj.items()}
     missing = [s for sl in BOARDS.values() for s in sl if s not in idx]
     if missing: print('boards.py: 없는 slug', missing)
