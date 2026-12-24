@@ -37,6 +37,7 @@ _i = _r.rindex('</details>') + 10
 _r = _r[:_i] + ''.join(f'<details><summary>{q}</summary><p>{x}</p></details>' for q, x in _SA) + _r[_i:]
 VIDEOS[0]['raw'] = _r.replace('<h2 id="v6">자주 묻는 질문</h2>', '<h2 id="v6">자주 묻는 질문</h2><span id="faq"></span>')
 VIDEOS[0]['faq'] = re.findall(r'<summary>(.*?)</summary><p>(.*?)</p>', _r); VIDEOS[0]['mod'] = '2026-12-24'
+VIDEOS[0]['raw'] = VIDEOS[0]['raw'].replace(VIDEOS[0]['title'], '스킨보톡스와 일반 보톡스 차이: 잘 맞는 사람·피할 부위'); VIDEOS[0]['title'] = '스킨보톡스와 일반 보톡스 차이: 잘 맞는 사람·피할 부위'
 
 def esc(s): return html.escape(s, quote=True)
 def qid(q): return 'q-' + re.sub(r'[^0-9a-zA-Z가-힣]+', '-', q).strip('-')
@@ -397,6 +398,14 @@ document.querySelectorAll('.qg').forEach(function(g){var s=0;g.querySelectorAll(
 
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
+    # 새 노트가 README 의 제목·질문 규칙을 지키는지 알려 줌 (올리기는 막지 않음)
+    for x in NOTES + VNOTES:
+        nq = len(x.get('faq', [])) + sum(len(q) for _, q in x.get('qa', []))
+        warn = []
+        if nq < 8: warn.append(f'질문 {nq}개 → 8개 이상으로')
+        if len(x['title']) > 40: warn.append(f"제목 {len(x['title'])}자 → 40자 안으로")
+        if x.get('kind') == 'n' and re.search(r'\d+(\.\d+)?\s*(%|일|명|mm|cc|배|개)', x['title']): warn.append('제목의 연구 숫자는 빼고, 검색하는 말(효과 언제부터·유지기간·주기·부작용·차이)을 앞에')
+        if warn: print('★ 규칙 확인', x['slug'], '|', ' / '.join(warn), '| README.md 「제목 쓰는 규칙」 참고')
     os.makedirs(OUT)
     notes = sorted(NOTES, key=lambda x: x['date'], reverse=True)
     for x in VNOTES:
@@ -426,7 +435,7 @@ def main():
         if not os.path.exists(os.path.join(OUT,'img',fp)): shutil.copy(os.path.join(ROOT,'figs',fp), os.path.join(OUT,'img',fp))
     for f in ('style.css', 'mark_gold.png', 'mark_light.png'):
         shutil.copy(os.path.join(ROOT, f), OUT)
-    urls = [(SITE+'/', notes[0]['date']), (SITE+'/q/', max(x.get('mod', x['date']) for x in allnotes))] + [(f"{SITE}/n/{n['slug']}/", n['date']) for n in notes] + [(f"{SITE}/v/{v['slug']}/", v.get('mod', v['date'])) for v in vids]
+    urls = [(SITE+'/', notes[0]['date']), (SITE+'/q/', max(x.get('mod', x['date']) for x in allnotes))] + [(f"{SITE}/n/{n['slug']}/", n.get('mod', n['date'])) for n in notes] + [(f"{SITE}/v/{v['slug']}/", v.get('mod', v['date'])) for v in vids]
     w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>\n' for u,d in urls) + '</urlset>\n')
     w('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     w('CNAME', 'notes.mymeclinic.com\n')

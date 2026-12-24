@@ -386,3 +386,6 @@ from qa_extra3 import Q3 as _Q3
 for _v in V:
     if _v['slug'] in _Q3 and not _v.get('qa'):
         _v.update(qa=_Q3[_v['slug']]['qa'], rel=_Q3[_v['slug']]['rel'], mod='2026-12-24')
+
+from qa_papers import apply as _pp
+_pp(V)

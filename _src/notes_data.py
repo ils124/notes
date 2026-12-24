@@ -622,3 +622,6 @@ NOTES.insert(0, {
 
 from q_names import apply as _ap
 _ap(NOTES)
+
+from qa_papers import apply as _pp
+_pp(NOTES)
