@@ -168,10 +168,19 @@ TITLES = {
 'shurink-guide':'슈링크 리프팅: 효과 시기·통증·주기, 처음 받는다면',
 'pre-wedding-quick-treatments':'결혼식 전 피부과 시술: 3~4주 전에 받는 3가지',
 }
+# 제목이 묻는 것에 한 줄 답이 바로 답하도록 앞에 붙이는 문장
+ONE = {
+'pn-skinbooster':'리쥬란은 보통 1~2주 뒤부터 달라지는 걸 느끼시고, 2주 간격으로 3~5번 받으면서 효과가 쌓여요. ',
+'titanium-lifting':'티타늄 리프팅은 대부분 3~5일쯤 지나서 효과를 느끼시고, 콜라겐이 만들어지면서 더 좋아져요. ',
+'masseter-botox':'사각턱 보톡스는 2~4주 뒤부터 줄어드는 게 보이고 3개월쯤 가장 좋아요. ',
+'pdlla-juvelook':'쥬베룩은 콜라겐이 천천히 차오르는 시술이라 몇 달에 걸쳐 좋아져요. ',
+'botox-duration':'주름보톡스는 보통 3~4개월 가고, 4개월쯤 다시 맞으시면 돼요. ',
+}
 def apply(items):
     for d in items:
         s = d['slug']
         if s in TITLES: d['title'] = TITLES[s]
+        if s in ONE and d.get('kind') == 'n': d['one'] = ONE[s] + d['one']
         if s in MORE and d.get('kind') == 'n':
             old = {x[0] for x in d['faq']}
             d['faq'] = list(d['faq']) + [x for x in MORE[s] if x[0] not in old]
