@@ -167,6 +167,27 @@ TITLES = {
 'face-massage-myths':'얼굴 마사지 리프팅 효과 있을까? 괄사·롤러 부작용',
 'shurink-guide':'슈링크 리프팅: 효과 시기·통증·주기, 처음 받는다면',
 'pre-wedding-quick-treatments':'결혼식 전 피부과 시술: 3~4주 전에 받는 3가지',
+# 나머지 영상 노트 (2026-12-24 두 번째)
+'retouo-10-questions':'리투오 효과 언제부터? 횟수·유지기간·통증',
+'juvelook-volume-procedure':'쥬베룩 볼륨 효과 언제부터? 팔자 용량·결절·통증',
+'ulthera-600-shots':'울쎄라 600샷 효과와 유지기간, 통증·붓기',
+'seborrheic-keratosis':'검버섯 기미 차이와 검버섯 제거 방법',
+'radiesse-collagen':'레디어스 효과 언제부터? 유지기간·부위·결절',
+'flat-warts-removal':'편평사마귀 제거: 구분법, 제거 후 관리, 재발',
+'nasolabial-fold-3-types':'팔자주름 시술, 뭐가 맞을까? 처짐·꺼짐·잔주름별 선택',
+'neck-wrinkles':'목주름 시술 종류: 가로·잔주름·세로 주름별 방법',
+'hydration-treatments':'속건조 시술: 물광주사·리쥬란·LDM·엑소좀 비교',
+'skin-botox-cautions':'스킨보톡스 효과와 유지기간, 부작용·주기',
+'botox-forehead-glabella-crowsfeet':'이마·미간·눈가 보톡스 효과와 부작용, 함께 맞는 이유',
+'laser-toning':'레이저 토닝 효과, 몇 회부터? 주기·부작용',
+'painless-rejuran':'무통 리쥬란 통증, 얼마나 덜 아플까? 엠보싱·횟수',
+'repair-cream-4':'재생크림 성분과 바르는 순서, 피부 타입별 고르는 법',
+'skin-brightening-guide':'피부톤 밝아지는 법: 미백 성분·시술·습관',
+'skin-treatments-21':'피부과 시술 종류 21가지 정리: 보톡스부터 레이저까지',
+'anti-aging-4050':'40대·50대 피부과 시술 추천 4가지와 조심할 3가지',
+'men-treatment-tier':'남자 피부과 시술 추천: 필수 3가지와 나이별 조합',
+'value-treatments-5':'가성비 좋은 피부과 시술 5가지: 제모부터 슈링크까지',
+'peanut-face-lifting-volume':'땅콩형 얼굴 시술: 꺼진 옆볼과 처진 볼 같이 보기',
 }
 # 제목이 묻는 것에 한 줄 답이 바로 답하도록 앞에 붙이는 문장
 ONE = {
@@ -176,11 +197,16 @@ ONE = {
 'pdlla-juvelook':'쥬베룩은 콜라겐이 천천히 차오르는 시술이라 몇 달에 걸쳐 좋아져요. ',
 'botox-duration':'주름보톡스는 보통 3~4개월 가고, 4개월쯤 다시 맞으시면 돼요. ',
 }
+ONE_V = {
+'retouo-10-questions':'리투오는 빠르면 며칠, 보통 1~2주 안에 달라지는 걸 느끼시고 4주 간격으로 3번을 권해요. ',
+'juvelook-volume-procedure':'쥬베룩 볼륨은 3번째쯤부터 효과를 느끼시는 분이 많고, 마치고 3~4개월 뒤가 가장 좋아요. ',
+}
 def apply(items):
     for d in items:
         s = d['slug']
         if s in TITLES: d['title'] = TITLES[s]
         if s in ONE and d.get('kind') == 'n': d['one'] = ONE[s] + d['one']
+        if s in ONE_V and d.get('yt'): d['one'] = ONE_V[s] + d['one']
         if s in MORE and d.get('kind') == 'n':
             old = {x[0] for x in d['faq']}
             d['faq'] = list(d['faq']) + [x for x in MORE[s] if x[0] not in old]
