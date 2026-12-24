@@ -141,6 +141,7 @@ def sec_html(i, s):
 
 REL_KW = ['울쎄라','슈링크','볼뉴머','티타늄','실리프팅','써마지','리쥬란','쥬베룩','리투오','레디어스','엑소좀','물광','속건조','스킨보톡스','사각턱','턱보톡스','침샘','보톡스','필러','목주름','팔자','처짐','토닝','기미','검버섯','편평사마귀','실펌','모공','미백','피부톤','재생크림','제모','남자','결혼식','40','마사지','눈']
 REL_FIX = {
+'acne-comedones':['flat-warts-removal','smooth-skin-order','sylfirm-x'],
 'ha-skinbooster-revive':['hydration-treatments','pn-skinbooster','painless-rejuran'],
 'pdlla-juvelook':['juvelook-volume-procedure','radiesse-collagen','nasolabial-fold-3-types'],
 'photoaging':['laser-toning','skin-brightening-guide','seborrheic-keratosis'],
@@ -252,7 +253,7 @@ def video_page(v, allnotes):
     faq = re.findall(r'<summary>(.*?)</summary><p>(.*?)</p>', raw)
     faq = [(plain(q), plain(a)) for q,a in faq]
     v2 = dict(v); v2['refs'] = []
-    extra = ldjson(v2, url, faq) + f'<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":v["card_t"],"description":v["desc"],"thumbnailUrl":ythumb(v["yt"]),"uploadDate":updt(v["date"]),"embedUrl":f"https://www.youtube.com/embed/{v["yt"]}","contentUrl":f"https://youtu.be/{v["yt"]}"}, ensure_ascii=False)}</script>\n'
+    extra = ldjson(v2, url, faq) + f'<script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":v["card_t"],"description":v["desc"],"thumbnailUrl":ythumb(v["yt"]),"uploadDate":updt(v.get("vdate") or v["date"]),"embedUrl":f"https://www.youtube.com/embed/{v["yt"]}","contentUrl":f"https://youtu.be/{v["yt"]}"}, ensure_ascii=False)}</script>\n'
     raw = re.sub(r'<a class="yt"[^>]*>.*?</a>', yt_embed(v['yt'], v['card_t'], 2), raw, count=1, flags=re.S)
     raw = raw.replace('<a class="p" href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a>', '<a class="p" href="https://link.mymeclinic.com/nt">예약 · 상담 · 이달의 이벤트</a><a href="https://booking.naver.com/booking/13/bizes/767835">네이버 예약</a>')
     raw = raw.replace('<h2 id="v6">', '<figure class="fig cap"><img src="../../img/skinbotox-1.jpg" alt="스킨보톡스 핵심 요약" loading="lazy"><figcaption>영상 핵심 요약: 피부 자체를 개선하는 시술, 눈 밑·입가는 피하고, 시술자의 숙련도가 중요해요</figcaption></figure><h2 id="v6">', 1)
@@ -320,7 +321,7 @@ def vnote_page(v, allnotes):
   </div>
 </article>'''
     v2 = dict(v); v2['refs'] = v.get('qrefs', []); allq = v['faq'] + [(q,a) for _,qs in v.get('qa',[]) for q,a in qs if '먼저 상담' not in q]
-    vo = {"@context":"https://schema.org","@type":"VideoObject","name":v['title'],"description":v['desc'],"thumbnailUrl":ythumb(v['yt']),"uploadDate":updt(v['date']),"embedUrl":f"https://www.youtube.com/embed/{v['yt']}","contentUrl":ytu}
+    vo = {"@context":"https://schema.org","@type":"VideoObject","name":v['title'],"description":v['desc'],"thumbnailUrl":ythumb(v['yt']),"uploadDate":updt(v.get('vdate') or v['date']),"embedUrl":f"https://www.youtube.com/embed/{v['yt']}","contentUrl":ytu}
     extra = ldjson(v2, url, allq) + f'<script type="application/ld+json">{json.dumps(vo, ensure_ascii=False)}</script>\n'
     return page(v['title'] + ' | 선릉 마이미의원 피부 노트', v['desc'], url, depth, extra, body + others(v, allnotes, depth)).replace('</body>', YT_JS + '\n</body>')
 
@@ -525,7 +526,7 @@ def main():
     for x in vids: idx[x['slug']] = ('v', x['title'])
     bj = {b: [{'u': f"{idx[s][0]}/{s}/", 't': idx[s][1], 'k': idx[s][0]} for s in sl if s in idx] for b, sl in BOARDS.items()}
     # 홈페이지 상자는 앞 4개만 보이므로, 제목이 그 페이지 시술로 시작하는 노트 → 시술 이름이 든 노트 → 나머지 순서로 (2026-12-24)
-    KW = {'3_1':['울쎄라'],'3_3':['볼뉴머'],'3_6':['티타늄'],'3_2':['슈링크'],'3_4':['실리프팅'],'3_7':['레디어스'],'2_5':['스킨보톡스'],'6_2':['보톡스'],'2_4':['무통','리쥬란'],'8_1':['리쥬란'],'8_2':['엑소좀'],'8_3':['쥬베룩'],'8_5':['리투오'],'8_7':['물광','리바이브'],'6_1':['필러'],'2_1':['필러'],'2_2':['목주름'],'4_1':['토닝','기미'],'4_2':['편평사마귀','검버섯'],'7_1':['모공'],'7_5':['실펌'],'7_4':['피부'],'12_2':['남자'],'5_2':['여드름']}
+    KW = {'3_1':['울쎄라'],'3_3':['볼뉴머'],'3_6':['티타늄'],'3_2':['슈링크'],'3_4':['실리프팅'],'3_7':['레디어스'],'2_5':['스킨보톡스'],'6_2':['보톡스'],'2_4':['무통','리쥬란'],'8_1':['리쥬란'],'8_2':['엑소좀'],'8_3':['쥬베룩'],'8_5':['리투오'],'8_7':['물광','리바이브'],'6_1':['필러'],'2_1':['필러'],'2_2':['목주름'],'4_1':['토닝','기미'],'4_2':['편평사마귀','검버섯'],'7_1':['모공'],'7_5':['실펌'],'7_4':['피부'],'12_2':['남자'],'5_1':['여드름'],'5_2':['여드름'],'7_3':['여드름']}
     def rank(b, t):
         ps = [t.find(k) for k in KW.get(b, []) if k in t]
         r = 2 if not ps else (0 if min(ps) <= 10 else 1)
