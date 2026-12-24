@@ -620,6 +620,52 @@ NOTES.insert(0, {
  'disc':'',
 })
 
+EXTRA['sunscreen-amount-spf-pa'] = dict(src='/home/claude/blog1225', fig2=2, fig3=3, fig5=True,
+  talk=[('한 번 얇게보다 두 번 겹쳐서','권장량만큼 한 번에 바르기 어렵다면 한 번 바르고 조금 뒤 한 번 더 겹쳐 바르시는 게 좋아요.'),
+        ('나가고 나서 한 번 더','한 연구에서는 나가기 15~30분 전에 바르고, 나간 뒤 15~30분에 한 번 더 바르라고 권했어요.'),
+        ('생활에 맞게 고르세요','실내·짧은 외출은 SPF 15~30, PA+~++, 등산·물놀이처럼 오래 있으면 SPF 50+, PA+++ 이상이 좋아요. 땀이나 물에 지워지면 다시 발라 주세요.'),
+        ('레이저 받은 뒤엔 더 꼼꼼히','색소 레이저나 리프팅 뒤에는 피부가 예민해져 있어 선크림을 더 꼼꼼히 바르셔야 해요. 따끔거림이 있을 수 있어 자극이 덜한 제품이 좋아요.')],
+  recs=[('고민','이런 경우','추천 시술'),('잡티·주근깨','얕은 색소','클라리티'),('기미·칙칙함','여러 번 나눠서','레블라이트SI 토닝'),('잔주름·피부결','광노화 관리','리쥬란HB플러스 + 실펌X'),('처짐','끌어올리기','울쎄라 · 볼뉴머')],
+  recs_note='시술 효과를 오래 지키는 건 매일 바르는 선크림이에요.',
+  summary='SPF·PA는 1cm²에 2mg을 발랐을 때 잰 값이에요. SPF 70과 100을 0.5mg/cm²만 바르면 실제 SPF는 19와 27이었고, 실제로 사람들이 바르는 양은 0.39~1.0mg/cm² 정도였어요.')
+
+NOTES.insert(0, {
+ 'slug':'sunscreen-amount-spf-pa','kind':'n','tp':'선크림','date':'2026-12-25','read':5,
+ 'title':'선크림 바르는 양, 얼마나? SPF·PA 뜻과 덧바르기 시간',
+ 'card_t':'선크림 바르는 양, 얼마나 발라야 할까?','num':'19','u':' 정도',
+ 'card_a':'SPF 70도 0.5mg/cm²만 바르면 실제 SPF는 19였어요',
+ 'desc':'SPF·PA는 2mg/cm² 기준으로 잰 숫자예요. 적게 바르면 얼마나 줄어드는지, SPF·PA 뜻, 덧바르는 시점, 생활에 맞는 선택, 매일 바를 때 피부 노화 차이까지 논문으로 정리한 노트.',
+ 'one':'선크림은 숫자보다 바르는 양이 더 중요해요. SPF와 PA는 1cm²에 2mg을 발랐을 때 잰 값이라, SPF 70과 100을 0.5mg/cm²만 바르면 실제 SPF는 19와 27이었어요.',
+ 'stat':('19','정도','SPF 70 선크림을 0.5mg/cm²만 바르면 실제 SPF는 19였어요','Ou-Yang 외 · J Am Acad Dermatol 2012 · 사람 피부 시험'),
+ 'quote':'“Sunscreens labeled SPF 70 and 100 applied at 0.5 mg/cm(2) provided an <mark>actual SPF value of, respectively, 19 and 27</mark>.”',
+ 'secs':[
+  ('SPF·PA 뜻','자외선B와 자외선A','<p>SPF는 피부를 붉게 만드는 자외선B를 막는 정도예요. 50까지는 숫자로, 넘으면 50+로 적어요. PA는 피부를 검게 만드는 자외선A를 막는 정도로, 식약처 기준 PA+부터 PA++++까지 네 단계이고 +가 많을수록 더 잘 막아요.</p><p>이 숫자들은 모두 1cm²에 2mg을 발랐을 때 잰 값이에요. 여러 연구를 모은 리뷰에서 실제로 바르는 양은 0.39~1.0mg/cm² 정도였어요.</p>'),
+  ('양이 줄면 왜 더 크게 줄까',None,'<p>양이 적으면 막이 얇아지고 군데군데 비는 곳이 생겨요. 덴마크 연구(20명, SPF 4 제품)에서는 양을 반으로 줄이면 SPF가 제곱근 수준, 4분의 1로 줄이면 네제곱근 수준으로 떨어졌어요. 양과 SPF가 거의 비례한다는 연구도 있지만, 어느 쪽이든 적게 바르면 적힌 숫자만큼 막지 못해요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('2mg/cm²','아시아인 15명 연구에서 이만큼 발랐을 때만 적힌 SPF가 나왔어요 (2010)'),('24%','호주 903명 무작위 연구에서 매일 바른 그룹의 피부 노화가 24% 적었어요 (2013)'),('15~30분','나가기 15~30분 전에 바르고 나간 뒤 15~30분에 한 번 더 바르라고 권했어요 (2001)')]),
+  ('원장 코멘트',None,'<p>숫자 높은 제품을 고르는 것보다 충분히, 매일, 한 번 더 바르는 게 더 중요해요. 레이저나 리프팅 뒤에는 더 꼼꼼히 발라 주세요.</p>'),
+ ],
+ 'limit':'SPF 연구들은 등에 정해진 양을 바르고 자외선을 쬐는 실험실 시험이라 실제 생활과는 다를 수 있어요. 피부 노화 연구는 호주 성인 대상이에요. 결과는 사람마다 달라요.',
+ 'faq':[
+  ('선크림 SPF 뜻이 뭐예요?','SPF는 피부를 붉게 만드는 자외선B를 막는 정도예요. 50까지는 숫자로, 넘으면 50+로 적고 숫자가 높을수록 자외선B를 잘 막아요.'),
+  ('선크림 PA 뜻과 + 개수는 무슨 의미예요?','PA는 피부를 검게 만드는 자외선A를 막는 정도예요. 식약처 기준 PA+부터 PA++++까지 네 단계이고 +가 많을수록 더 잘 막아요.'),
+  ('선크림은 얼마나 발라야 적힌 SPF만큼 막아요?','SPF와 PA는 1cm²에 2mg을 발랐을 때 잰 값이에요. 아시아인 15명 연구에서도 2mg/cm²를 발랐을 때만 적힌 SPF가 나왔어요.'),
+  ('선크림을 적게 바르면 SPF가 얼마나 떨어져요?','SPF 70과 100을 0.5mg/cm²만 바르면 실제 SPF는 19와 27이었어요(2012 연구).'),
+  ('선크림 덧바르기는 언제 하면 좋아요?','2001년 연구에서는 나가기 15~30분 전에 바르고 나간 뒤 15~30분에 한 번 더 바르라고 권했어요. 땀이나 물에 지워지면 다시 발라 주세요.'),
+  ('선크림을 매일 바르면 피부 노화가 줄어요?','호주 성인 903명을 4년 넘게 본 무작위 연구에서 매일 바른 그룹은 피부 노화가 24% 적었어요.'),
+  ('실내에서는 선크림 SPF 몇을 쓰면 돼요?','식약처는 실내·짧은 외출에는 SPF 15~30, PA+~++, 등산·물놀이처럼 오래 있을 때는 SPF 50+, PA+++ 이상을 권해요.'),
+  ('레이저 시술 받은 뒤 선크림은 어떻게 발라요?','색소 레이저나 리프팅 뒤에는 피부가 예민해져 있어 더 꼼꼼히 발라 주시는 게 좋아요. 따끔거림이 있으면 자극이 덜한 제품을 써 주세요.'),
+ ],
+ 'refs':[
+  ("Ou-Yang H, et al. High-SPF sunscreens (SPF ≥ 70) may provide ultraviolet protection above minimal recommended levels by adequately compensating for lower sunscreen user application amounts. <i>J Am Acad Dermatol</i>. 2012;67(6):1220-1227.",'22463921'),
+  ("Kim SM, Oh BH, Lee YW, Choe YB, Ahn KJ. The relation between the amount of sunscreen applied and the sun protection factor in Asian skin. <i>J Am Acad Dermatol</i>. 2010;62(2):218-222.",'19962787'),
+  ("Faurschou A, Wulf HC. The relation between sun protection factor and amount of suncreen applied in vivo. <i>Br J Dermatol</i>. 2007;156(4):716-719.",'doi:10.1111/j.1365-2133.2006.07684.x'),
+  ("Petersen B, Wulf HC. Application of sunscreen--theory and reality. <i>Photodermatol Photoimmunol Photomed</i>. 2014;30(2-3):96-101.",'24313722'),
+  ("Hughes MCB, Williams GM, Baker P, Green AC. Sunscreen and prevention of skin aging: a randomized trial. <i>Ann Intern Med</i>. 2013;158(11):781-790.",'23732711'),
+  ("Diffey BL. When should sunscreen be reapplied? <i>J Am Acad Dermatol</i>. 2001;45(6):882-885.",'doi:10.1067/mjd.2001.117385'),
+ ],
+ 'disc':'',
+})
+
 from q_names import apply as _ap
 _ap(NOTES)
 

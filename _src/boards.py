@@ -15,8 +15,8 @@ BOARDS = {
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
  '8_1': ['pre-wedding-quick-treatments', 'skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
  '8_2': ['hydration-treatments'],                                  # 엑소좀
- '7_4': ['madecassol-gel-use', 'sunscreen-guide', 'acne-comedones', 'face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
- '4_1': ['sunscreen-guide', 'skin-brightening-guide', 'laser-toning','photoaging'],                             # 기미/잡티/주근깨
+ '7_4': ['sunscreen-amount-spf-pa', 'madecassol-gel-use', 'sunscreen-guide', 'acne-comedones', 'face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
+ '4_1': ['sunscreen-amount-spf-pa', 'sunscreen-guide', 'skin-brightening-guide', 'laser-toning','photoaging'],                             # 기미/잡티/주근깨
  '4_2': ['flat-warts-removal', 'seborrheic-keratosis'],                                  # 점·비립종·사마귀·쥐젖
  '7_1': ['smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
  '7_5': ['sylfirm-x','smooth-skin-order'],                         # 실펌X

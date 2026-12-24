@@ -46,6 +46,7 @@
 - 바디 관리·다한증 보톡스: https://mymeclinic.com/bbs/board.php?bo_table=13_1
 
 ## 논문 노트
+- [선크림 바르는 양, 얼마나? SPF·PA 뜻과 덧바르기 시간](https://notes.mymeclinic.com/n/sunscreen-amount-spf-pa/)
 - [필러 부작용: 혈관 막힘·괴사 초기 증상과 확률](https://notes.mymeclinic.com/n/filler-vascular-occlusion/)
 - [필러 유지기간: 볼·턱 부위별 차이와 녹이는 방법](https://notes.mymeclinic.com/n/ha-filler-longevity/)
 - [보톡스 내성 확률과 확인 방법, 생기면 어떻게 할까?](https://notes.mymeclinic.com/n/botox-resistance/)
