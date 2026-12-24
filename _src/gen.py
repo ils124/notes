@@ -475,8 +475,8 @@ def main():
                 open(fpth, 'w', encoding='utf-8').write(h)
     from boards import BOARDS
     idx = {}
-    for x in NOTES: idx[x['slug']] = ('n', x.get('card_t') or x['title'])
-    for x in vids: idx[x['slug']] = ('v', x.get('card_t') or x['title'])
+    for x in NOTES: idx[x['slug']] = ('n', x['title'])
+    for x in vids: idx[x['slug']] = ('v', x['title'])
     bj = {b: [{'u': f"{idx[s][0]}/{s}/", 't': idx[s][1], 'k': idx[s][0]} for s in sl if s in idx] for b, sl in BOARDS.items()}
     missing = [s for sl in BOARDS.values() for s in sl if s not in idx]
     if missing: print('boards.py: 없는 slug', missing)
