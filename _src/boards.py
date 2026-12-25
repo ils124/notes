@@ -7,27 +7,27 @@ BOARDS = {
  '8_4': ['acne-comedones'],
  '12_2': ['men-treatment-tier'],
  '3_1': ['ulthera-pain-design', 'peanut-face-lifting-volume', 'anti-aging-4050', 'ulthera-600-shots','ultrasound-lifting-timeline','hifu-side-effects','eye-ultrasound-lifting','ultrasound-vs-rf'],  # 울쎄라
- '3_3': ['ulthera-pain-design', 'anti-aging-4050', 'thermage-vs-volnewmer', 'volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
- '3_6': ['titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
+ '3_3': ['eye-wrinkle-dark-circle-4', 'ulthera-pain-design', 'anti-aging-4050', 'thermage-vs-volnewmer', 'volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
+ '3_6': ['titanium-lifting-modes-cautions', 'titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
  '3_2': ['value-treatments-5', 'shurink-guide','hifu-side-effects','ultrasound-lifting-timeline'],       # 슈링크유니버스
- '2_5': ['skin-botox-cautions', 'pre-wedding-quick-treatments', 'botox-resistance', 'value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
+ '2_5': ['skin-botox-one-treatment', 'skin-botox-cautions', 'pre-wedding-quick-treatments', 'botox-resistance', 'value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
  '6_2': ['botox-resistance', 'masseter-botox', 'botox-duration', 'botox-mechanism', 'titanium-salivary-botox','overdone-treatments-5','botox-forehead-glabella-crowsfeet','skin-botox'],        # 보톡스
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
- '8_1': ['pre-wedding-quick-treatments', 'skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
+ '8_1': ['rejuran-hb-2cc-coverage', 'dark-circle-rejuran-eye', 'pre-wedding-quick-treatments', 'skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
  '8_2': ['hydration-treatments'],                                  # 엑소좀
- '7_4': ['sunscreen-amount-spf-pa', 'madecassol-gel-use', 'sunscreen-guide', 'acne-comedones', 'face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
+ '7_4': ['daiso-skincare-ingredients', 'sunscreen-amount-spf-pa', 'madecassol-gel-use', 'sunscreen-guide', 'acne-comedones', 'face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
  '4_1': ['sunscreen-amount-spf-pa', 'sunscreen-guide', 'skin-brightening-guide', 'laser-toning','photoaging'],                             # 기미/잡티/주근깨
  '4_2': ['flat-warts-removal', 'seborrheic-keratosis'],                                  # 점·비립종·사마귀·쥐젖
- '7_1': ['smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
+ '7_1': ['home-pore-care', 'smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
  '7_5': ['sylfirm-x','smooth-skin-order'],                         # 실펌X
- '8_3': ['peanut-face-lifting-volume', 'juvelook-volume-procedure', 'nasolabial-fold-3-types','pdlla-juvelook'],              # 쥬베룩
+ '8_3': ['collagen-booster-types', 'radiesse-vs-juvelook-volume', 'eye-wrinkle-dark-circle-4', 'peanut-face-lifting-volume', 'juvelook-volume-procedure', 'nasolabial-fold-3-types','pdlla-juvelook'],              # 쥬베룩
  '6_1': ['filler-vascular-occlusion', 'ha-filler-longevity', 'juvelook-volume-procedure', 'nasolabial-fold-3-types'],                              # 필러
  '8_7': ['ha-skinbooster-revive'],                              # 벨로테로 리바이브
  '8_5': ['retouo-where-to-inject','retouo-10-questions'],                                  # 리투오
  '3_4': ['overdone-treatments-5'],
  '2_2': ['neck-wrinkle-filler', 'neck-wrinkles'],                         # 이마주름·목주름 필러
  '2_1': ['filler-vascular-occlusion', 'ha-filler-longevity'],                                    # 입술필러
- '3_7': ['radiesse-collagen', 'pre-wedding-quick-treatments'],                          # 레디어스                                 # 실리프팅
+ '3_7': ['radiesse-vs-juvelook-volume', 'collagen-booster-types', 'radiesse-collagen', 'pre-wedding-quick-treatments'],                          # 레디어스                                 # 실리프팅
 }
 
 # 홈페이지 시술 페이지 번호표 (새 노트를 만들 때 시술명으로 찾아 위 BOARDS에 slug 추가)
