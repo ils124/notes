@@ -666,6 +666,52 @@ NOTES.insert(0, {
  'disc':'',
 })
 
+EXTRA['retinol-onset-side-effects'] = dict(src='/home/claude/blog1226', fig2=2, fig3=3, fig5=True,
+  talk=[('처음엔 적게, 천천히','연구에 쓰인 농도는 0.1%, 0.4% 정도였어요. 처음엔 낮은 농도로 저녁에 주 2~3번부터 시작하세요.'),
+        ('따가움은 흔한 일이에요','87세 연구에서도 대부분 가벼운 자극이 있었다고 해요. 심하면 하루 이틀 쉬고 바르는 간격을 늘려 주세요.'),
+        ('아침엔 선크림','레티놀을 바르는 동안에는 자외선 차단을 더 꼼꼼히 해 주셔야 해요.'),
+        ('이럴 땐 먼저 물어봐 주세요','임신 중이거나 임신 계획이 있다면 바르기 전에 꼭 상담받으세요. 시술 앞뒤로 언제 다시 발라도 되는지도 미리 물어봐 주세요.')],
+  recs=[('고민','이런 경우','추천 시술'),('잔주름·피부결','피부 얕은 층','얼굴전체 스킨보톡스 + 리쥬란HB플러스'),('탄력·콜라겐','피부 깊은 층','티타늄 리프팅 + 리투오'),('칙칙함·색소','피부 톤','레블라이트SI 토닝 + 클라리티'),('예민·속건조','레티놀이 따가울 때','벨로테로 리바이브 + LDM 관리')],
+  recs_note='집에서는 레티놀, 병원에서는 고민에 맞는 시술을 함께하면 더 자연스러워요.',
+  summary='평균 87세 36명의 한쪽 팔에 0.4% 레티놀을 24주 바른 무작위 연구에서 잔주름 점수가 레티놀 쪽은 1.64점, 안 바른 쪽은 0.08점 내려갔어요. 0.1% 레티놀 8주 얼굴 연구에서는 4주째에 이미 차이가 난 항목이 많았어요.')
+
+NOTES.insert(0, {
+ 'slug':'retinol-onset-side-effects','kind':'n','tp':'홈케어','date':'2026-12-26','read':5,
+ 'title':'레티놀 효과 언제부터? 부작용·사용법·농도',
+ 'card_t':'레티놀 효과, 언제부터 달라질까?','num':'24','u':'주',
+ 'card_a':'레티놀 쪽 잔주름 점수 −1.64점, 안 바른 쪽 −0.08점',
+ 'desc':'바르는 레티놀은 정말 잔주름에 효과가 있을까요? 87세 36명 무작위 연구, 1년 연구, 8주 얼굴 연구로 효과가 나타나는 시기, 따가움 같은 부작용, 농도와 사용법을 정리한 노트.',
+ 'one':'레티놀은 몇 주에서 몇 달 꾸준히 발라야 하는 관리예요. 평균 87세 36명에게 0.4% 레티놀을 24주 바른 연구에서 잔주름 점수가 레티놀 쪽은 1.64점, 안 바른 쪽은 0.08점 내려갔어요.',
+ 'stat':('−1.64','점','0.4% 레티놀을 24주 바른 쪽의 잔주름 점수 변화 (안 바른 쪽 −0.08점)','Kafi 외 · Arch Dermatol 2007 · 무작위 연구 36명'),
+ 'quote':'“<mark>Topical retinol improves fine wrinkles associated with natural aging.</mark>”',
+ 'secs':[
+  ('숫자가 뜻하는 것','24주, 주 3번까지','<p>미국 미시간대 연구팀이 평균 87세 36명의 한쪽 팔에는 0.4% 레티놀을, 반대쪽에는 레티놀이 없는 로션을 일주일에 많아야 세 번, 24주 동안 발랐어요. 잔주름 점수는 레티놀 쪽이 평균 1.64점, 안 바른 쪽은 0.08점 내려갔어요.</p><p>피부 조직을 떼어 본 몇 분에게서는 1형 프로콜라겐과 물을 붙잡는 성분(GAG)도 늘어 있었어요.</p>'),
+  ('레티놀이 피부에서 하는 일',None,'<p>레티놀은 비타민 A예요. 피부 속에서 레티날을 거쳐 레티노산으로 바뀌고, 이 레티노산이 피부 세포에 콜라겐을 만들라는 신호를 보내요. 처방받는 레티노산 크림보다 순한 대신 한 단계를 더 거치는 만큼 천천히 나타나는 편이에요.</p><p>2016년 비교 연구에서는 4주만 발라도 레티놀과 레티노산 모두 표피가 두꺼워지고 콜라겐 1형·3형 유전자가 늘었어요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('44%','0.1% 레티놀을 얼굴 전체에 52주 바른 연구(62명)에서 눈가 잔주름이 좋아진 정도 (2015)'),('84%','같은 연구에서 얼룩덜룩한 색소가 좋아진 정도 (2015)'),('4주','0.1% 레티놀 8주 얼굴 연구에서 이미 차이가 난 항목이 많았던 시점 (2009)')]),
+  ('원장 코멘트',None,'<p>레티놀은 빨리 끝나는 관리가 아니에요. 적게 시작해서 몇 달 꾸준히 바르는 게 가장 중요하고, 고민에 맞는 시술을 함께하면 더 자연스러워요.</p>'),
+ ],
+ 'limit':'87세 연구는 팔 피부, 36명 대상이고 7일 연구는 12명이에요. 얼굴 연구 결과와 그대로 같지 않을 수 있고, 효과와 자극은 사람마다 달라요.',
+ 'faq':[
+  ('레티놀 효과는 언제부터 나타나요?','0.1% 레티놀을 8주 바른 얼굴 연구에서는 4주째에 이미 차이가 난 항목이 많았고 8주까지 점점 더 좋아졌어요. 한두 번으로는 어렵고 몇 주에서 몇 달은 꾸준히 바르셔야 해요.'),
+  ('레티놀은 잔주름에 정말 효과가 있어요?','평균 87세 36명 무작위 연구에서 0.4% 레티놀을 24주 바른 쪽은 잔주름 점수가 1.64점, 안 바른 쪽은 0.08점 내려갔어요.'),
+  ('레티놀을 1년 바르면 어떻게 돼요?','0.1% 레티놀을 얼굴 전체에 52주 바른 연구(62명)에서 눈가 잔주름은 44%, 얼룩덜룩한 색소는 84% 좋아졌어요.'),
+  ('레티놀 바르면 따가운 건 부작용이에요?','87세 연구에서도 대부분 가벼운 자극이 있었다고 해요. 심하면 하루 이틀 쉬고 바르는 간격을 늘려 주세요.'),
+  ('레티놀 입문 농도는 얼마가 좋아요?','연구에 쓰인 농도는 0.1%, 0.4% 정도였어요. 처음엔 낮은 농도로 저녁에 주 2~3번부터 시작하시는 게 좋아요.'),
+  ('레티놀은 언제 바르나요?','저녁에 바르고, 레티놀을 쓰는 동안에는 아침에 선크림을 더 꼼꼼히 발라 주세요.'),
+  ('레티놀과 레티노산은 뭐가 달라요?','레티놀은 피부 속에서 레티날을 거쳐 레티노산으로 바뀌어요. 처방받는 레티노산 크림보다 순한 대신 천천히 나타나는 편이에요.'),
+  ('레티놀은 임신 중에 발라도 돼요?','임신 중이거나 임신 계획이 있다면 바르기 전에 꼭 의사와 상담해 주세요.'),
+  ('레티놀이 따가운 예민한 피부는 어떤 시술이 좋아요?','마이미의원에서는 벨로테로 리바이브와 LDM 관리로 먼저 피부를 편하게 해 드려요. 상담 때 피부를 보고 맞는 방법을 정해요.'),
+ ],
+ 'refs':[
+  ("Kafi R, Kwak HS, Schumacher WE, Cho S, Hanft VN, Hamilton TA, King AL, Neal JD, Varani J, Fisher GJ, Voorhees JJ, Kang S. Improvement of naturally aged skin with vitamin A (retinol). <i>Arch Dermatol</i>. 2007;143(5):606-612.",'17515510'),
+  ("Kong R, Cui Y, Fisher GJ, Wang X, Chen Y, Schneider LM, Majmudar G. A comparative study of the effects of retinol and retinoic acid on histological, molecular, and clinical properties of human skin. <i>J Cosmet Dermatol</i>. 2016;15(1):49-57.",'26578346'),
+  ("Randhawa M, Rossetti D, Leyden JJ, Fantasia J, Zeichner J, Cula GO, Southall M, Tucker-Samaras S. One-year topical stabilized retinol treatment improves photodamaged skin in a double-blind, vehicle-controlled trial. <i>J Drugs Dermatol</i>. 2015;14(3):271-280.",'25738849'),
+  ("Tucker-Samaras S, Zedayko T, Cole C, Miller D, Wallo W, Leyden JJ. A stabilized 0.1% retinol facial moisturizer improves the appearance of photodamaged skin in an eight-week, double-blind, vehicle-controlled study. <i>J Drugs Dermatol</i>. 2009;8(10):932-936.",'19852122'),
+  ("Shao Y, He T, Fisher GJ, Voorhees JJ, Quan T. Molecular basis of retinol anti-ageing properties in naturally aged human skin in vivo. <i>Int J Cosmet Sci</i>. 2017;39(1):56-65.",'27261203'),
+ ],
+ 'disc':'',
+})
+
 from q_names import apply as _ap
 _ap(NOTES)
 

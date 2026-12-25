@@ -10,10 +10,10 @@ BOARDS = {
  '3_3': ['eye-wrinkle-dark-circle-4', 'ulthera-pain-design', 'anti-aging-4050', 'thermage-vs-volnewmer', 'volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
  '3_6': ['titanium-lifting-modes-cautions', 'titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
  '3_2': ['value-treatments-5', 'shurink-guide','hifu-side-effects','ultrasound-lifting-timeline'],       # 슈링크유니버스
- '2_5': ['skin-botox-one-treatment', 'skin-botox-cautions', 'pre-wedding-quick-treatments', 'botox-resistance', 'value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
+ '2_5': ['retinol-onset-side-effects', 'skin-botox-one-treatment', 'skin-botox-cautions', 'pre-wedding-quick-treatments', 'botox-resistance', 'value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
  '6_2': ['botox-resistance', 'masseter-botox', 'botox-duration', 'botox-mechanism', 'titanium-salivary-botox','overdone-treatments-5','botox-forehead-glabella-crowsfeet','skin-botox'],        # 보톡스
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
- '8_1': ['rejuran-hb-2cc-coverage', 'dark-circle-rejuran-eye', 'pre-wedding-quick-treatments', 'skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
+ '8_1': ['retinol-onset-side-effects', 'rejuran-hb-2cc-coverage', 'dark-circle-rejuran-eye', 'pre-wedding-quick-treatments', 'skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
  '8_2': ['hydration-treatments'],                                  # 엑소좀
  '7_4': ['daiso-skincare-ingredients', 'sunscreen-amount-spf-pa', 'madecassol-gel-use', 'sunscreen-guide', 'acne-comedones', 'face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
  '4_1': ['sunscreen-amount-spf-pa', 'sunscreen-guide', 'skin-brightening-guide', 'laser-toning','photoaging'],                             # 기미/잡티/주근깨
