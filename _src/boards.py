@@ -22,7 +22,7 @@ BOARDS = {
  '7_5': ['sylfirm-x','smooth-skin-order'],                         # 실펌X
  '8_3': ['collagen-booster-types', 'radiesse-vs-juvelook-volume', 'eye-wrinkle-dark-circle-4', 'peanut-face-lifting-volume', 'juvelook-volume-procedure', 'nasolabial-fold-3-types','pdlla-juvelook'],              # 쥬베룩
  '6_1': ['filler-vascular-occlusion', 'ha-filler-longevity', 'juvelook-volume-procedure', 'nasolabial-fold-3-types'],                              # 필러
- '8_7': ['ha-skinbooster-revive'],                              # 벨로테로 리바이브
+ '8_7': ['inner-dryness-ha-booster-test', 'ha-skinbooster-revive'],                              # 벨로테로 리바이브
  '8_5': ['retouo-where-to-inject','retouo-10-questions'],                                  # 리투오
  '3_4': ['overdone-treatments-5'],
  '2_2': ['neck-wrinkle-filler', 'neck-wrinkles'],                         # 이마주름·목주름 필러
