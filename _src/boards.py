@@ -2,8 +2,8 @@
 # 새 노트를 만들면 여기 해당 시술 페이지 줄에 slug만 추가 → boards.json → 홈페이지가 몇 시간 안에 자동 반영
 BOARDS = {
  '13_1': ['summer-treatments-hyperhidrosis'],
- '5_1': ['acne-home-cleansing', 'acne-comedones'],
- '5_2': ['acne-comedones', 'men-treatment-tier'],
+ '5_1': ['acne-causes-diet-milk', 'acne-home-cleansing', 'acne-comedones'],
+ '5_2': ['acne-causes-diet-milk', 'acne-comedones', 'men-treatment-tier'],
  '7_3': ['acne-comedones'],
  '8_4': ['acne-comedones'],
  '12_2': ['men-beard-laser-hair-removal','men-treatment-tier'],
