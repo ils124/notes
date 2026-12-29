@@ -859,6 +859,59 @@ NOTES.insert(0, {
  'disc':'',
 })
 
+EXTRA['tranexamic-acid-melasma-pill'] = dict(src='/home/claude/blog1230', fig2=2, fig3=3, fig5=True,
+  talk=[('혈전부터 확인해 주세요','트라넥삼산은 원래 피를 멎게 하는 약이에요. 혈전이 생긴 적이 있는지, 가족 중에 있는지, 피임약을 드시는지부터 확인하고 시작하셔야 해요.'),
+        ('약만으로 끝내기는 어려워요','드시는 동안 옅어져도 끊고 나면 다시 올라오는 분이 있어요. 약은 토닝이나 선크림을 대신하는 게 아니라 옆에서 도와주는 쪽으로 보시면 좋아요.'),
+        ('선크림은 그대로','약을 드신다고 햇빛에 강해지는 건 아니에요. 연구에서도 약과 가짜약을 먹은 분 모두 선크림을 같이 발랐어요.'),
+        ('이런 증상이 있으면 바로 멈추기','속이 불편하거나 생리 양이 줄 수 있는데 대부분 잠깐이에요. 한쪽 종아리가 붓고 아프거나, 갑자기 숨이 차고 가슴이 아프면 약을 멈추고 바로 응급실로 가 주세요.')],
+  recs=[('고민','이런 경우','추천 시술'),('넓고 흐릿한 기미','광대·콧등에 넓게','레블라이트SI 토닝 + 비타민 관리'),('자꾸 올라오는 기미','진피가 약해진 피부','실펌X + 레블라이트SI 토닝'),('잡티가 섞인 기미','진한 점이 함께 보일 때','레블라이트SI 토닝 + 클라리티 + 크라이오'),('예민·붉은기','자극에 쉽게 달아오를 때','벨로테로 리바이브 + LDM 관리')],
+  recs_note='약을 드시는 동안에도 선크림은 매일 바르시고, 병원에서는 기미 상태에 맞는 시술을 받으시는 게 좋아요.',
+  summary='중등도 이상 기미가 있는 44명 연구에서 트라넥삼산을 3개월 먹은 쪽은 기미 점수가 49%, 가짜약을 먹은 쪽은 18% 줄었어요. 약을 끊고 3개월 뒤에는 시작할 때보다 26%와 19% 줄어든 정도여서 차이가 많이 좁혀졌고요. 먹는 동안 도움이 되는 약이지만, 끊은 뒤 관리와 혈전 위험 확인이 꼭 필요해요.')
+
+NOTES.insert(0, {
+ 'slug':'tranexamic-acid-melasma-pill','kind':'n','tp':'기미','date':'2026-12-30','read':5,
+ 'title':'기미약 트라넥삼산 효과와 부작용, 끊으면 다시 올라올까?',
+ 'card_t':'기미약 트라넥삼산, 끊으면 다시 올라올까?','num':'49','u':'%',
+ 'card_a':'3개월 먹은 뒤 줄어든 기미 점수, 가짜약은 18% · 무작위 이중맹검 44명',
+ 'desc':'먹는 기미약 트라넥삼산은 효과가 언제부터 보이고, 끊으면 다시 올라올까요? 가짜약과 비교한 연구와 561명 기록으로 효과, 부작용, 혈전 위험, 먹으면 안 되는 경우, 크림·주사와의 차이까지 살펴본 노트.',
+ 'one':'트라넥삼산을 먹는 동안에는 기미가 옅어지는 데 도움이 되지만, 끊으면 다시 올라오는 분도 있어요. 3개월 먹었을 때 기미 점수가 49% 줄었는데, 끊고 3개월이 지나니 처음보다 26% 줄어든 정도로 돌아왔어요.',
+ 'stat':('49','%','트라넥삼산을 3개월 먹은 뒤 줄어든 기미 점수(가짜약 18%)','Del Rosario 외 · J Am Acad Dermatol 2018 · 무작위 이중맹검, 44명 참여·39명 완료'),
+ 'quote':'“<mark>At 3 months, there was a 49% reduction in mMASI score in the TA group versus 18% in the control group.</mark>”',
+ 'secs':[
+  ('숫자가 뜻하는 것','먹을 때 49%, 끊고 나면 26%','<p>트라넥삼산은 원래 피를 멎게 할 때 쓰는 약인데, 기미가 옅어지는 게 알려지면서 「기미약」으로도 불려요. 이 연구에서는 기미가 중간 이상으로 진한 44명이 트라넥삼산 250mg이나 똑같이 생긴 가짜약을 하루 두 번, 3개월 동안 먹었어요. 두 쪽 모두 선크림도 발랐고요.</p><p>3개월 뒤 기미 점수는 약을 먹은 쪽이 49%, 가짜약 쪽이 18% 줄었어요. 그런데 약을 끊고 선크림만 바르며 3개월을 더 지켜보니 처음보다 26%, 19% 줄어든 정도였죠. 먹는 동안 벌어졌던 차이가 많이 좁혀진 거예요.</p>'),
+  ('트라넥삼산이 기미에 작용하는 방식',None,'<p>햇빛을 받거나 자극을 받으면 피부에서 플라스민이라는 효소가 늘고, 이 신호가 색소세포를 깨워 멜라닌을 더 만들게 해요. 트라넥삼산은 이 길을 막아서 색소가 덜 만들어지게 하는 약이에요. 기미 자리에 혈관이 늘어나는 것도 줄인다고 보고 있어요.</p><p>이미 자리 잡은 색소를 깨는 약은 아니에요. 그래서 색소를 잘게 부수는 토닝과는 하는 일이 다르고, 원인이 되는 햇빛을 그대로 받으면 끊은 뒤에 다시 진해지기 쉬워요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('89.7%','싱가포르에서 트라넥삼산을 먹은 기미 환자 561명 중 옅어진 비율. 지난 기록을 분석한 연구, 먹은 기간은 중간값 4개월 (2016)'),('27.2%','같은 연구에서 좋아졌던 503명 가운데 다시 올라온 비율 (2016)'),('0.28배','미백 연고만 바른 쪽과 비교해, 연고에 먹는 트라넥삼산을 더한 쪽의 재발 비율. 연구 4편 490명을 합친 분석 (2024)')]),
+  ('원장 코멘트',None,'<p>약은 기미 치료의 전부가 아니라 한 부분이에요. 국내에서 기미 환자 48명을 나눠 본 연구에서도 약한 에너지의 토닝만 받은 쪽보다 8주 동안 약을 함께 먹은 쪽에서 많이 좋아졌다고 평가받은 분이 더 많았어요. 다만 혈전 위험이 있는 분은 드시면 안 되니, 해외에서 사 온 기미약을 그냥 드시지 말고 먼저 의사나 약사에게 확인해 주세요.</p>'),
+ ],
+ 'limit':'49% 연구는 한 병원에서 44명으로 했고 대부분 히스패닉 여성이었어요. 끊은 뒤 결과도 연구마다 달라서, 호주 여성 17명 연구에서는 약을 끊고 3개월 뒤에도 옅어진 상태가 이어졌어요. 혈전도 결론이 엇갈려요. 혈전 위험이 큰 사람을 뺀 2025년 기록 연구에서는 1년 동안 차이가 없었지만, 위험이 늘었다는 다른 기록 연구도 나와 있어요. 효과와 부작용은 사람마다 달라요.',
+ 'faq':[
+  ('기미약 트라넥삼산은 효과가 언제부터 보여요?','561명 기록을 분석한 연구에서 좋아진 분들은 약을 시작하고 두 달 안에 변화가 보였어요. 가짜약과 비교한 연구들은 보통 3개월을 먹고 효과를 쟀어요.'),
+  ('트라넥삼산을 끊으면 기미가 다시 올라오나요?','다시 올라오는 분이 있어요. 561명 연구에서는 좋아졌던 분의 27.2%가 재발했어요. 끊은 뒤에도 선크림과 토닝 같은 관리를 이어 가시는 게 좋아요.'),
+  ('먹는 기미약 부작용은 뭐가 있어요?','속이 불편하거나 생리 양이 줄 수 있어요. 561명 연구에서 부작용은 7.1%였고 대부분 잠깐이었지만, 한 분은 다리 정맥에 혈전이 생겨 바로 약을 멈췄어요. 나중에 피가 잘 굳는 유전 질환이 있는 걸로 확인된 분이에요.'),
+  ('트라넥삼산을 먹으면 안 되는 사람은 누구예요?','혈전증이 있거나 콩팥 기능이 많이 떨어진 분은 드시면 안 돼요. 전에 혈전이 생긴 적이 있거나 가족 중에 있는 분, 55세 이상인 분, 임신·수유 중인 분은 먹기 전에 꼭 의사나 약사와 상의해 주세요.'),
+  ('약국에서 파는 기미약은 얼마나 오래 먹어도 돼요?','약국용 트라넥삼산 기미약의 허가사항에는 두 달 이상 계속 먹지 말라고 적혀 있어요. 다시 올라와서 또 먹을 때도 적어도 두 달은 쉬었다가 드셔야 하고요. 병원에서 처방받은 약은 처방받은 기간을 따라 주세요.'),
+  ('피임약을 먹으면서 트라넥삼산을 같이 먹어도 돼요?','같이 드시지 않는 게 좋아요. 호르몬 피임약도 혈전 위험을 높일 수 있어서 위험이 겹쳐요. 피임약을 드신다면 처방받기 전에 먼저 알려 주세요.'),
+  ('임신 중이나 수유 중에 기미약을 먹어도 되나요?','기미 때문에 드시는 건 권하지 않아요. 먹는 약과 크림을 비교한 50명 연구에서도 임신이나 수유 중인 분은 빼고 진행했어요. 이 시기에는 선크림과 자극 줄이기를 먼저 챙겨 주세요.'),
+  ('바르는 트라넥삼산 크림도 기미에 효과가 있나요?','50명 연구에서는 5% 크림을 12주 바른 쪽이 51%, 먹은 쪽이 59% 줄었고 두 쪽 차이는 뚜렷하지 않았어요. 다만 여러 연구를 합친 분석에서는 먹는 약만 비교 치료보다 뚜렷하게 나았고, 바르는 쪽은 근거가 더 필요해요.'),
+  ('기미 주사로 맞는 트라넥삼산은 먹는 약과 뭐가 달라요?','기미가 있는 피부에 약을 직접 넣는 방법이에요. 연구 28편을 합친 분석에서는 아직 먹는 약만큼 효과가 뚜렷하게 확인되지 않았어요. 보통 다른 시술에 더하는 방법으로 생각하시면 돼요.'),
+  ('레이저 토닝을 받으면서 기미약을 같이 먹어도 되나요?','같이 하기도 해요. 국내 48명 연구에서 토닝에 8주 동안 약을 더한 쪽이 토닝만 받은 쪽보다 많이 좋아졌다고 평가받은 분이 많았어요. 드시는 약이 있으면 토닝받기 전에 말씀해 주세요.'),
+  ('트라넥삼산을 먹으면 잡티나 검버섯도 없어지나요?','그렇게 기대하기는 어려워요. 여기 소개한 연구는 모두 기미를 본 거예요. 잡티나 검버섯은 색소가 한곳에 모여 있어서 맞는 레이저로 빼는 쪽이 나아요.'),
+  ('기미약을 먹으면 선크림은 안 발라도 되나요?','아니요, 꼭 바르셔야 해요. 연구에서도 약을 먹은 분 모두 선크림을 같이 발랐어요. 햇빛을 그대로 받으면 약으로 옅어진 기미도 다시 진해지기 쉬워요.'),
+ ],
+ 'refs':[
+  ("Del Rosario E, Florez-Pollack S, Zapata L Jr, Hernandez K, Tovar-Garza A, Rodrigues M, Hynan LS, Pandya AG. Randomized, placebo-controlled, double-blind study of oral tranexamic acid in the treatment of moderate-to-severe melasma. <i>J Am Acad Dermatol</i>. 2018;78(2):363-369.",'28987494'),
+  ("Lee HC, Thng TGS, Goh CL. Oral tranexamic acid (TA) in the treatment of melasma: a retrospective analysis. <i>J Am Acad Dermatol</i>. 2016;75(2):385-392.",'27206758'),
+  ("Gonçalves OR, de Souza MCF, Rocha AV, Alves GS, Freitas JLR, de Azevedo BB, Sobral MVS, Handocha AS, de Melo CB. Assessing the efficacy of oral tranexamic acid as an adjuvant to triple combination topical treatment in melasma: a meta-analysis of randomized controlled trials. <i>Clin Exp Dermatol</i>. 2024;49(12):1518-1524.",'38848545'),
+  ("Panchal VS, Patel YS, Dalal YD, Parikh AP, Dalal AD, Rana DA. Efficacy of oral, topical, and intradermal tranexamic acid in patients with melasma: a meta-analysis. <i>Indian Dermatol Online J</i>. 2023;15(1):55-63.",'38283017'),
+  ("Shin JU, Park J, Oh SH, Lee JH. Oral tranexamic acid enhances the efficacy of low-fluence 1064-nm quality-switched neodymium-doped yttrium aluminum garnet laser treatment for melasma in Koreans: a randomized, prospective trial. <i>Dermatol Surg</i>. 2013;39(3 Pt 1):435-442.",'23278870'),
+  ("Heidary B, Habibzadeh Meibodi GA, Ebrahimzadeh Ardakani M, Ramezani V, Heidari F. Randomized clinical trial on the efficacy of oral tranexamic acid versus topical tranexamic acid in treatment of melasma. <i>J Cosmet Dermatol</i>. 2025;24(9):e70428.",'40923777'),
+  ("Bala HR, Nguyen J, Ross A, Wong C, Paul E, Rodrigues M. Randomised, placebo-controlled, double-blind study of oral tranexamic acid in the treatment of moderate-to-severe melasma in an Australian cohort. <i>Indian J Dermatol</i>. 2022;67(4):454-458.",'36578715'),
+  ("Hernandez T, Penny K, Culotta N. Oral tranexamic acid use for melasma is not associated with thromboembolism: findings from a multicenter propensity score-matched electronic health record cohort. <i>JAAD Int</i>. 2025;24:64-66.",'41256337'),
+  ("Hopson ARL, Lipner SR. Increased risk of thromboembolic events with oral tranexamic acid in a large retrospective cohort using TriNetX. <i>J Am Acad Dermatol</i>. 2026;94(4):1283-1285.",'41419133'),
+ ],
+ 'disc':'',
+})
+
 from q_names import apply as _ap
 _ap(NOTES)
 
