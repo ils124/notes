@@ -4,14 +4,14 @@ BOARDS = {
  '13_1': ['summer-treatments-hyperhidrosis'],
  '5_1': ['acne-causes-diet-milk', 'acne-home-cleansing', 'acne-comedones'],
  '5_2': ['acne-causes-diet-milk', 'acne-comedones', 'men-treatment-tier'],
- '7_3': ['acne-comedones'],
+ '7_3': ['blackhead-removal','acne-comedones'],
  '8_4': ['acne-comedones'],
  '12_2': ['men-beard-laser-hair-removal','men-treatment-tier'],
- '3_1': ['aging-4-areas-lift-fill','lifting-aftercare-shots','parents-anti-aging-4','age-group-treatments', 'lifting-ultrasound-rf-basics', 'ulthera-pain-design', 'peanut-face-lifting-volume', 'anti-aging-4050', 'ulthera-600-shots','ultrasound-lifting-timeline','hifu-side-effects','eye-ultrasound-lifting','ultrasound-vs-rf'],  # 울쎄라
+ '3_1': ['ulthera-who-fits','ulthera-skinbotox-combo','aging-4-areas-lift-fill','lifting-aftercare-shots','parents-anti-aging-4','age-group-treatments', 'lifting-ultrasound-rf-basics', 'ulthera-pain-design', 'peanut-face-lifting-volume', 'anti-aging-4050', 'ulthera-600-shots','ultrasound-lifting-timeline','hifu-side-effects','eye-ultrasound-lifting','ultrasound-vs-rf'],  # 울쎄라
  '3_3': ['lifting-aftercare-shots','volnewmer-rejuran-juvelook-3','volnewmer-procedure', 'lifting-ultrasound-rf-basics', 'eye-wrinkle-dark-circle-4', 'ulthera-pain-design', 'anti-aging-4050', 'thermage-vs-volnewmer', 'volnewmer-red-4050','ultrasound-vs-rf','facial-bone-aging'],                  # 볼뉴머
  '3_6': ['titanium-lifting-modes-cautions', 'titanium-salivary-botox','titanium-lifting','facial-bone-aging'],                  # 티타늄리프팅
  '3_2': ['shurink-universe-tips','masseter-botox-cautions','value-treatments-5', 'shurink-guide','hifu-side-effects','ultrasound-lifting-timeline'],       # 슈링크유니버스
- '2_5': ['repeat-treatments-5','skin-botox-onset-duration','botox-3-areas-cycle', 'retinol-onset-side-effects', 'skin-botox-one-treatment', 'skin-botox-cautions', 'pre-wedding-quick-treatments', 'botox-resistance', 'value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
+ '2_5': ['ulthera-skinbotox-combo','repeat-treatments-5','skin-botox-onset-duration','botox-3-areas-cycle', 'retinol-onset-side-effects', 'skin-botox-one-treatment', 'skin-botox-cautions', 'pre-wedding-quick-treatments', 'botox-resistance', 'value-treatments-5', 'skin-botox'],                                            # 스킨보톡스
  '6_2': ['subtle-treatments-4','masseter-botox-cautions','botox-3-areas-cycle', 'botox-side-effects-prevention', 'botox-resistance', 'masseter-botox', 'botox-duration', 'botox-mechanism', 'titanium-salivary-botox','overdone-treatments-5','botox-forehead-glabella-crowsfeet','skin-botox'],        # 보톡스
  '2_4': ['painless-rejuran','pn-skinbooster'],                     # 무통스킨부스터
  '8_1': ['sylfirm-rejuran-ulthera-skinbotox','repeat-treatments-5','winter-treatments-4','retinol-onset-side-effects', 'rejuran-hb-2cc-coverage', 'dark-circle-rejuran-eye', 'pre-wedding-quick-treatments', 'skin-treatments-21', 'pn-skinbooster','rejuran-hb-plus','painless-rejuran'],   # 리쥬란
@@ -19,7 +19,7 @@ BOARDS = {
  '7_4': ['pore-home-habits-5','winter-dry-skin-homecare','vitamin-c-serum-morning-order','towel-skin-care', 'acne-home-cleansing', 'daiso-skincare-ingredients', 'sunscreen-amount-spf-pa', 'madecassol-gel-use', 'sunscreen-guide', 'acne-comedones', 'face-massage-myths', 'repair-cream-4', 'skin-treatments-21', 'hydration-treatments'],                                  # 피부관리
  '4_1': ['melasma-causes-hormone-sun','even-tone-glow-5','toning-interval-pigment-types','vitamin-c-serum-morning-order','sunscreen-amount-spf-pa', 'sunscreen-guide', 'skin-brightening-guide', 'laser-toning','photoaging'],                             # 기미/잡티/주근깨
  '4_2': ['parents-anti-aging-4','flat-warts-removal', 'seborrheic-keratosis'],                                  # 점·비립종·사마귀·쥐젖
- '7_1': ['pore-home-habits-5','pore-causes-treatments','juvelook-dermashine-pores', 'home-pore-care', 'smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
+ '7_1': ['blackhead-removal','pore-home-habits-5','pore-causes-treatments','juvelook-dermashine-pores', 'home-pore-care', 'smooth-skin-order','sylfirm-x'],                         # 모공/흉터/피부결
  '7_5': ['melasma-causes-hormone-sun','juvelook-nodule-injector-combo','sylfirm-rejuran-ulthera-skinbotox','pore-causes-treatments','sylfirm-x','smooth-skin-order'],                         # 실펌X
  '8_3': ['juvelook-nodule-injector-combo','juvelook-volume-before-after','aging-4-areas-lift-fill','volnewmer-rejuran-juvelook-3','juvelook-volume-nasolabial','age-group-treatments', 'juvelook-volume-cheek', 'juvelook-dermashine-pores', 'collagen-booster-types', 'radiesse-vs-juvelook-volume', 'eye-wrinkle-dark-circle-4', 'peanut-face-lifting-volume', 'juvelook-volume-procedure', 'nasolabial-fold-3-types','pdlla-juvelook'],              # 쥬베룩
  '6_1': ['juvelook-volume-before-after','juvelook-volume-nasolabial','filler-vascular-occlusion', 'ha-filler-longevity', 'juvelook-volume-procedure', 'nasolabial-fold-3-types'],                              # 필러
