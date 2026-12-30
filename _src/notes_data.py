@@ -912,6 +912,61 @@ NOTES.insert(0, {
  'disc':'',
 })
 
+EXTRA['facial-flushing-rosacea-causes'] = dict(src='/home/claude/blog1231', fig2=2, fig3=3, fig5=True,
+  talk=[('언제 빨개지는지부터 봐요','잠깐 달아올랐다 가라앉는지, 가만히 있어도 붉은지가 달라요. 언제 심해지는지 휴대폰에 며칠만 적어 오셔도 도움이 많이 돼요.'),
+        ('바르고 계신 연고를 알려 주세요','얼굴에 스테로이드 연고를 오래 바르다가 붉은기가 생긴 분도 있어요. 이름을 모르시면 연고 사진을 찍어 오세요.'),
+        ('붉은기는 줄이는 게 목표예요','한 번에 깨끗이 끝내기보다 덜 붉고 덜 화끈거리게 만들고, 그 상태를 이어 가는 쪽으로 보시면 좋아요.'),
+        ('시술받은 뒤에도 잠깐 붉을 수 있어요','실펌X를 받은 날은 붉거나 살짝 부을 수 있고, 스킨보톡스는 멍이 들거나 한동안 당기는 느낌이 있을 수 있어요. 결과는 사람마다 달라요.')],
+  recs=[('고민','이런 경우','추천 시술'),('붉은기와 모공','붉은 자국도 같이 보일 때','실펌X + 크라이오'),('쉽게 달아오르는 볼','볼이 자주 화끈거릴 때','얼굴전체 스킨보톡스'),('예민하고 속건조','당기고 따가울 때','벨로테로 리바이브 + LDM 관리'),('트러블과 붉은기','진정이 필요할 때','실펌X + 엑소좀 + LDM 관리')],
+  recs_note='고름이 잡힌 뾰루지가 많거나 눈까지 뻑뻑하고 충혈되면 시술보다 진료와 약이 먼저예요.',
+  summary='주사피부염이 있는 분의 볼 한쪽에만 바늘 고주파를 두 번 했더니, 12주째 붉은기 지수가 처음보다 13.6% 줄었어요. 크게 없어지는 정도는 아니고 한결 옅어지는 정도로 보시면 돼요. 그래서 햇빛과 열처럼 얼굴을 달아오르게 하는 자극을 먼저 줄이고, 시술은 그 위에 더하시는 게 좋아요.')
+
+NOTES.insert(0, {
+ 'slug':'facial-flushing-rosacea-causes','kind':'n','tp':'홍조','date':'2026-12-31','read':5,
+ 'title':'얼굴 홍조 원인과 치료: 주사피부염 차이·레이저·보톡스',
+ 'card_t':'얼굴 홍조, 바늘 고주파로 얼마나 옅어질까?','num':'13.6','u':'%',
+ 'card_a':'두 번 받고 12주째 줄어든 붉은기 지수 · 얼굴 반쪽 무작위 비교',
+ 'desc':'얼굴 홍조는 왜 생기고 주사피부염과 어떻게 다를까요? 바늘 고주파와 스킨보톡스로 붉은기가 얼마나 줄었는지, 커피와 술은 괜찮은지, 갱년기 홍조와 구별하는 법까지 논문으로 살펴본 노트.',
+ 'one':'얼굴 홍조는 햇빛, 뜨거운 목욕, 운동, 술, 폐경, 약처럼 원인이 다양해요. 볼과 코가 가만히 있어도 계속 붉고 때때로 더 심해진다면 주사피부염일 수 있어요. 바늘 고주파를 두 번 받은 쪽 볼은 12주째 붉은기 지수가 13.6% 줄었어요.',
+ 'stat':('13.6','%','바늘 고주파를 두 번 받고 12주째 줄어든 붉은기 지수','Park 외 · Dermatol Surg 2016 · 얼굴 반쪽 무작위 비교, 21명'),
+ 'quote':'“<mark>Erythema index decreased 13.6% and a* value decreased 6.8% at Week 12 compared with baseline.</mark>”',
+ 'secs':[
+  ('숫자가 뜻하는 것','없어지는 게 아니라 옅어지는 정도','<p>서울대 연구팀이 주사피부염이 있는 21명의 한쪽 볼에만 바늘 고주파를 4주 간격으로 두 번 했어요. 바늘 끝에서 고주파 열을 내는 방식이고, 실펌X도 같은 종류의 시술이에요. 다만 이 연구에서 쓴 기기는 실펌X가 아니에요.</p><p>12주째에 기계로 잰 붉은기 지수는 처음보다 13.6% 줄었고, 아무것도 안 한 볼과 비교해도 덜 붉었어요. 연구팀도 큰 변화는 아니고 조금 나아진 정도라고 봤죠. 조직을 떼어 봤더니 염증과 새 혈관에 관련된 표시도 줄어 있었어요.</p>'),
+  ('홍조와 주사피부염은 어떻게 다를까요',None,'<p>홍조는 얼굴이 달아올라 빨개지는 증상이고, 주사피부염은 그 증상을 일으키는 여러 병 중 하나예요. 부끄럽거나 더울 때 잠깐 빨개졌다 가라앉는 건 누구에게나 있는 일이고요.</p><p>전문가들이 모여 정한 기준에서는 얼굴 가운데가 계속 붉으면서 때때로 더 심해지는 것을 주사피부염의 중요한 특징으로 봐요. 자주 달아오르는 것 하나만으로 주사피부염이라고 하지는 않아요. 국내 환자 168명을 살펴본 연구에서는 열 명 중 일곱 명이 화끈거리거나 따가운 느낌도 함께 있었어요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('25%','국내 주사피부염 환자 168명 가운데 햇빛에 심해진다고 답한 비율. 뜨거운 목욕이나 운동은 24.4%였어요 (2009)'),('8주','24명의 양 볼에 스킨보톡스와 식염수를 나눠 놓은 연구에서, 스킨보톡스 쪽 붉은기 지수가 4주와 8주째에 줄었어요 (2019)'),('25편','무작위 연구 25편을 모은 분석. 붉은기에서는 바늘 고주파가 혈관 레이저의 하나인 색소레이저보다 앞섰어요 (2026)')]),
+  ('원장 코멘트',None,'<p>홍조가 있는 분께는 피부를 깎는 레이저를 세게 자주 받는 걸 권하지 않아요. 회복할 시간 없이 반복하면 피부가 얇고 예민해져서 붉은기가 더 오래갈 수 있거든요. 저는 겉은 두고 속에만 열을 주는 실펌X를 부드러운 모드로 2주 간격으로 권해 드려요. 얼굴을 세게 문지르는 마사지도 쉬어 주세요.</p>'),
+ ],
+ 'limit':'13.6% 연구는 21명으로 했고 12주까지만 봤어요. 두 번 받은 결과라서 여러 번 받았을 때나 1년 뒤는 알 수 없어요. 25편을 모은 분석도 연구 대부분이 치우칠 위험이 있거나 불분명했고, 실핏줄에는 혈관 레이저를 쓴 쪽 결과가 더 좋았어요. 스킨보톡스 연구도 모두 규모가 작아요. 효과와 부작용은 사람마다 달라요.',
+ 'faq':[
+  ('얼굴 홍조는 왜 생기나요?','원인이 하나가 아니에요. 덥거나 긴장할 때도 생기고 폐경, 술, 매운 음식, 드시는 약, 주사피부염 같은 피부병 때문에도 생겨요. 국내 주사피부염 환자 연구에서는 햇빛과 뜨거운 목욕·운동 때 심해진다는 답이 가장 많았어요.'),
+  ('안면홍조와 주사피부염은 어떻게 구별해요?','잠깐 빨개졌다 가라앉으면 단순 홍조일 때가 많아요. 볼, 코, 이마 가운데가 가만히 있어도 계속 붉고 때때로 더 심해지면 주사피부염일 수 있으니 진료를 받아 보세요.'),
+  ('갱년기 홍조도 피부과 레이저로 좋아지나요?','폐경 때문에 갑자기 열이 오르는 증상은 피부 시술로 해결하기 어려워요. 몇 분 동안 땀이 나면서 얼굴과 목이 확 달아오르는 분은 산부인과 상담을 먼저 받으시는 게 좋아요. 열이 내린 뒤에도 볼에 붉은기가 남는다면 피부를 따로 봐 드려요.'),
+  ('커피를 마시면 얼굴 홍조가 심해지나요?','커피를 꼭 끊으실 필요는 없어요. 미국 여성 82,737명을 지켜본 연구에서는 카페인을 가장 많이 먹은 쪽이 가장 적게 먹은 쪽보다 주사피부염이 24% 적게 생긴 걸로 나왔어요. 다만 뜨거운 음료의 열은 얼굴을 달아오르게 할 수 있으니 식혀서 드세요.'),
+  ('술을 마시면 주사피부염이 생기나요?','술이 유일한 원인은 아니에요. 그래도 같은 미국 여성들을 지켜본 연구에서 술을 많이 마실수록 주사피부염이 더 많이 생긴 걸로 나왔어요. 마실 때마다 얼굴이 달아오르는 분은 줄이시는 게 좋아요.'),
+  ('홍조에 실펌X는 몇 주 간격으로 받아요?','부드러운 홍조 모드는 2주 간격으로 받으시면 돼요. 논문에서는 다른 바늘 고주파 기기로 4주 간격 두 번을 했어요. 몇 번이 필요한지는 붉은기 정도를 보고 말씀드려요.'),
+  ('스킨보톡스를 맞으면 홍조가 줄어드나요?','줄었다는 연구가 있어요. 24명의 한쪽 볼에만 놓은 연구에서 맞은 쪽의 붉은기 지수가 4주와 8주째에 줄었어요. 연구 규모가 작아서 누구에게나 같은 결과가 나온다고 말하기는 일러요.'),
+  ('홍조 스킨보톡스 효과는 얼마나 가요?','16명을 살펴본 연구에서는 달아오르는 증상이 3개월까지 줄어든 상태를 유지하다가 6개월째에는 일부 다시 올라왔어요. 보통 3~4개월쯤으로 생각하시면 돼요.'),
+  ('홍조에 스킨보톡스를 맞으면 표정이 어색해지나요?','그럴 수 있어요. 16명 연구에서 한 분은 웃을 때 좌우가 조금 달랐고 한 달 안에 돌아왔어요. 멍이 든 분은 다섯 분이었어요. 볼은 얕게, 양을 적게 나눠 넣는 게 중요해요.'),
+  ('주사피부염은 완치가 되나요?','한 번에 끝나는 병은 아니에요. 2026년 일본 전문가들은 완치보다 증상 때문에 불편하지 않은 상태를 오래 이어 가는 것을 치료 목표로 잡았어요. 좋아진 뒤에도 선크림과 자극 줄이기는 계속해 주세요.'),
+  ('얼굴 붉은기에 스테로이드 연고를 발라도 돼요?','의사와 상의 없이 오래 바르지 마세요. 얼굴에 스테로이드 연고를 오래 바른 뒤 붉은기와 실핏줄이 생기는 경우가 있어요. 이미 오래 바르셨다면 갑자기 끊지 말고 먼저 진료를 받아 주세요.'),
+  ('홍조가 있으면 병원에 바로 가야 하는 때는 언제예요?','얼굴이 달아오르면서 설사와 복통이 반복되거나, 숨이 차고 가슴이 두근거리거나, 혈압이 갑자기 오르면 내과 진료를 먼저 받으세요. 숨쉬기 힘들고 입술이나 목이 부으면 바로 119에 연락해 주세요.'),
+ ],
+ 'refs':[
+  ("Park SY, Kwon HH, Yoon JY, Min S, Suh DH. Clinical and histologic effects of fractional microneedling radiofrequency treatment on rosacea. <i>Dermatol Surg</i>. 2016;42(12):1362-1369.",'27608206'),
+  ("Nguyen L, Sorbe C, Seeber N, Schneider SW, Herberger K. Laser and energy-based devices for treating rosacea: a systematic review and network meta-analysis. <i>J Dtsch Dermatol Ges</i>. 2026;24(1):24-32.",'41273013'),
+  ("Kim MJ, Kim JH, Cheon HI, Hur MS, Han SH, Lee YW, Choe YB, Ahn KJ. Assessment of skin physiology change and safety after intradermal injections with botulinum toxin: a randomized, double-blind, placebo-controlled, split-face pilot study in rosacea patients with facial erythema. <i>Dermatol Surg</i>. 2019;45(9):1155-1162.",'30730346'),
+  ("Yang R, Liu C, Liu W, Luo J, Cheng S, Mu X. Botulinum toxin A alleviates persistent erythema and flushing in patients with erythema telangiectasia rosacea. <i>Dermatol Ther (Heidelb)</i>. 2022;12(10):2285-2294.",'35925473'),
+  ("Bae YI, Yun SJ, Lee JB, Kim SJ, Won YH, Lee SC. Clinical evaluation of 168 Korean patients with rosacea: the sun exposure correlates with the erythematotelangiectatic subtype. <i>Ann Dermatol</i>. 2009;21(3):243-249.",'20523797'),
+  ("Tan J, Almeida LM, Bewley A, et al. Updating the diagnosis, classification and assessment of rosacea: recommendations from the global ROSacea COnsensus (ROSCO) panel. <i>Br J Dermatol</i>. 2017;176(2):431-438.",'27718519'),
+  ("Yamasaki K, Hayashi N, Hayashi H, et al. An attempt to establish the consensus regarding the diagnosis, classification, and treatment of rosacea in Japan using a modified Delphi method: the Japan Rosacea Consensus. <i>J Dermatol</i>. 2026;53(4):605-618.",'41821237'),
+  ("Li S, Chen ML, Drucker AM, Cho E, Geng H, Qureshi AA, Li WQ. Association of caffeine intake and caffeinated coffee consumption with risk of incident rosacea in women. <i>JAMA Dermatol</i>. 2018;154(12):1394-1400.",'30347034'),
+  ("Li S, Cho E, Drucker AM, Qureshi AA, Li WQ. Alcohol intake and risk of rosacea in US women. <i>J Am Acad Dermatol</i>. 2017;76(6):1061-1067.",'28434611'),
+  ("Izikson L, English JC, Zirwas MJ. The flushing patient: differential diagnosis, workup, and treatment. <i>J Am Acad Dermatol</i>. 2006;55(2):193-208.",'16844500'),
+  ("Radhi Y, Alhamami H. Effectiveness of 577-nm yellow laser in the management of steroid-induced rosacea: a prospective study. <i>Cureus</i>. 2026;18(7):e112557.",'42445865'),
+ ],
+ 'disc':'',
+})
+
 from q_names import apply as _ap
 _ap(NOTES)
 
