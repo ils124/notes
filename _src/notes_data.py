@@ -967,6 +967,60 @@ NOTES.insert(0, {
  'disc':'',
 })
 
+EXTRA['pore-treatment-sessions-effect'] = dict(src='/home/claude/blog0101', fig2=2, fig3=3, fig5=True,
+  talk=[('모공 모양부터 봐요','코와 이마의 동그란 모공은 피지 때문일 때가 많고, 볼에 세로로 길쭉한 모공은 탄력이 떨어져서 생긴 경우가 많아요. 모양에 따라 권해 드리는 시술이 달라져요.'),
+        ('한 번 받고 실망하지 마세요','처음 받고 나서는 달라진 걸 잘 못 느끼는 분이 더 많아요. 몇 번 받고 나서 처음 사진과 나란히 놓고 보시면 좋아요.'),
+        ('모공이 아예 없어지지는 않아요','모공은 피지와 털이 나오는 길이라 없앨 수는 없어요. 덜 눈에 띄고 화장이 덜 끼는 정도를 목표로 잡아요.'),
+        ('시술받고 며칠은 붉을 수 있어요','실펌X를 받은 날은 붉거나 살짝 붓고, 드물게 뾰루지가 올라오기도 해요. 스킨보톡스는 멍이 들거나 한동안 표정이 당길 수 있어요. 결과는 사람마다 달라요.')],
+  recs=[('고민','이런 경우','추천 시술'),('번들거림과 피지','코와 이마 모공이 고민일 때','에토좀 골드PTT + 아쿠아필'),('모공과 피부결','여드름 자국이나 흉터도 같이 있을 때','실펌X + 크라이오'),('세로로 늘어진 모공','볼 탄력이 떨어졌을 때','실펌X + 무통 물광쥬베룩'),('중요한 날 앞두고','화장이 들뜰 때','얼굴전체 스킨보톡스')],
+  recs_note='붉게 붓고 아픈 여드름이 많이 올라와 있으면 모공 시술보다 여드름 치료를 먼저 받으시는 게 좋아요.',
+  summary='바늘 고주파로 모공 시술을 받은 75명의 기록을 보니, 첫 시술 뒤 코 모공이 눈에 띄게 좋아진 분은 13.8%였어요. 횟수가 늘수록 좋아진 분도 늘었고요. 모공 시술은 처음부터 여러 번 받는다고 생각하고 시작하시는 게 좋아요.')
+
+NOTES.insert(0, {
+ 'slug':'pore-treatment-sessions-effect','kind':'n','tp':'모공','date':'2027-01-01','read':5,
+ 'title':'모공 시술 효과, 몇 번 받아야 보일까? 원인·세로모공',
+ 'card_t':'모공 시술, 한 번 받고 달라진 사람은 얼마나 될까?','num':'13.8','u':'%',
+ 'card_a':'바늘 고주파 첫 시술 뒤 코 모공이 중간 이상 좋아진 비율 · 75명 기록',
+ 'desc':'모공 시술은 몇 번 받아야 효과가 보일까요? 바늘 고주파를 한 번 받았을 때와 세 번 받았을 때, 스킨보톡스 연구 결과가 서로 다른 이유, 나이 들며 생기는 세로모공까지 논문으로 살펴본 노트.',
+ 'one':'모공 시술은 한 번으로 크게 달라지기 어려워요. 바늘 고주파를 받은 75명의 기록에서 첫 시술 뒤 중간 이상 좋아진 비율은 코 13.8%, 볼 11.1%, 이마 8.9%였고, 횟수가 늘수록 이 비율도 올라갔어요. 실펌X는 2주 간격으로 3~5번 받는 걸 권해 드려요.',
+ 'stat':('13.8','%','바늘 고주파 첫 시술 뒤 코 모공이 중간 이상 좋아진 비율','Ren 외 · J Cosmet Dermatol 2022 · 환자 75명의 진료 기록 분석'),
+ 'quote':'“<mark>The moderate to excellent improvement rates in patients with nasal, frontal and cheek enlarged pores after the first session were 13.8%, 8.9%, and 11.1%, respectively.</mark>”',
+ 'secs':[
+  ('숫자가 뜻하는 것','한 번 받고 만족하기는 어려워요','<p>바늘 고주파로 모공 시술을 받은 75명의 진료 기록을 돌아본 연구예요. 바늘 끝에서 고주파 열을 내는 방식이고, 실펌X도 같은 종류의 시술이죠. 다만 기기마다 바늘 깊이와 세기가 달라서 숫자를 실펌X에 그대로 옮길 수는 없어요.</p><p>첫 시술 뒤 중간 이상 좋아진 비율은 코 13.8%, 볼 11.1%, 이마 8.9%였어요. 열 명 중 한 명 정도인 셈이에요. 대신 횟수가 늘수록 이 비율도 올라갔어요. 그래서 한 번 받고 「나는 효과가 없나 보다」 하고 그만두시면 아쉬워요.</p>'),
+  ('모공은 왜 커질까요',None,'<p>모공을 다룬 국내 논문에서는 피지가 많은 것, 모공 주변 탄력이 떨어지는 것, 모공 속 털이 굵은 것을 큰 원인으로 꼽았어요. 60명을 직접 재어 본 연구에서는 이 중 피지와 모공 크기가 가장 가깝게 움직였고, 여성은 배란기에 모공이 더 커졌어요.</p><p>나이가 들면 모양도 달라져요. 한국 여성 116명의 얼굴 사진을 분석했더니 30대에서 40대로 넘어갈 때, 그리고 50대에서 60대로 넘어갈 때 모공이 더 길쭉해졌어요. 흔히 말하는 세로모공이에요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('3번','볼 모공으로 바늘 고주파를 1~3개월 간격으로 세 번 받은 22명은 모공 점수가 3.55점에서 2.59점으로 내려갔어요 (2024)'),('4개월','한쪽 볼에는 스킨보톡스, 반대쪽에는 식염수를 놓은 20명 연구. 스킨보톡스 쪽은 4개월 뒤에도 모공과 피지 점수가 좋아진 채였어요 (2021)'),('40대','한국 여성 116명 사진 분석에서 볼 모공이 처음 눈에 띄게 길쭉해진 때는 30대에서 40대로 넘어갈 때였어요 (2018)')]),
+  ('원장 코멘트',None,'<p>모공이 고민이면 처음부터 센 레이저로 깎아 내야 한다고 생각하는 분이 많아요. 저는 겉은 두고 속에만 열을 주는 실펌X를 여러 번 나눠 받는 걸 권해 드려요. 볼 모공이 세로로 늘어졌다면 쥬베룩을 같이 넣어 탄력까지 챙기는 게 좋고요. 한 달쯤 뒤에 중요한 날이 있어 여러 번 받을 시간이 없는 분은 스킨보톡스를 미리 맞아 두시는 게 나아요.</p>'),
+ ],
+ 'limit':'13.8% 연구는 지난 진료 기록을 돌아본 연구라 시술을 받지 않은 사람과 비교하지 못했어요. 세 번 받은 22명 연구도 마찬가지예요. 스킨보톡스는 결과가 엇갈려요. 국내에서 15명의 양 볼을 비교한 연구에서는 모공과 피지 모두 식염수를 놓은 쪽과 차이가 없었어요. 모공을 재는 방법도 연구마다 달라서 숫자끼리 바로 견주기는 어려워요. 효과와 부작용은 사람마다 달라요.',
+ 'faq':[
+  ('모공 시술은 몇 번 받아야 효과가 있어요?','한 번으로는 달라진 걸 못 느끼는 분이 더 많아요. 바늘 고주파를 받은 75명 기록에서 첫 시술 뒤 중간 이상 좋아진 비율은 코 13.8%, 볼 11.1%였고 횟수가 늘수록 올라갔어요. 실펌X는 3~5번을 기본으로 생각하시면 돼요.'),
+  ('모공 실펌X는 몇 주 간격으로 받아요?','2주 간격을 권해 드려요. 깊게 받은 날은 회복을 보고 3주로 늘리기도 해요. 논문에서는 다른 바늘 고주파 기기로 1~3개월 간격 세 번을 했어요.'),
+  ('모공은 왜 점점 넓어져요?','피지가 많거나, 모공 주변 탄력이 떨어지거나, 모공 속 털이 굵으면 커 보여요. 60명을 재어 본 연구에서는 이 중 피지 양이 모공 크기와 가장 관련이 컸어요.'),
+  ('세로모공은 왜 생겨요?','나이가 들면서 볼 탄력이 떨어지면 둥글던 모공이 아래로 길쭉해져요. 한국 여성 116명을 분석한 연구에서는 40대에 들어설 때 한 번, 60대에 들어설 때 또 한 번 더 길어졌어요.'),
+  ('세로모공에는 어떤 시술이 좋아요?','탄력을 같이 챙기는 시술을 권해 드려요. 저희 병원에서는 실펌X에 무통 물광쥬베룩을 함께 받는 방법을 많이 말씀드려요. 피지만 줄여서는 늘어진 모양이 잘 달라지지 않아요.'),
+  ('모공 스킨보톡스는 정말 효과가 있어요?','연구마다 결과가 달라요. 20명 연구에서는 식염수를 놓은 쪽보다 모공과 피지 점수가 더 좋아졌고, 국내 15명 연구에서는 차이가 없었어요. 모공만 보고 맞기보다 잔주름과 피부결까지 같이 고민일 때 맞으시는 게 좋아요.'),
+  ('모공 스킨보톡스 효과는 얼마나 가요?','20명 연구에서는 4개월 뒤에도 좋아진 상태였어요. 보통 3~4개월쯤으로 생각하시면 돼요.'),
+  ('모공 스킨보톡스 부작용은 뭐예요?','멍이 들거나 한동안 표정이 당길 수 있어요. 국내 연구에서는 한쪽 볼에 정해진 양보다 많이 맞은 한 분이 얼굴 움직임이 둔해졌다가 한 달쯤 지나 나아졌어요. 그래서 볼은 얕게, 적은 양을 나눠 넣는 게 중요해요.'),
+  ('모공에 쥬베룩을 바르면서 받는 시술도 효과가 있어요?','15명이 미세침과 쥬베룩을 3주 간격으로 세 번 받았더니 모공 점수가 12주째에 평균 6점에서 3점으로 줄고 22주까지 이어졌어요. 비교할 대상이 없는 작은 연구라 참고만 해 주세요.'),
+  ('코 모공과 볼 모공은 시술이 달라요?','네, 원인이 달라서 순서도 달라져요. 코와 이마는 피지가 많은 곳이라 골드PTT나 아쿠아필로 피지부터 챙기고, 볼은 실펌X와 쥬베룩으로 탄력을 보는 게 좋아요.'),
+  ('생리 주기에 따라 모공이 커지기도 해요?','그럴 수 있어요. 60명을 살펴본 연구에서 여성은 배란기에 모공이 더 커졌어요. 며칠 사이에 모공이 커 보여도 너무 걱정하지 마시고 며칠 더 지켜봐 주세요.'),
+  ('모공 시술을 받으면 모공이 완전히 없어져요?','없어지지는 않아요. 모공은 피지와 털이 나오는 길이라 꼭 필요해요. 덜 넓어 보이게 하고 더 늘어지지 않게 하는 쪽으로 생각하시면 돼요.'),
+  ('모공 바늘 고주파 부작용은 뭐예요?','받는 동안 아프고, 받은 뒤 잠깐 붉거나 부을 수 있어요. 75명 기록에서는 일부에게 여드름 같은 뾰루지가 났어요. 붉은기가 며칠이 지나도 심해지거나 고름이 잡히면 병원에 연락해 주세요.'),
+ ],
+ 'refs':[
+  ("Ren K, Liu H, Li B, Zhou B. Fractional microneedle radiofrequency treatment for enlarged facial pores: a real-world retrospective observational study on 75 patients. <i>J Cosmet Dermatol</i>. 2022;21(12):6742-6753.",'36038248'),
+  ("Huang Y, Zheng H, Wu Q, Zhang M. Efficacy and safety of fractional micro-needling radiofrequency for the treatment of enlarged pores on the cheeks of a chinese cohort: a retrospective study. <i>Lasers Med Sci</i>. 2024;39(1):100.",'38609686'),
+  ("Sayed KS, Hegazy R, Gawdat HI, et al. The efficacy of intradermal injections of botulinum toxin in the management of enlarged facial pores and seborrhea: a split face-controlled study. <i>J Dermatolog Treat</i>. 2021;32(7):771-777.",'31865815'),
+  ("Shin DM, Lee J, Noh H, et al. A double-blind, split-face, randomized study on the effects and safety of intradermal injection of botulinum toxin A (incobotulinum toxin A) in the cheek. <i>Ann Dermatol</i>. 2022;34(6):442-450.",'36478426'),
+  ("Jang SI, Kim EJ, Lee HK. A method of evaluating facial pores using optical 2D images and analysis of age-dependent changes in facial pores in Koreans. <i>Skin Res Technol</i>. 2018;24(2):304-308.",'29383766'),
+  ("Roh M, Han M, Kim D, Chung K. Sebum output as a factor contributing to the size of facial pores. <i>Br J Dermatol</i>. 2006;155(5):890-894.",'17034515'),
+  ("Lee SJ, Seok J, Jeong SY, Park KY, Li K, Seo SJ. Facial pores: definition, causes, and treatment options. <i>Dermatol Surg</i>. 2016;42(3):277-285.",'26918966'),
+  ("Wan J, Seo SB, Yoon SE, Yi KH. The efficacy of combined microneedling and topical poly-D,L-lactic acid (Juvelook) application for facial pore reduction and skin texture improvement. <i>Plast Reconstr Surg Glob Open</i>. 2025;13(6):e6838.",'40469551'),
+  ("Parvar SY, Amani M, Shafiei M, Rastaghi F, Hosseini SA, Ahramiyanpour N. The efficacy and adverse effects of treatment options for facial pores: a review article. <i>J Cosmet Dermatol</i>. 2023;22(3):763-775.",'36440737'),
+ ],
+ 'disc':'',
+})
+
 from q_names import apply as _ap
 _ap(NOTES)
 
