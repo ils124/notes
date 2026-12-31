@@ -1,5 +1,5 @@
 import os, re, json, html, shutil, sys
-NOMAX = {"eRL5omztRH4", "QLBQXLFtZxA", "8ocekO6r40w", "9WSJFpZPr1Q", "pJbQ0Aa6CVE", "MMKx3nkfB44", "MLsb7vzcREU", "bckcMemWI84", "oM1-oUlTWXo", "bNGsLkzkWus", "EZNidawcNFo"}  # maxres 썸네일 없는 영상(회색 그림으로 나옴). 새 영상은 브라우저에서 maxresdefault 폭이 120이면 여기에 추가 (2026-12-28)
+NOMAX = {"eRL5omztRH4", "QLBQXLFtZxA", "8ocekO6r40w", "9WSJFpZPr1Q", "pJbQ0Aa6CVE", "MMKx3nkfB44", "MLsb7vzcREU", "bckcMemWI84", "oM1-oUlTWXo", "bNGsLkzkWus", "EZNidawcNFo", "9icRIYa7V7Q"}  # maxres 썸네일 없는 영상(회색 그림으로 나옴). 새 영상은 브라우저에서 maxresdefault 폭이 120이면 여기에 추가 (2026-12-28)
 def updt(d):
     # 구글 동영상 구조화 데이터: 날짜+시간+시간대(KST) 형식 필요 (12/17 Search Console 경고)
     return d if "T" in d else f"{d}T09:00:00+09:00"
