@@ -1021,6 +1021,60 @@ NOTES.insert(0, {
  'disc':'',
 })
 
+EXTRA['skin-barrier-recovery-ceramide'] = dict(src='/home/claude/blog0102', fig2=2, fig3=3, fig5=True,
+  talk=[('바르던 걸 먼저 줄여 보세요','피부가 따가우면 좋다는 크림을 더 사서 바르는 분이 많아요. 그럴 때는 각질제거제, 레티놀, 비타민C부터 쉬고 순한 세안제와 보습제, 선크림만 남기는 게 좋아요.'),
+        ('며칠 만에 포기하지 마세요','하루 이틀 발라 보고 판단하기는 일러요. 제품을 이틀마다 바꾸면 뭐가 맞는지 알 수 없어서, 하나로 몇 주는 써 보시라고 말씀드려요.'),
+        ('따가울 때는 시술을 미루기도 해요','피부가 화끈거리는 날에는 레이저나 필링을 권하지 않아요. 가라앉은 다음에 받으셔야 고생을 덜 하세요.'),
+        ('이럴 땐 진료를 받으세요','진물이 나거나 많이 붓고, 몇 주를 쉬어도 그대로라면 피부염일 수 있어요. 스킨부스터를 맞은 뒤에는 멍이나 붓기가 생길 수 있고, 결과는 사람마다 달라요.')],
+  recs=[('고민','이런 경우','추천'),('따갑고 붉을 때','화장품만 발라도 따가울 때','시술은 쉬고 순한 보습부터'),('푸석하고 예민할 때','따가움이 가라앉은 뒤','리쥬란(2~4주 간격 3번)'),('속이 당길 때','크림을 발라도 건조할 때','벨로테로 리바이브 + LDM 관리'),('붉은기가 오래갈 때','홍조가 같이 있을 때','실펌X')],
+  recs_note='추천 시술은 병원에서 권해 드리는 기준이에요. 위 논문들은 화장품과 생활 습관을 본 연구라, 시술 효과를 확인한 것은 아니에요.',
+  summary='피부 겉면을 일부러 벗겨 낸 실험에서 20대는 하루 만에 장벽의 50%, 사흘 만에 80%가 돌아왔어요. 80세가 넘은 분들은 하루 뒤 15%였고요. 세라마이드 크림은 4주까지 꾸준히 바르면서 보시는 게 좋아요.')
+
+NOTES.insert(0, {
+ 'slug':'skin-barrier-recovery-ceramide','kind':'n','tp':'피부장벽','date':'2027-01-02','read':5,
+ 'title':'피부장벽 회복 기간은 며칠? 무너짐 증상과 세라마이드 크림',
+ 'card_t':'무너진 피부장벽, 사흘이면 얼마나 돌아올까?','num':'80','u':'%',
+ 'card_a':'피부 겉면을 벗겨 낸 뒤 72시간 동안 돌아온 장벽 · 20~30세',
+ 'desc':'무너진 피부장벽은 며칠이면 회복될까요? 20대와 80대의 회복 속도 차이, 따가움과 당김 같은 증상, 세라마이드 크림 효과와 연구마다 다른 결과, 세안 물 온도와 잠까지 논문으로 살펴본 노트.',
+ 'one':'한 번 가볍게 상한 피부장벽은 며칠이면 많이 돌아와요. 실험에서 20대는 하루 뒤 50%, 사흘 뒤 80%가 회복됐어요. 80세가 넘은 분들은 하루 뒤 15%로 훨씬 느렸고요. 각질 제거나 레티놀로 오래 자극받은 피부는 이보다 길게, 몇 주를 잡으시는 게 좋아요.',
+ 'stat':('80','%','피부 겉면을 벗겨 낸 뒤 72시간 동안 돌아온 장벽 (20~30세)','Ghadially 외 · J Clin Invest 1995 · 20~30세와 80세 초과 비교 실험'),
+ 'quote':'“<mark>the barrier recovered more slowly in aged than in young human subjects (50 and 80% recovery at 24 and 72 h, respectively, in young subjects vs 15% recovery at 24 h in aged subjects)</mark>”',
+ 'secs':[
+  ('숫자가 뜻하는 것','젊은 피부도 사흘은 걸려요','<p>피부 겉면을 테이프로 떼거나 아세톤으로 닦아 일부러 장벽을 상하게 한 뒤, 얼마나 빨리 돌아오는지 잰 실험이에요. 20~30세는 하루 뒤 절반, 사흘 뒤 80%가 돌아왔어요. 80세가 넘은 분들은 하루 뒤 15%였고, 그 뒤 6일 동안에도 더뎠어요.</p><p>나이 든 피부는 상하기도 쉬웠어요. 젊은 사람은 테이프를 평균 31번 떼어야 장벽이 무너졌는데, 80세가 넘은 분들은 18번이면 무너졌거든요. 예전과 똑같이 각질을 밀었는데 요즘 들어 유난히 따갑다면 이런 차이도 생각해 볼 수 있어요.</p>'),
+  ('피부장벽이 무너지면 어떤 느낌일까요',None,'<p>피부장벽은 벽돌담처럼 생겼어요. 각질세포가 벽돌이고, 세라마이드와 콜레스테롤, 지방산이 그 사이를 메우는 시멘트예요. 시멘트가 빠지면 물은 새어 나가고 바깥 자극은 쉽게 들어와요.</p><p>평소 잘 쓰던 화장품이 갑자기 따갑거나, 찬바람만 불어도 얼굴이 당기거나, 각질이 일면서 붉어지면 장벽이 약해졌을 수 있어요. 다만 피부염이나 화장품 알레르기도 비슷하게 시작해서 느낌만으로는 구별하기 어려워요.</p>'),
+  ('다른 연구도 찾아봤어요',None,'THREE',[('36.7%','세제 성분으로 자극한 피부에 세라마이드 두 가지를 넣은 로션을 바르자 4주 뒤 수분 손실이 36.7% 줄었어요. 세라마이드가 없는 로션은 5.1%였어요. 15명 (2008)'),('30%','테이프로 장벽을 상하게 하고 72시간 뒤에 보니 잘 자는 여성이 잠을 설치는 여성보다 30% 더 회복됐어요. 60명 (2015)'),('두 배','41도쯤 되는 물에 손을 10분 담갔더니 손바닥의 수분 손실이 두 배 넘게 늘었어요. 찬물에서도 늘었지만 훨씬 적었어요. 50명 (2022)')]),
+  ('원장 코멘트',None,'<p>저도 피부가 예민한 편이라 일반 크림을 바르면 자극을 받을 때가 있어요. 그래서 성분을 꼭 보고 골라요. 장벽이 약해졌을 때는 세라마이드나 판테놀 5% 정도 들어간 크림을 권해 드려요. 바르는 게 귀찮은 분은 세라마이드, 콜레스테롤, 지방산이 같이 들어간 로션 하나로 시작하셔도 좋고요. 비싼 크림을 사는 것보다 자극을 쉬고 푹 자는 게 먼저예요.</p>'),
+ ],
+ 'limit':'대표 숫자는 건강한 피부를 한 번 상하게 한 실험에서 나온 거라, 오래 예민했던 얼굴 피부가 똑같이 사흘 만에 좋아진다는 뜻은 아니에요. 세라마이드 연구도 결과가 갈려요. 미세침을 받은 30명의 얼굴 반쪽씩 비교한 연구에서는 세라마이드 크림과 그 성분을 뺀 크림 모두 수분 손실이 줄었고, 둘 사이에 차이는 없었어요. 아토피 환자 연구를 모은 분석에서도 증상 점수는 세라마이드 쪽이 더 좋아졌지만 수분 손실은 다른 보습제와 차이가 없었어요. 꾸준한 보습 자체가 중요하다고 보시면 돼요.',
+ 'faq':[
+  ('피부장벽 회복 기간은 얼마나 걸려요?','가볍게 한 번 상했다면 며칠이면 많이 돌아와요. 실험에서 20대는 하루 뒤 50%, 사흘 뒤 80%가 회복됐어요. 오래 자극받아 따갑고 붉은 피부는 몇 주를 잡고 쉬어 주시는 게 좋아요.'),
+  ('나이가 들면 피부장벽 회복이 느려져요?','네, 느려져요. 같은 실험에서 80세가 넘은 분들은 하루 뒤 15%만 돌아왔어요. 20대는 50%였고요. 나이가 들수록 각질 제거를 약하게, 드물게 하시는 게 좋아요.'),
+  ('피부장벽이 무너지면 어떤 증상이 생겨요?','잘 쓰던 화장품이 따갑고, 세안 뒤에 심하게 당기고, 각질이 일거나 붉어져요. 가렵기도 해요. 진물이 나거나 많이 부으면 피부염일 수 있으니 진료를 받아 보세요.'),
+  ('피부장벽은 왜 무너져요?','각질을 자주 밀거나, 레티놀과 산 성분을 한꺼번에 쓰거나, 뜨거운 물로 오래 씻으면 약해져요. 잠이 모자라거나 스트레스를 심하게 받을 때 회복이 늦어졌다는 연구도 있어요.'),
+  ('세라마이드 크림은 피부장벽에 정말 효과가 있어요?','도움이 된다는 연구가 많아요. 15명 연구에서는 4주 뒤 수분 손실이 36.7% 줄었어요. 다만 다른 보습제와 차이가 없었던 연구도 있어서, 세라마이드만 고집하기보다 내 피부에 순한 제품을 꾸준히 바르시는 게 중요해요.'),
+  ('세라마이드 크림은 얼마나 발라야 효과를 알 수 있어요?','4주쯤은 발라 보세요. 수분은 한 번만 발라도 하루 동안 늘었지만, 15명 연구에서 수분 손실이 가장 많이 줄어든 때는 4주째였어요.'),
+  ('세라마이드만 들어 있으면 좋은 크림이에요?','콜레스테롤과 지방산도 같이 보시면 좋아요. 이 세 가지가 함께 각질 사이를 메우거든요. 80세 안팎의 여섯 명에게 콜레스테롤을 가장 많이 넣어 섞은 것을 발랐더니 6시간 뒤 회복이 더 빨랐어요. 사람 수가 적은 연구라 참고만 해 주세요.'),
+  ('피부장벽이 무너졌을 때 레티놀이나 비타민C를 써도 돼요?','따가운 동안은 쉬시는 게 좋아요. 편해진 다음에 한 가지씩, 일주일에 두세 번부터 다시 시작해 보세요. 나이아신아마이드도 따가우면 잠깐 빼 주세요.'),
+  ('여드름약을 바르고 피부장벽이 무너진 것 같으면 어떻게 해요?','마음대로 끊기 전에 처방받은 병원에 먼저 물어보세요. 여드름 연고를 쓰는 분들이 세라마이드 세안제와 로션을 같이 썼더니 건조함과 붉은기, 각질이 덜했어요. 바르는 횟수를 줄이는 방법도 있어요.'),
+  ('피부장벽이 약할 때 세안은 어떤 물로 해요?','미지근한 물로 짧게 하세요. 손을 41도쯤 되는 물에 10분 담갔더니 수분 손실이 두 배 넘게 늘었어요. 얼굴을 잰 연구는 아니지만 뜨거운 물을 피할 이유로는 충분해요.'),
+  ('잠을 못 자면 피부장벽 회복도 느려져요?','그럴 수 있어요. 여성 60명을 비교한 연구에서 7~9시간 잘 자는 분들이 5시간 이하로 설쳐 자는 분들보다 사흘 뒤 장벽이 30% 더 회복됐어요.'),
+  ('피부장벽이 무너졌을 때 피부과 시술을 받아도 돼요?','따갑고 화끈거리는 동안은 레이저나 필링을 미루시는 게 좋아요. 가라앉은 뒤에도 푸석하고 예민하면 리쥬란을, 속이 당기면 리바이브와 LDM 관리를 권해 드려요. 피부를 직접 보고 말씀드릴게요.'),
+ ],
+ 'refs':[
+  ("Ghadially R, Brown BE, Sequeira-Martin SM, Feingold KR, Elias PM. The aged epidermal permeability barrier. Structural, functional, and lipid biochemical abnormalities in humans and a senescent murine model. <i>J Clin Invest</i>. 1995;95(5):2281-2290.",'7738193'),
+  ("Huang HC, Chang TM. Ceramide 1 and ceramide 3 act synergistically on skin hydration and the transepidermal water loss of sodium lauryl sulfate-irritated skin. <i>Int J Dermatol</i>. 2008;47(8):812-819.",'18717861'),
+  ("Lueangarun S, Tragulplaingam P, Sugkraroek S, Tempark T. The 24-hr, 28-day, and 7-day post-moisturizing efficacy of ceramides 1, 3, 6-II containing moisturizing cream compared with hydrophilic cream on skin dryness and barrier disruption in senile xerosis treatment. <i>Dermatol Ther</i>. 2019;32(6):e13090.",'31585489'),
+  ("Zettersten EM, Ghadially R, Feingold KR, Crumrine D, Elias PM. Optimal ratios of topical stratum corneum lipids improve barrier recovery in chronologically aged skin. <i>J Am Acad Dermatol</i>. 1997;37(3 Pt 1):403-408.",'9308554'),
+  ("Nawaz T, Shin J, Shieh M, Yoo JY. A split-face micro-needling study to evaluate the efficacy and consumer perception of a novel moisturization agent. <i>J Cosmet Dermatol</i>. 2025;24(3):e70109.",'40099382'),
+  ("Draelos ZD, Baalbaki N, Colon G, Dreno B. Ceramide-containing adjunctive skin care for skin barrier restoration during acne vulgaris treatment. <i>J Drugs Dermatol</i>. 2023;22(6):554-558.",'37276158'),
+  ("Herrero-Fernandez M, Montero-Vilchez T, Diaz-Calvillo P, Romera-Vilchez M, Buendia-Eisman A, Arias-Santiago S. Impact of water exposure and temperature changes on skin barrier function. <i>J Clin Med</i>. 2022;11(2):298.",'35053992'),
+  ("Oyetakin-White P, Suggs A, Koo B, et al. Does poor sleep quality affect skin ageing? <i>Clin Exp Dermatol</i>. 2015;40(1):17-22.",'25266053'),
+  ("Altemus M, Rao B, Dhabhar FS, Ding W, Granstein RD. Stress-induced changes in skin barrier function in healthy women. <i>J Invest Dermatol</i>. 2001;117(2):309-317.",'11511309'),
+  ("Nugroho WT, Sawitri S, Astindari A, et al. The efficacy of moisturisers containing ceramide compared with other moisturisers in the management of atopic dermatitis: a systematic literature review and meta-analysis. <i>Indian J Dermatol</i>. 2023;68(1):53-58.",'37151263'),
+ ],
+ 'disc':'',
+})
+
 from q_names import apply as _ap
 _ap(NOTES)
 
